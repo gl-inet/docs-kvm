@@ -1,6 +1,10 @@
 # Så använder du kameragenomkoppling i fjärrmöten {#how-can-i-use-camera-passthrough-for-remote-meetings}
 
-**Obs!** Funktionen introducerades i firmware v1.10.0 och stöds endast i läget WebRTC (FEC). Den är för närvarande tillgänglig via webbläsare och skrivbordsklienten, men stöds ännu inte i mobilappen.
+**Obs!**
+
+1. Funktionen introducerades i firmware v1.10.0 och stöds endast i läget WebRTC (FEC). Den är för närvarande tillgänglig via webbläsare och skrivbordsklienten, men stöds ännu inte i mobilappen.
+
+2. På grund av hårdvarubegränsningar stöder GL-RM1 (Comet) och GL-RMQ1 (Comet Q) inte den här funktionen.
 
 ---
 

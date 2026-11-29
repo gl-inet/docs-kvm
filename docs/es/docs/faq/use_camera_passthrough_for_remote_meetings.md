@@ -1,6 +1,10 @@
 # ¿Cómo puedo reenviar la imagen de la cámara local en reuniones remotas? {#how-can-i-use-camera-passthrough-for-remote-meetings}
 
-**Nota**: Esta función se incorporó en el firmware v1.10.0 y solo se admite en el modo WebRTC (FEC). Actualmente está disponible a través de navegadores web y del cliente de escritorio, pero todavía no se admite en la aplicación móvil.
+**Nota**:
+
+1. Esta función se incorporó en el firmware v1.10.0 y solo se admite en el modo WebRTC (FEC). Actualmente está disponible a través de navegadores web y del cliente de escritorio, pero todavía no se admite en la aplicación móvil.
+
+2. Debido a limitaciones de hardware, GL-RM1 (Comet) y GL-RMQ1 (Comet Q) no son compatibles con esta función.
 
 ---
 

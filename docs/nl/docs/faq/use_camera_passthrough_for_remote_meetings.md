@@ -1,6 +1,10 @@
 # Hoe stuurt u camerabeelden van uw lokale camera door tijdens vergaderingen op afstand? {#how-can-i-use-camera-passthrough-for-remote-meetings}
 
-**Opmerking**: Deze functie is geïntroduceerd in firmware v1.10.0 en wordt alleen ondersteund in de modus WebRTC (FEC). De functie is momenteel beschikbaar via webbrowsers en de desktopclient, maar wordt nog niet ondersteund in de mobiele app.
+**Opmerking**:
+
+1. Deze functie is geïntroduceerd in firmware v1.10.0 en wordt alleen ondersteund in de modus WebRTC (FEC). De functie is momenteel beschikbaar via webbrowsers en de desktopclient, maar wordt nog niet ondersteund in de mobiele app.
+
+2. Door hardwarebeperkingen ondersteunen de GL-RM1 (Comet) en GL-RMQ1 (Comet Q) deze functie niet.
 
 ---
 

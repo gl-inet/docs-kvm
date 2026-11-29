@@ -1,6 +1,10 @@
 # Wie kann ich die Kamera für Remote-Meetings durchschleifen? {#how-can-i-use-camera-passthrough-for-remote-meetings}
 
-**Hinweis**: Diese Funktion wurde mit Firmware v1.10.0 eingeführt und wird nur im Modus WebRTC (FEC) unterstützt. Sie ist derzeit über Webbrowser und den Desktop-Client verfügbar, wird aber in der mobilen App noch nicht unterstützt.
+**Hinweis**:
+
+1. Diese Funktion wurde mit Firmware v1.10.0 eingeführt und wird nur im Modus WebRTC (FEC) unterstützt. Sie ist derzeit über Webbrowser und den Desktop-Client verfügbar, wird aber in der mobilen App noch nicht unterstützt.
+
+2. Aufgrund von Hardwarebeschränkungen unterstützen GL-RM1 (Comet) und GL-RMQ1 (Comet Q) diese Funktion nicht.
 
 ---
 
