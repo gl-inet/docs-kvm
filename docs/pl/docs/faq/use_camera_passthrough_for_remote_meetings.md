@@ -1,6 +1,10 @@
 # Jak przesyłać obraz z lokalnej kamery podczas spotkań zdalnych? {#how-can-i-use-camera-passthrough-for-remote-meetings}
 
-**Uwaga**: Tę funkcję wprowadzono w oprogramowaniu układowym v1.10.0 i jest ona obsługiwana wyłącznie w trybie WebRTC (FEC). Obecnie można z niej korzystać w przeglądarkach internetowych i kliencie na komputer, ale aplikacja mobilna nie jest jeszcze obsługiwana.
+**Uwaga**:
+
+1. Tę funkcję wprowadzono w oprogramowaniu układowym v1.10.0 i jest ona obsługiwana wyłącznie w trybie WebRTC (FEC). Obecnie można z niej korzystać w przeglądarkach internetowych i kliencie na komputer, ale funkcja nie jest jeszcze dostępna w aplikacji mobilnej.
+
+2. Ze względu na ograniczenia sprzętowe modele GL-RM1 (Comet) i GL-RMQ1 (Comet Q) nie obsługują tej funkcji.
 
 ---
 
