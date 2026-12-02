@@ -1,6 +1,20 @@
 # How to unbrick KVM via RKDevTool {#how-to-unbrick-kvm-via-rkdevtool}
 
-This tutorial will introduce how to unbrick GL.iNet KVM using the RKDevTool. It applies to scenarios where the KVM is bricked and cannot be recovered via regular firmware updates or U-Boot failsafe mode.
+This tutorial introduces how to unbrick GL.iNet KVM using the RKDevTool. It applies to scenarios where the KVM is bricked and cannot be recovered via regular firmware updates or U-Boot failsafe mode.
+
+**Note:** GL-RMQ1 (Comet Q) does not support firmware flashing via RKDevTool. Please unbrick it via USB OTG. See [How to unbrick KVM via USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Supported Models {#supported-models}
+
+!!! note "Supported Models"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Unsupported Models"
+    - GL-RMQ1 (Comet Q)
 
 ## Preparation {#preparation}
 

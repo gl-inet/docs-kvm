@@ -59,6 +59,8 @@ plugins:
         "user_guide/gl-rm10rc/fcc_ic_compliance_statements.md": "user_guide/gl-rm10rc/regulatory_statement.md"
         "user_guide/gl-rm4pe/fcc_ic_compliance_statements.md": "user_guide/gl-rm4pe/regulatory_statement.md"
         "user_guide/gl-rmq1/fcc_ic_compliance_statements.md": "user_guide/gl-rmq1/regulatory_statement.md"
+        "faq/debrick.md": "faq/how_to_unbrick_kvm_via_u-boot.md"
+        "tutorials/how_to_debrick_kvm_via_rkdevtool.md": "tutorials/how_to_unbrick_kvm_via_rkdevtool.md"
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -218,7 +220,7 @@ nav:
           - Delete Cloud account: faq/delete_cloud_account.md
       - Device Power Issues:
           - Device not turning on: faq/power_cable_connected_but_device_unpowered.md
-          - Device is bricked: faq/debrick.md
+          - Device is bricked: faq/how_to_unbrick_kvm_via_u-boot.md
       - GLKVM App Issues:
           - Failed to find device: faq/no_device_is_found_in_the_glkvm_app.md
           - Failed to bind device: faq/failed_to_bind_device_to_glkvm_app.md
@@ -266,8 +268,8 @@ nav:
           - How to access KVM remotely via ZeroTier: faq/remote_access_via_zerotier.md
           - How to access KVM remotely via NetBird: faq/remote_access_via_netbird.md
       - Troubleshooting:
-          - How to unbrick KVM via U-Boot: faq/debrick.md
-          - How to unbrick KVM via RKDevTool: tutorials/how_to_debrick_kvm_via_rkdevtool.md
+          - How to unbrick KVM via U-Boot: faq/how_to_unbrick_kvm_via_u-boot.md
+          - How to unbrick KVM via RKDevTool: tutorials/how_to_unbrick_kvm_via_rkdevtool.md
           - How to unbrick KVM via USB OTG: tutorials/how_to_unbrick_kvm_via_usb_otg.md
           - How to export device and app logs: tutorials/how_to_export_device_and_app_logs.md
           - How to export cellular logs: tutorials/how_to_export_cellular_logs.md

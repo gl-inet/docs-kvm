@@ -1,22 +1,38 @@
-# Using U-Boot to unbrick your KVM {#using-u-boot-to-unbrick-your-kvm}
+# How to unbrick KVM via U-Boot {#how-to-unbrick-kvm-via-u-boot}
 
 If you bricked your KVM due to some DIY projects or flashing a wrong firmware, your KVM may not be able to power up properly. In this case, you can re-install the firmware by using U-Boot failsafe.
 
+**Note:** GL-RMQ1 (Comet Q) does not support firmware flashing via U-Boot. Please unbrick it via USB OTG. See [How to unbrick KVM via USB OTG](../tutorials/how_to_unbrick_kvm_via_usb_otg.md).
+
+## Supported Models {#supported-models}
+
+!!! note "Supported Models"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Unsupported Models"
+    - GL-RMQ1 (Comet Q)
+
 ## Preparation {#preparation}
 
-Please prepare a computer or laptop with an Ethernet port. If your computer does not have an ethernet port, an additional USB-Ethernet adapter is required.
+Please prepare the following tools for unbricking.
+
+- A computer or laptop with an Ethernet port. If your computer does not have an ethernet port, an additional USB-Ethernet adapter is required.
+- A power adapter (for the KVM)
+- A pin (to insert into the Reset pinhole)
 
 ## Unbrick steps {#unbrick-steps}
 
 To avoid unbrick failure, please follow the steps below strictly.
 
-1. Please download firmware [here](https://dl.gl-inet.com/kvm){target="_blank"} to your computer.
+1. Download firmware from [KVM Firmware Download Center](https://dl.gl-inet.com/kvm){target="_blank"} to your computer.
 
 2. Remove the power of KVM. Connect your computer to the Ethernet port of the KVM.
 
-3. Press and hold the Reset button firmly, **at the same time power on your KVM**.
-
-    Wait for the LED to flash in a regular sequence several times. Release the Reset button **after** the flashing pattern changes.
+3. Press and hold the Reset button firmly, **at the same time power on your KVM**. **Release the Reset button at the cue listed for your model below.** If your KVM has a touchscreen, release the button only when prompted on the screen.
 
     !!! note "LED Flashing Patterns by Device Model"
 
@@ -24,9 +40,11 @@ To avoid unbrick failure, please follow the steps below strictly.
 
         - **Comet PoE (GL-RM1PE)**: When holding the Reset button, the blue LED will flash 5 times. Release the Reset button after the 5 flashes, and the blue LED will remain solid.
 
-        - **Comet Pro (GL-RM10)**: Hold the Reset button for about 5 seconds, during which power on your KVM at the same time, then release the button. It will enter the U-Boot mode.
+        - **Comet Pro (GL-RM10)**: Hold the Reset button for about 5 seconds, during which power on your KVM at the same time; pay attention to the prompts on the screen and only release the button when prompted to do so. It will then enter the U-Boot mode.
 
-        - **Comet 5G (GL-RM10RC)**: Hold the Reset button for about 5 seconds, during which power on your KVM at the same time, then release the button. It will enter the U-Boot mode.
+        - **Comet 5G (GL-RM10RC)**: Hold the Reset button for about 5 seconds, during which power on your KVM at the same time; pay attention to the prompts on the screen and only release the button when prompted to do so. It will then enter the U-Boot mode.
+
+        - **Comet X (GL-RM4PE)**: Hold the Reset button for about 5 seconds, during which power on your KVM at the same time; pay attention to the prompts on the screen and only release the button when prompted to do so. It will then enter the U-Boot mode.
 
 4. Manually set the IP address of your computer to **192.168.1.2**. Please check the step-by-step guide for different operating systems below.
 
@@ -40,11 +58,13 @@ To avoid unbrick failure, please follow the steps below strictly.
 
         4. Set the **IP address** to `192.168.1.2` manually.
 
-        5. Set the **Subnet mask** to `255.255.255.0`.
-
             ![ipv4 properties](https://static.gl-inet.com/docs/kvm/faq/debrick/win7_set_ip.jpg){class="glboxshadow"}
 
-        6. Click the **OK** button.
+        5. Set the **Subnet mask** to `255.255.255.0`, and the **Default gateway** to `192.168.1.1`.
+        
+        6. You may leave the **Preferred DNS server** blank. If it is required, set it to `192.168.1.1` or `8.8.8.8`.
+
+        7. Click the **OK** button.
 
     ??? "Windows 11"
 
@@ -66,13 +86,15 @@ To avoid unbrick failure, please follow the steps below strictly.
 
         6. Turn on the **IPv4 toggle** switch.
 
-        7. Set the static **IP address** as **192.168.1.2**.
+        7. Set the static **IP address** to **192.168.1.2**.
 
             ![windows 11 ethernet edit](https://static.gl-inet.com/docs/kvm/faq/debrick/win11_ethernet_ip_edit3.png){class="glboxshadow"}
 
-        8. Specify the **Subnet mask** as **255.255.255.0**.
+        8. Set the **Subnet mask** to **255.255.255.0**, and the **Gateway** to `192.168.1.1`.
+        
+        9. You may leave the **Preferred DNS** blank. If it is required, set it to `192.168.1.1` or `8.8.8.8`.
 
-        9. Click the **Save** button.
+        10. Click the **Save** button.
 
     ??? "macOS"
 
@@ -90,7 +112,7 @@ To avoid unbrick failure, please follow the steps below strictly.
 
             ![macos ip manually](https://static.gl-inet.com/docs/kvm/faq/debrick/mac_ip_manually_1.png){class="glboxshadow"}
 
-        4. Enter the **IPv4 Address** to `192.168.1.2`, **Subnet Mask** to `255.255.255.0`, **Router** to `192.168.1.1`, then click the Apply button in the lower right corner.
+        4. Set the **IPv4 Address** to `192.168.1.2`, **Subnet Mask** to `255.255.255.0`, **Router** to `192.168.1.1`, then click the Apply button in the lower right corner.
 
             ![macos ip manually](https://static.gl-inet.com/docs/kvm/faq/debrick/mac_ip_manually_2.png){class="glboxshadow"}
 
@@ -112,13 +134,15 @@ To avoid unbrick failure, please follow the steps below strictly.
 
     ![Uboot web ui](https://static.gl-inet.com/docs/kvm/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
 
-    **Note:** The U-Boot Web UI above may not be exactly the same as what you see, because the U-Boot version is different for different production dates. For security reasons, we currently do not provide separate U-Boot upgrades. If an update is necessary, we will integrate it into the new firmware.
+    !!! Note
+    
+        - If you fail to access the U-Boot Web UI, check if you have any VPN or proxy software running on your computer. Disable VPN or proxy software if any.
+        
+        - The U-Boot Web UI above may not be exactly the same as what you see, because the U-Boot version is different for different production dates. For security reasons, we currently do not provide separate U-Boot upgrades.
 
 6. Click **Choose file** and select the firmware file. Then click **Update firmware** button.
 
-7. Wait for about 3 minutes. **Do NOT power off your KVM when updating.** 
-
-    The KVM is ready when its LED is **flashing white**.
+7. Wait for about 3 minutes. **Do NOT power off your KVM when updating.** KVM will automatically restart after successful firmware flashing.
 
 8. Revert the computer IP settings you did in step 4.
 
@@ -126,7 +150,7 @@ To avoid unbrick failure, please follow the steps below strictly.
 
     Wait for about 1 minute to allow the KVM to obtain Internet access. You will then be able to access your KVM again.
 
-    **Note:** Configuration settings are typically retained. However, they will be reverted to default if a configuration error caused the system failure that required recovery.
+    **Note:** Configurations are typically retained. However, they will be reverted to default if a configuration error caused the system failure that required recovery.
 
 ---
 
