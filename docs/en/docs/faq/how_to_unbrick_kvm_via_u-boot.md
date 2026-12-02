@@ -1,4 +1,4 @@
-# How to unbrick KVM via U-Boot {#how-to-unbrick-your-kvm-via-u-boot}
+# How to unbrick KVM via U-Boot {#how-to-unbrick-kvm-via-u-boot}
 
 If you bricked your KVM due to some DIY projects or flashing a wrong firmware, your KVM may not be able to power up properly. In this case, you can re-install the firmware by using U-Boot failsafe.
 
@@ -92,9 +92,9 @@ To avoid unbrick failure, please follow the steps below strictly.
 
             ![windows 11 ethernet edit](https://static.gl-inet.com/docs/kvm/faq/debrick/win11_ethernet_ip_edit3.png){class="glboxshadow"}
 
-        8. Set the **Subnet mask** to **255.255.255.0**, and the **Default gateway** to `192.168.1.1`.
+        8. Set the **Subnet mask** to **255.255.255.0**, and the **Gateway** to `192.168.1.1`.
         
-        9. You may leave the **Preferred DNS server** blank. If it is required, set it to `192.168.1.1` or `8.8.8.8`.
+        9. You may leave the **Preferred DNS** blank. If it is required, set it to `192.168.1.1` or `8.8.8.8`.
 
         10. Click the **Save** button.
 
