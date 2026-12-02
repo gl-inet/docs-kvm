@@ -16,9 +16,9 @@ For the desktop app, log in to your GLKVM app, click the question icon in the to
 
 ![web app log](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/web_app_log.png){class="glboxshadow"}
 
-For the mobile app, log in to your GLKVM app, go to **Settings** -> **Help Center** and click **Export Logs**.
+For the mobile app, log in to your GLKVM app, go to **Settings** and click **Export Logs**.
 
-![ios app log](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow"}
+![ios app log](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow" width=450}
 
 ---
 
