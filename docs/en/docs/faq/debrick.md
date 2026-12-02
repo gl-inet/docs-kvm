@@ -75,6 +75,8 @@ To avoid unbrick failure, please follow the steps below strictly.
         9. Click the **Save** button.
 
     ??? "macOS"
+
+        **Note**: The following steps use the macOS Big Sur 11 interface as an example. For other macOS versions, refer to [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} and select your macOS version to view the instructions.
     
         1. Click the **Apple** icon in the top left corner of the screen, and select **System Preferences**.
 
@@ -91,6 +93,20 @@ To avoid unbrick failure, please follow the steps below strictly.
         4. Enter the **IPv4 Address** to `192.168.1.2`, **Subnet Mask** to `255.255.255.0`, **Router** to `192.168.1.1`, then click the Apply button in the lower right corner.
 
             ![macos ip manually](https://static.gl-inet.com/docs/kvm/faq/debrick/mac_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        The following steps use Ubuntu 24.04 LTS Desktop as an example.
+
+        1. Open **Settings** -> **Network**, then click the gear icon next to the **Wired** connection.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/kvm/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Select the **IPv4** tab and set **IPv4 Method** to **Manual**. Under **Addresses**, set the **Address** to `192.168.1.2` and **Netmask** to `255.255.255.0`.
+            
+            ![linux ip manually 2](https://static.gl-inet.com/docs/kvm/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Click **Apply**, then toggle the wired connection off and back on for the changes to take effect.
 
 5. Use browser to visit **http://192.168.1.1**. This is the U-Boot Web UI.
 
