@@ -22,7 +22,7 @@ Please prepare the following tools for unbricking.
 
 - A computer or laptop with an Ethernet port. If your computer does not have an ethernet port, an additional USB-Ethernet adapter is required.
 - A power adapter (for the KVM)
-- A pin (to insert the Reset pinhole)
+- A pin (to insert into the Reset pinhole)
 
 ## Unbrick steps {#unbrick-steps}
 
@@ -32,9 +32,7 @@ To avoid unbrick failure, please follow the steps below strictly.
 
 2. Remove the power of KVM. Connect your computer to the Ethernet port of the KVM.
 
-3. Press and hold the Reset button firmly, **at the same time power on your KVM**.
-
-    Wait for the LED to flash in a regular sequence several times. **Release the Reset button after the flashing pattern changes**. If your KVM has a touchscreen, pay attention to the prompts on the screen and only release the button when prompted to do so.
+3. Press and hold the Reset button firmly, **at the same time power on your KVM**. **Release the Reset button at the cue listed for your model below.** If your KVM has a touchscreen, release the button only when prompted on the screen.
 
     !!! note "LED Flashing Patterns by Device Model"
 

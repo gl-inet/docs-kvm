@@ -21,7 +21,7 @@ This tutorial explains how to unbrick a GL.iNet KVM device using USB OTG. This m
 Please prepare the following tools for unbricking.
 
 - A computer running Windows, macOS, or Ubuntu with a USB-C port that supports data transfer.
-- A pin (to insert the Reset pinhole)
+- A pin (to insert into the Reset pinhole)
 
 **Note**:
 
