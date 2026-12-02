@@ -39,8 +39,8 @@ Learn to use our devices correctly or troubleshoot with detailed steps.
 
 ## Troubleshooting {#troubleshooting}
 
-* [How to unbrick KVM via U-Boot](../faq/debrick.md)
-* [How to unbrick KVM via RKDevTool](how_to_debrick_kvm_via_rkdevtool.md)
+* [How to unbrick KVM via U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md)
+* [How to unbrick KVM via RKDevTool](how_to_unbrick_kvm_via_rkdevtool.md)
 * [How to unbrick KVM via USB OTG](how_to_unbrick_kvm_via_usb_otg.md)
 * [How to export device and app logs](how_to_export_device_and_app_logs.md)
 * [How to export cellular logs](how_to_export_cellular_logs.md)

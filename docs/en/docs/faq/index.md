@@ -40,7 +40,7 @@ If your question is not listed below, please contact our technical support team 
 ## Device Power Issues {#device-power-issues}
   
 * [What should I do if my KVM does not power on](power_cable_connected_but_device_unpowered.md)
-* [What should I do if my KVM is bricked](debrick.md)
+* [What should I do if my KVM is bricked](how_to_unbrick_kvm_via_u-boot.md)
 
 ## GLKVM App Issues {#glkvm-app-issues}
 
