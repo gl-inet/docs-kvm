@@ -32,17 +32,39 @@ KVM は、ブラウザからの HTTPS アクセスにデフォルトの TLS 証�
 
 ## 独自の証明書を使用できますか？ {#can-i-use-my-own-certificate}
 
-はい。独自の SSL/TLS 証明書を KVM にインストールして使用できます。以下の手順に従ってください。
+はい。独自の SSL/TLS 証明書を KVM にインストールして使用できます。この機能はファームウェア v1.8.0 以降で利用可能です。
+
+以下の手順に従ってください。
 
 1. KVM へのアクセスに使用するホスト名または IP アドレスを対象とする SSL/TLS 証明書を取得します。ブラウザの警告を回避するには、証明書が有効で、ブラウザが信頼する認証局によって発行されている必要があります。自己署名証明書は、制御側デバイスでその証明書を信頼するよう明示的に設定しない限り、引き続き警告の原因となります。
 
-2. KVM コンソールにログインします。右上隅の盾アイコンをクリックして、**Security** -> **TLS Certificate** に移動します。
+2. KVM コンソールで証明書ファイルと秘密キーをアップロードするか、SSH または WinSCP で置き換えます。
 
-    ![custom cert 1](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert1.png){class="glboxshadow"}
+    **方法 1：KVM コンソールを使用する**
 
-    ポップアップ ウィンドウで **Custom Certificate** を選択し、証明書ファイルと秘密キーをアップロードします。この機能はファームウェア v1.8.0 以降で利用可能です。
+    KVM のファームウェアのバージョンに応じた手順に従ってください。
 
-    ![custom cert 2](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert2.png){class="glboxshadow"}
+    ??? "ファームウェア v1.10"
+
+        KVM コンソールにログインし、歯車アイコンをクリックして **Settings** ページを開きます。
+
+        ![設定画面の TLS 証明書](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert1.png){class="glboxshadow"}
+
+        **Security** を選択し、**TLS Certificate** セクションまでスクロールします。**Custom** をクリックして、証明書ファイルと秘密キーをアップロードします。
+
+        ![独自の証明書のアップロード](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert2.png){class="glboxshadow"}
+
+    ??? "ファームウェア v1.8 ～ v1.9"
+
+        KVM コンソールにログインします。右上隅の盾アイコンをクリックして、**Security** -> **TLS Certificate** に移動します。
+
+        ![custom cert 1](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert1.png){class="glboxshadow"}
+
+        ポップアップ ウィンドウで **Custom Certificate** を選択し、証明書ファイルと秘密キーをアップロードします。
+
+        ![custom cert 2](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert2.png){class="glboxshadow"}
+
+    **方法 2：SSH または WinSCP を使用する**
 
     または、SSH ターミナルや WinSCP 経由で KVM 上の証明書と秘密キーを置き換えることもできます。証明書と秘密キーは次のディレクトリに保存されています。
 

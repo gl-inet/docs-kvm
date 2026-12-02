@@ -2,6 +2,20 @@
 
 Ten poradnik pokazuje, jak przywrócić działanie GL.iNet KVM za pomocą RKDevTool. Dotyczy sytuacji, gdy KVM jest niesprawny i nie można go odzyskać przez zwykłą aktualizację firmware ani tryb awaryjny U-Boot.
 
+**Uwaga:** GL-RMQ1 (Comet Q) nie obsługuje wgrywania firmware przez RKDevTool. Przywróć jego działanie przez USB OTG. Zobacz [Jak przywrócić działanie KVM przez USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Obsługiwane modele {#supported-models}
+
+!!! note "Obsługiwane modele"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Nieobsługiwane modele"
+    - GL-RMQ1 (Comet Q)
+
 ## Przygotowanie {#preparation}
 
 Przygotuj następujące narzędzia do odzyskiwania urządzenia.

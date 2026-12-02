@@ -2,21 +2,32 @@
 
 In dieser Anleitung wird erklärt, wie Sie ein GL.iNet KVM-Gerät über USB OTG entbricken. Diese Methode eignet sich, wenn das KVM-Gerät gebrickt ist und nicht über ein normales Firmware-Update oder den U-Boot-Safe-Mode wiederhergestellt werden kann.
 
-## Unterstützte Geräte {#supported-devices}
+**Hinweis:** Diese Methode gilt nur für GL-RMQ1 (Comet Q). Stellen Sie andere KVM-Modelle über U-Boot wieder her. Siehe [KVM mit U-Boot wiederherstellen](../faq/how_to_unbrick_kvm_via_u-boot.md).
 
-- RMQ1
+## Unterstützte Modelle {#supported-models}
 
-## Voraussetzungen {#prerequisites}
+!!! note "Unterstützte Modelle"
+    - GL-RMQ1 (Comet Q)
 
-Bereiten Sie bitte die folgenden Werkzeuge vor, um das Gerät zu entbricken.
+!!! note "Nicht unterstützte Modelle"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
 
-- Ein Computer mit Windows, macOS oder Ubuntu
+## Vorbereitung {#preparation}
+
+Bereiten Sie für die Wiederherstellung Folgendes vor.
+
+- Ein Computer mit Windows, macOS oder Ubuntu und einem USB-C-Anschluss für die Datenübertragung
+- Ein Stift für die Reset-Öffnung
 
 **Hinweis**
 
-- Verbinden Sie den RMQ1 nicht über seinen USB-C-Port mit einem Netzteil.
+- Verbinden Sie den GL-RMQ1 nicht über sein fest integriertes USB-C-Kabel mit einem Netzteil.
 
-- Sichern Sie vor dem Flashen der Firmware die Partition `factory`, um gerätespezifische Daten wie MAC-Adresse und Zertifikat zu erhalten. Wenn die Weboberfläche weiterhin erreichbar ist, navigieren Sie bitte zu **Toolbox** -> **Terminal** -> **Access** und führen Sie den folgenden Befehl aus:
+- Sichern Sie vor dem Flashen der Firmware die Partition `factory`, um gerätespezifische Daten wie MAC-Adresse und Zertifikat zu erhalten. Wenn die Weboberfläche weiterhin erreichbar ist, gehen Sie zu **Toolbox** -> **Terminal**, klicken Sie auf **Access** und führen Sie den folgenden Befehl aus:
 
       ```
       dd if=/dev/mtd6 of=/userdata/media/factory.bin
@@ -24,23 +35,21 @@ Bereiten Sie bitte die folgenden Werkzeuge vor, um das Gerät zu entbricken.
 
       Die Sicherungsdatei erscheint unter **Virtual Media** und kann auf Ihren lokalen Computer heruntergeladen werden.
 
-- Trennen Sie das USB-C-Kabel zwischen RMQ1 und Computer während der Wiederherstellung nicht. Andernfalls kann das Gerät beschädigt werden.
-
-- Wenn das Gerät nach dem Flashen automatisch neu starten soll, navigieren Sie vor Beginn zu **Settings** -> **Options** -> **Reboot to Normal Mode After Download** und aktivieren Sie diese Option. Wenn diese Option nicht aktiviert ist, müssen Sie das Gerät nach Abschluss des Flashens manuell neu starten, d. h. das Stromkabel trennen und wieder anschließen.
+- Trennen Sie das USB-C-Kabel zwischen GL-RMQ1 und Computer während der Wiederherstellung nicht. Andernfalls kann das Gerät beschädigt werden.
 
 ## Schritte zum Entbricken {#unbrick-steps}
 
 ### Windows {#windows}
 
-1. Laden Sie die U-Boot-Firmware für Ihr RMQ1-Gerät [hier](https://dl.gl-inet.com/kvm/rmq1/stable) auf Ihren Computer herunter (wählen Sie **DOWNLOAD FOR USB OTG**).
+1. Laden Sie die U-Boot-Firmware für Ihr GL-RMQ1-Gerät [hier](https://dl.gl-inet.com/kvm/rmq1/stable) auf Ihren Computer herunter (wählen Sie **DOWNLOAD FOR USB OTG**).
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 2. Installieren Sie die USB-Treiber:
 
-      * Laden Sie das Treiberpaket [hier](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) auf Ihren Computer herunter und entpacken Sie es in ein beliebiges Verzeichnis.
+      1. Laden Sie das Treiberpaket [hier](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) auf Ihren Computer herunter und entpacken Sie es in ein beliebiges Verzeichnis.
 
-      * Doppelklicken Sie auf die Datei `DriverSetup.exe`, um das Installationsprogramm auszuführen.
+      2. Doppelklicken Sie auf die Datei `DriverSetup.exe`, um das Installationsprogramm auszuführen.
 
          ![driver-1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/driver-1.png){class="glboxshadow"}
 
@@ -50,13 +59,17 @@ Bereiten Sie bitte die folgenden Werkzeuge vor, um das Gerät zu entbricken.
 
 3. Installieren Sie das AXDL-Tool.
 
-      * Laden Sie AXDL [hier](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) auf Ihren Computer herunter und entpacken Sie es in ein leicht erreichbares Verzeichnis.
+      1. Laden Sie AXDL [hier](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) auf Ihren Computer herunter und entpacken Sie es in ein leicht erreichbares Verzeichnis.
 
-      * Doppelklicken Sie auf die Datei `AXDL.exe`, um das Flashing-Tool auszuführen.
+      2. Doppelklicken Sie auf die Datei `AXDL.exe`, um das Flashing-Tool auszuführen.
 
          ![axdl-1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Öffnen Sie das AXDL-Fenster, klicken Sie auf `load.axp` und wählen Sie die in Schritt 1 heruntergeladene Firmware aus, um sie zu laden.
+4. Optional: Soll das Gerät nach dem Flashen automatisch neu starten, öffnen Sie das AXDL-Fenster und gehen Sie zu **Settings** -> **Options**. Aktivieren Sie **Reboot to normal after download** und klicken Sie auf **OK**. Andernfalls müssen Sie das Gerät nach dem Flashen manuell neu starten. Trennen Sie dazu das Stromkabel und schließen Sie es wieder an.
+
+      ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
+
+5. Öffnen Sie das AXDL-Fenster, klicken Sie auf `load.axp` und wählen Sie die in Schritt 1 heruntergeladene Firmware aus, um sie zu laden.
 
       ![axdl-2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-2.png){class="glboxshadow"}
 
@@ -64,9 +77,9 @@ Bereiten Sie bitte die folgenden Werkzeuge vor, um das Gerät zu entbricken.
 
       ![axdl-3](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-3.png){class="glboxshadow"}
 
-5. Schalten Sie Ihr KVM-Gerät aus. Halten Sie die RESET-Taste an der Unterseite des RMQ1 gedrückt und verbinden Sie das Gerät mit dem mitgelieferten USB-C-Kabel mit Ihrem Computer.
+6. Schalten Sie den GL-RMQ1 aus. Führen Sie einen Stift in die RESET-Öffnung an der Unterseite ein und **halten Sie die Taste gedrückt, während Sie den GL-RMQ1 über das mitgelieferte USB-C-Kabel mit Ihrem Computer verbinden**.
 
-6. Wenn in der Statusspalte `Downloading...` angezeigt wird, lassen Sie die RESET-Taste los.
+      Wenn in der Statusspalte `Downloading...` angezeigt wird, lassen Sie die RESET-Taste los.
 
       ![axdl-4](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-4.png){class="glboxshadow"}
 
@@ -80,7 +93,7 @@ Das offizielle AXDL-Tool ist nur für Windows verfügbar. Unter macOS und Linux 
 
 1. Installieren Sie die Rust-Toolchain über [rustup](https://rustup.rs/)
 
-2. Laden Sie die U-Boot-Firmware für Ihr RMQ1-Gerät [hier](https://dl.gl-inet.com/kvm/rmq1/stable) auf Ihren Computer herunter (wählen Sie **DOWNLOAD FOR USB OTG**).
+2. Laden Sie die U-Boot-Firmware für Ihr GL-RMQ1-Gerät [hier](https://dl.gl-inet.com/kvm/rmq1/stable) auf Ihren Computer herunter (wählen Sie **DOWNLOAD FOR USB OTG**).
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -138,17 +151,11 @@ Das offizielle AXDL-Tool ist nur für Windows verfügbar. Unter macOS und Linux 
 
       Das Tool zeigt `Waiting for device to be ready` an und wechselt in einen Wartezustand.
 
-7. Schalten Sie Ihr KVM-Gerät aus. Halten Sie die RESET-Taste an der Unterseite des RMQ1 gedrückt und verbinden Sie das Gerät mit dem mitgelieferten USB-C-Kabel mit Ihrem Computer.
+7. Schalten Sie den GL-RMQ1 aus. Führen Sie einen Stift in die RESET-Öffnung an der Unterseite ein und **halten Sie die Taste gedrückt, während Sie den GL-RMQ1 über das mitgelieferte USB-C-Kabel mit Ihrem Computer verbinden**.
 
 8. Warten Sie, bis der Flashvorgang abgeschlossen ist.
 
-      **Hinweis:** Nach Abschluss des Flashens startet das Gerät möglicherweise nicht automatisch neu. Führen Sie beim RMQ1 manuell einen **Power Cycle** durch (aus- und wieder einschalten), um die neue Firmware zu aktivieren.
-
-      **Erwartete Ausgabe**
-
-      Nach einem erfolgreichen Flashvorgang zeigt das Terminal die folgende Ausgabe an.
-
-      Hinweis: Compiler-Warnungen können gefahrlos ignoriert werden.
+      Nach dem Flashen sollte das Terminal eine Ausgabe ähnlich dem folgenden Beispiel anzeigen. Compilerwarnungen können Sie ignorieren.
 
       ```
       $ cargo run --bin axdl-cli --package axdl-cli -- --file glkvm-RMQ1-nand-1.8.1-0518-1779101289.axp --wait-for-device
@@ -175,6 +182,8 @@ Das offizielle AXDL-Tool ist nur für Windows verfügbar. Unter macOS und Linux 
       Downloading image SPL
       Done
       ```
+
+      Wenn das Gerät nach dem Flashen nicht automatisch neu startet, schalten Sie den GL-RMQ1 aus und wieder ein, damit er mit der neuen Firmware startet.
 
 ---
 

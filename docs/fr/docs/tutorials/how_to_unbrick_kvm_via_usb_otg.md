@@ -2,21 +2,32 @@
 
 Ce tutoriel explique comment restaurer un KVM GL.iNet bloqué via USB OTG. Cette méthode convient lorsque l’appareil ne peut pas être restauré par une mise à jour normale du micrologiciel ou par le mode de secours U-Boot.
 
-## Appareils pris en charge {#supported-devices}
+**Remarque :** Cette méthode s’applique uniquement au GL-RMQ1 (Comet Q). Pour les autres modèles de KVM, utilisez U-Boot. Consultez [Restaurer votre KVM avec U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md).
 
-- RMQ1
+## Modèles pris en charge {#supported-models}
 
-## Prérequis {#prerequisites}
+!!! note "Modèles pris en charge"
+    - GL-RMQ1 (Comet Q)
 
-Préparez les éléments suivants pour restaurer l’appareil.
+!!! note "Modèles non pris en charge"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
 
-- Un ordinateur sous Windows, macOS ou Ubuntu
+## Préparation {#preparation}
+
+Préparez le matériel suivant pour la restauration.
+
+- Un ordinateur sous Windows, macOS ou Ubuntu équipé d’un port USB-C prenant en charge le transfert de données
+- Une pointe à insérer dans l’orifice du bouton Reset
 
 **Remarque**
 
-- Ne branchez pas le RMQ1 à un adaptateur secteur via son port USB-C.
+- Ne branchez pas le GL-RMQ1 à un adaptateur secteur via son câble USB-C intégré.
 
-- Avant de flasher le micrologiciel, sauvegardez la partition `factory` pour conserver les données propres à l’appareil (adresse MAC, certificat, etc.). Si l’interface Web reste accessible, accédez à **Toolbox** → **Terminal** → **Access**, puis exécutez la commande suivante :
+- Avant de flasher le micrologiciel, sauvegardez la partition `factory` pour conserver les données propres à l’appareil (adresse MAC, certificat, etc.). Si l’interface Web reste accessible, accédez à **Toolbox** -> **Terminal**, cliquez sur **Access** et exécutez la commande suivante :
 
       ```
       dd if=/dev/mtd6 of=/userdata/media/factory.bin
@@ -24,23 +35,21 @@ Préparez les éléments suivants pour restaurer l’appareil.
 
       Le fichier de sauvegarde apparaît dans **Virtual Media** et peut être téléchargé sur votre ordinateur local.
 
-- Ne débranchez pas le câble USB-C entre le RMQ1 et l’ordinateur pendant la restauration, sous peine d’endommager l’appareil.
-
-- Pour que l’appareil redémarre automatiquement après le flashage, activez **Settings** → **Options** → **Reboot to Normal Mode After Download** avant de commencer. Sinon, vous devrez le redémarrer manuellement après le flashage, en débranchant puis en rebranchant le câble d’alimentation.
+- Ne débranchez pas le câble USB-C entre le GL-RMQ1 et l’ordinateur pendant la restauration, sous peine d’endommager l’appareil.
 
 ## Étapes de restauration {#unbrick-steps}
 
 ### Windows {#windows}
 
-1. Téléchargez le micrologiciel U-Boot de votre RMQ1 sur votre ordinateur depuis [cette page](https://dl.gl-inet.com/kvm/rmq1/stable) (sélectionnez **DOWNLOAD FOR USB OTG**).
+1. Téléchargez le micrologiciel U-Boot de votre GL-RMQ1 sur votre ordinateur depuis [cette page](https://dl.gl-inet.com/kvm/rmq1/stable) (sélectionnez **DOWNLOAD FOR USB OTG**).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 2. Installez les pilotes USB :
 
-      * Téléchargez le paquet de pilotes sur votre ordinateur depuis [ce lien](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) et extrayez-le dans le répertoire de votre choix.
+      1. Téléchargez le paquet de pilotes sur votre ordinateur depuis [ce lien](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) et extrayez-le dans le répertoire de votre choix.
 
-      * Double-cliquez sur `DriverSetup.exe` pour lancer le programme d’installation.
+      2. Double-cliquez sur `DriverSetup.exe` pour lancer le programme d’installation.
 
          ![Installation du pilote 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/driver-1.png){class="glboxshadow"}
 
@@ -50,13 +59,17 @@ Préparez les éléments suivants pour restaurer l’appareil.
 
 3. Installez l’outil AXDL.
 
-      * Téléchargez AXDL sur votre ordinateur depuis [ce lien](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) et extrayez-le dans un répertoire facile d’accès.
+      1. Téléchargez AXDL sur votre ordinateur depuis [ce lien](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) et extrayez-le dans un répertoire facile d’accès.
 
-      * Double-cliquez sur `AXDL.exe` pour lancer l’outil de flashage.
+      2. Double-cliquez sur `AXDL.exe` pour lancer l’outil de flashage.
 
          ![Outil AXDL 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Ouvrez le panneau AXDL, cliquez sur `load.axp`, puis sélectionnez le micrologiciel téléchargé à l’étape 1 pour le charger.
+4. Facultatif : pour redémarrer automatiquement l’appareil après le flashage, ouvrez le panneau AXDL et accédez à **Settings** -> **Options**. Activez **Reboot to normal after download**, puis cliquez sur **OK**. Si cette option est désactivée, redémarrez l’appareil manuellement après le flashage en débranchant puis en rebranchant le câble d’alimentation.
+
+      ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
+
+5. Ouvrez le panneau AXDL, cliquez sur `load.axp`, puis sélectionnez le micrologiciel téléchargé à l’étape 1 pour le charger.
 
       ![Outil AXDL 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-2.png){class="glboxshadow"}
 
@@ -64,9 +77,9 @@ Préparez les éléments suivants pour restaurer l’appareil.
 
       ![Outil AXDL 3](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-3.png){class="glboxshadow"}
 
-5. Éteignez votre KVM. Maintenez le bouton RESET sous le RMQ1 enfoncé et connectez l’appareil à votre ordinateur avec le câble USB-C fourni.
+6. Éteignez le GL-RMQ1. Insérez une pointe dans l’orifice RESET sous l’appareil et **maintenez le bouton enfoncé pendant que vous raccordez le GL-RMQ1 à votre ordinateur avec le câble USB-C fourni**.
 
-6. Lorsque `Downloading...` apparaît dans la colonne d’état, relâchez le bouton RESET.
+      Lorsque `Downloading...` apparaît dans la colonne d’état, relâchez le bouton RESET.
 
       ![Outil AXDL 4](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-4.png){class="glboxshadow"}
 
@@ -80,7 +93,7 @@ L’outil officiel AXDL est réservé à Windows. Sous macOS et Linux, vous pouv
 
 1. Installez la chaîne d’outils Rust avec [rustup](https://rustup.rs/).
 
-2. Téléchargez le micrologiciel U-Boot de votre RMQ1 sur votre ordinateur depuis [cette page](https://dl.gl-inet.com/kvm/rmq1/stable) (sélectionnez **DOWNLOAD FOR USB OTG**).
+2. Téléchargez le micrologiciel U-Boot de votre GL-RMQ1 sur votre ordinateur depuis [cette page](https://dl.gl-inet.com/kvm/rmq1/stable) (sélectionnez **DOWNLOAD FOR USB OTG**).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -138,17 +151,11 @@ L’outil officiel AXDL est réservé à Windows. Sous macOS et Linux, vous pouv
 
       L’outil affiche `Waiting for device to be ready` et attend la connexion de l’appareil.
 
-7. Éteignez votre KVM. Maintenez le bouton RESET sous le RMQ1 enfoncé et connectez l’appareil à votre ordinateur avec le câble USB-C fourni.
+7. Éteignez le GL-RMQ1. Insérez une pointe dans l’orifice RESET sous l’appareil et **maintenez le bouton enfoncé pendant que vous raccordez le GL-RMQ1 à votre ordinateur avec le câble USB-C fourni**.
 
 8. Attendez la fin du flashage.
 
-      **Remarque :** L’appareil peut ne pas redémarrer automatiquement après le flashage. **Coupez puis rétablissez son alimentation** pour activer le nouveau micrologiciel.
-
-      **Sortie attendue**
-
-      Après un flashage réussi, le terminal affiche la sortie ci-dessous.
-
-      Remarque : les avertissements du compilateur peuvent être ignorés.
+      Une fois le flashage terminé, le terminal devrait afficher un résultat similaire à celui qui suit. Vous pouvez ignorer les avertissements du compilateur.
 
       ```
       $ cargo run --bin axdl-cli --package axdl-cli -- --file glkvm-RMQ1-nand-1.8.1-0518-1779101289.axp --wait-for-device
@@ -175,6 +182,8 @@ L’outil officiel AXDL est réservé à Windows. Sous macOS et Linux, vous pouv
       Downloading image SPL
       Done
       ```
+
+      Si l’appareil ne redémarre pas automatiquement après le flashage, éteignez puis rallumez le GL-RMQ1 pour démarrer avec le nouveau micrologiciel.
 
 ---
 

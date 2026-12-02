@@ -2,21 +2,32 @@
 
 Den här guiden beskriver hur du återställer en obrukbar GL.iNet KVM-enhet via USB OTG. Metoden passar när KVM-enheten har blivit obrukbar och inte kan återställas via en vanlig firmwareuppdatering eller U-Boot-felsäkerhetsläget.
 
-## Enheter som stöds {#supported-devices}
+**Obs!** Den här metoden gäller endast GL-RMQ1 (Comet Q). Använd U-Boot för att återställa andra KVM-modeller. Se [Återställ en obrukbar KVM med U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md).
 
-- RMQ1
+## Modeller som stöds {#supported-models}
 
-## Förutsättningar {#prerequisites}
+!!! note "Modeller som stöds"
+    - GL-RMQ1 (Comet Q)
 
-Förbered följande verktyg för att återställa enheten.
+!!! note "Modeller som inte stöds"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
 
-- En dator med Windows, macOS eller Ubuntu
+## Förberedelser {#preparation}
+
+Förbered följande för återställningen.
+
+- En dator med Windows, macOS eller Ubuntu och en USB-C-port som stöder dataöverföring
+- En nål som passar i hålet för återställningsknappen
 
 **Obs!**
 
-- Anslut inte RMQ1 till en nätadapter via dess USB-C-port.
+- Anslut inte GL-RMQ1 till en strömadapter via den inbyggda USB-C-kabeln.
 
-- Innan du flashar firmwaren ska du säkerhetskopiera partitionen `factory` för att bevara enhetsspecifika data (som MAC-adress och certifikat). Om webbgränssnittet fortfarande är tillgängligt går du till **Toolbox** → **Terminal** → **Access** och kör följande kommando:
+- Innan du flashar firmwaren ska du säkerhetskopiera partitionen `factory` för att bevara enhetsspecifika data (som MAC-adress och certifikat). Om webbgränssnittet fortfarande är tillgängligt går du till **Toolbox** -> **Terminal**, klickar på **Access** och kör följande kommando:
 
       ```
       dd if=/dev/mtd6 of=/userdata/media/factory.bin
@@ -24,23 +35,21 @@ Förbered följande verktyg för att återställa enheten.
 
       Säkerhetskopian visas under **Virtual Media** och kan laddas ned till din lokala dator.
 
-- Koppla inte bort USB-C-kabeln mellan RMQ1 och datorn under återställningen, eftersom enheten då kan skadas.
-
-- Om du vill att enheten ska starta om automatiskt efter flashningen går du till **Settings** → **Options** → **Reboot to Normal Mode After Download** och aktiverar alternativet innan du börjar. Om alternativet inte är aktiverat måste du starta om enheten manuellt när flashningen är klar (dvs. genom att koppla bort och återansluta strömkabeln).
+- Koppla inte bort USB-C-kabeln mellan GL-RMQ1 och datorn under återställningen, eftersom enheten då kan skadas.
 
 ## Steg för återställning {#unbrick-steps}
 
 ### Windows {#windows}
 
-1. Ladda ned U-Boot-firmwaren för din RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable) (välj **DOWNLOAD FOR USB OTG**).
+1. Ladda ned U-Boot-firmwaren för din GL-RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable) (välj **DOWNLOAD FOR USB OTG**).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 2. Installera USB-drivrutinerna:
 
-      * Ladda ned drivrutinspaketet till datorn [här](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) och packa upp det i valfri katalog.
+      1. Ladda ned drivrutinspaketet till datorn [här](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) och packa upp det i valfri katalog.
 
-      * Dubbelklicka på filen `DriverSetup.exe` för att köra installationsprogrammet.
+      2. Dubbelklicka på filen `DriverSetup.exe` för att köra installationsprogrammet.
 
          ![Drivrutin 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/driver-1.png){class="glboxshadow"}
 
@@ -50,13 +59,17 @@ Förbered följande verktyg för att återställa enheten.
 
 3. Installera verktyget AXDL.
 
-      * Ladda ned AXDL till datorn [här](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) och packa upp det i en lättåtkomlig katalog.
+      1. Ladda ned AXDL till datorn [här](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) och packa upp det i en lättåtkomlig katalog.
 
-      * Dubbelklicka på filen `AXDL.exe` för att köra flashverktyget.
+      2. Dubbelklicka på filen `AXDL.exe` för att köra flashverktyget.
 
          ![AXDL 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Öppna AXDL-panelen, klicka på `load.axp` och välj den firmware som du laddade ned i steg 1 för att ladda upp den.
+4. Valfritt: Öppna AXDL-panelen och gå till **Settings** -> **Options** om du vill att enheten ska starta om automatiskt efter flashningen. Aktivera **Reboot to normal after download** och klicka på **OK**. Om alternativet är avstängt måste du starta om enheten manuellt efter flashningen genom att koppla bort och återansluta strömkabeln.
+
+      ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
+
+5. Öppna AXDL-panelen, klicka på `load.axp` och välj den firmware som du laddade ned i steg 1 för att ladda upp den.
 
       ![AXDL 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-2.png){class="glboxshadow"}
 
@@ -64,9 +77,9 @@ Förbered följande verktyg för att återställa enheten.
 
       ![AXDL 3](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-3.png){class="glboxshadow"}
 
-5. Stäng av KVM-enheten. Håll in återställningsknappen (RESET) på undersidan av RMQ1 och anslut enheten till datorn med den medföljande USB-C-kabeln.
+6. Stäng av GL-RMQ1. För in en nål i hålet för RESET-knappen på undersidan och **håll knappen intryckt medan du ansluter GL-RMQ1 till datorn med den medföljande USB-C-kabeln**.
 
-6. När `Downloading...` visas i statuskolumnen släpper du återställningsknappen.
+      När `Downloading...` visas i statuskolumnen släpper du återställningsknappen.
 
       ![AXDL 4](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-4.png){class="glboxshadow"}
 
@@ -80,7 +93,7 @@ Det officiella verktyget AXDL finns bara för Windows. För macOS och Linux kan 
 
 1. Installera Rust-verktygskedjan via [rustup](https://rustup.rs/)
 
-2. Ladda ned U-Boot-firmwaren för din RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable) (välj **DOWNLOAD FOR USB OTG**).
+2. Ladda ned U-Boot-firmwaren för din GL-RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable) (välj **DOWNLOAD FOR USB OTG**).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -138,17 +151,11 @@ Det officiella verktyget AXDL finns bara för Windows. För macOS och Linux kan 
 
       Verktyget visar `Waiting for device to be ready` och väntar.
 
-7. Stäng av KVM-enheten. Håll in återställningsknappen (RESET) på undersidan av RMQ1 och anslut enheten till datorn med den medföljande USB-C-kabeln.
+7. Stäng av GL-RMQ1. För in en nål i hålet för RESET-knappen på undersidan och **håll knappen intryckt medan du ansluter GL-RMQ1 till datorn med den medföljande USB-C-kabeln**.
 
 8. Vänta tills flashningen är klar.
 
-      **Obs!** När flashningen är klar kanske enheten inte startar om automatiskt. Gör en manuell **strömcykling** (stäng av och slå på) av RMQ1 för att aktivera den nya firmwaren.
-
-      **Förväntade utdata**
-
-      Efter en lyckad flashning visar terminalen utdata enligt nedan.
-
-      Obs! Kompilatorvarningar kan ignoreras.
+      När flashningen är klar bör terminalen visa utdata som liknar exemplet nedan. Du kan ignorera kompilatorvarningarna.
 
       ```
       $ cargo run --bin axdl-cli --package axdl-cli -- --file glkvm-RMQ1-nand-1.8.1-0518-1779101289.axp --wait-for-device
@@ -175,6 +182,8 @@ Det officiella verktyget AXDL finns bara för Windows. För macOS och Linux kan 
       Downloading image SPL
       Done
       ```
+
+      Om enheten inte startar om automatiskt efter flashningen stänger du av och slår på GL-RMQ1 så att den startar med den nya firmwaren.
 
 ---
 

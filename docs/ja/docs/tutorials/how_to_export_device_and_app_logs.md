@@ -16,9 +16,9 @@ KVM コンソールにログインし、**Help** をクリックして、**Expor
 
 ![web app log](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/web_app_log.png){class="glboxshadow"}
 
-モバイル アプリの場合は、GLKVM アプリにログインし、**Settings** -> **Help Center** に移動して、**Export Logs** をクリックします。
+モバイル アプリの場合は、GLKVM アプリにログインし、**Settings** に移動して、**Export Logs** をクリックします。
 
-![ios app log](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow"}
+![ios app log](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow" width=450}
 
 ---
 

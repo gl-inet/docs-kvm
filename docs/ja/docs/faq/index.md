@@ -40,7 +40,7 @@
 ## デバイスの電源の問題 {#device-power-issues}
 
 * [KVM の電源が入らない場合はどうすればよいですか](power_cable_connected_but_device_unpowered.md)
-* [KVM がブリックされている場合はどうすればよいですか](debrick.md)
+* [KVM がブリックされている場合はどうすればよいですか](how_to_unbrick_kvm_via_u-boot.md)
 
 ## GLKVM アプリの問題 {#glkvm-app-issues}
 

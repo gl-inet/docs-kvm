@@ -40,7 +40,7 @@ Si votre question ne figure pas ci-dessous, contactez notre assistance technique
 ## Problèmes d’alimentation {#device-power-issues}
 
 * [L’appareil ne s’allume pas](power_cable_connected_but_device_unpowered.md)
-* [Restaurer un KVM via U-Boot](debrick.md)
+* [Restaurer un KVM via U-Boot](how_to_unbrick_kvm_via_u-boot.md)
 
 ## Problèmes avec l’application GLKVM {#glkvm-app-issues}
 

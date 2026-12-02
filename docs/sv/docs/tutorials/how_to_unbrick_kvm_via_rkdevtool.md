@@ -2,6 +2,20 @@
 
 Den här guiden visar hur du återställer en obrukbar GL.iNet KVM med verktyget RKDevTool. Den gäller när KVM-enheten har blivit obrukbar och inte kan återställas via vanliga firmwareuppdateringar eller U-Boot-felsäkerhetsläget.
 
+**Obs!** GL-RMQ1 (Comet Q) stöder inte flashning av firmware via RKDevTool. Återställ enheten via USB OTG. Se [Så återställer du en obrukbar KVM via USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Modeller som stöds {#supported-models}
+
+!!! note "Modeller som stöds"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Modeller som inte stöds"
+    - GL-RMQ1 (Comet Q)
+
 ## Förberedelser {#preparation}
 
 Förbered följande verktyg för återställningen.

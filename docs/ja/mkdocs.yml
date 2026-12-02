@@ -25,6 +25,8 @@ plugins:
   - git-revision-date-localized
   - redirects:
       redirect_maps:
+        "faq/debrick.md": "faq/how_to_unbrick_kvm_via_u-boot.md"
+        "tutorials/how_to_debrick_kvm_via_rkdevtool.md": "tutorials/how_to_unbrick_kvm_via_rkdevtool.md"
         "faq/what_devices_can_glinet_kvm_control.md": "faq/quick_faqs_about_glinet_kvm.md"
         "faq/frequently_askedquestions_about_glinet_kvm.md": "faq/quick_faqs_about_glinet_kvm.md"
         "faq/power_on_off_control.md": "faq/quick_faqs_about_glinet_kvm.md"
@@ -205,7 +207,7 @@ nav:
           - クラウドアカウントを削除する: faq/delete_cloud_account.md
       - デバイスの電源の問題:
           - デバイスの電源が入らない: faq/power_cable_connected_but_device_unpowered.md
-          - デバイスを復旧する: faq/debrick.md
+          - デバイスを復旧する: faq/how_to_unbrick_kvm_via_u-boot.md
       - GLKVM アプリの問題:
           - デバイスが見つかりませんでした: faq/no_device_is_found_in_the_glkvm_app.md
           - デバイスのバインドに失敗しました: faq/failed_to_bind_device_to_glkvm_app.md
@@ -253,8 +255,8 @@ nav:
           - ZeroTier 経由で KVM にリモートアクセスする方法: faq/remote_access_via_zerotier.md
           - NetBird 経由で KVM にリモートアクセスする方法: faq/remote_access_via_netbird.md
       - トラブルシューティング:
-          - U-Boot 経由で KVM のブリックを解除する方法: faq/debrick.md
-          - RKDevTool 経由で KVM のブリックを解除する方法: tutorials/how_to_debrick_kvm_via_rkdevtool.md
+          - U-Boot 経由で KVM のブリックを解除する方法: faq/how_to_unbrick_kvm_via_u-boot.md
+          - RKDevTool 経由で KVM のブリックを解除する方法: tutorials/how_to_unbrick_kvm_via_rkdevtool.md
           - USB OTG 経由で KVM を復旧する方法: tutorials/how_to_unbrick_kvm_via_usb_otg.md
           - デバイスとアプリのログをエクスポートする方法: tutorials/how_to_export_device_and_app_logs.md
           - セルラーログをエクスポートする方法: tutorials/how_to_export_cellular_logs.md

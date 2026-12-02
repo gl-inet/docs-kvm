@@ -40,7 +40,7 @@ Wenn Ihre Frage unten nicht aufgeführt ist, wenden Sie sich bitte an unser tech
 ## Probleme mit der Stromversorgung {#device-power-issues}
 
 * [Was kann ich tun, wenn sich mein KVM nicht einschaltet](power_cable_connected_but_device_unpowered.md)
-* [Was kann ich tun, wenn mein KVM gebrickt ist](debrick.md)
+* [Was kann ich tun, wenn mein KVM gebrickt ist](how_to_unbrick_kvm_via_u-boot.md)
 
 ## Probleme mit der GLKVM-App {#glkvm-app-issues}
 

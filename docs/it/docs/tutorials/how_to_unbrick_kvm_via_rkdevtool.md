@@ -2,6 +2,20 @@
 
 Questo tutorial spiega come ripristinare un KVM GL.iNet con RKDevTool. Si applica ai casi in cui il KVM è bloccato e non può essere ripristinato tramite un normale aggiornamento del firmware o la modalità di ripristino U-Boot.
 
+**Nota:** Il GL-RMQ1 (Comet Q) non supporta l'installazione del firmware tramite RKDevTool. Ripristinalo tramite USB OTG. Consulta [Come ripristinare il KVM tramite USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Modelli supportati {#supported-models}
+
+!!! note "Modelli supportati"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Modelli non supportati"
+    - GL-RMQ1 (Comet Q)
+
 ## Preparazione {#preparation}
 
 Prepara i seguenti strumenti per il ripristino.

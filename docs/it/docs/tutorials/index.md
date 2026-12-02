@@ -39,8 +39,8 @@ Scopri come usare correttamente i nostri dispositivi e risolvere i problemi con 
 
 ## Risoluzione dei problemi {#troubleshooting}
 
-* [Come ripristinare il KVM tramite U-Boot](../faq/debrick.md)
-* [Come ripristinare il KVM tramite RKDevTool](how_to_debrick_kvm_via_rkdevtool.md)
+* [Come ripristinare il KVM tramite U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md)
+* [Come ripristinare il KVM tramite RKDevTool](how_to_unbrick_kvm_via_rkdevtool.md)
 * [Come ripristinare il KVM tramite USB OTG](how_to_unbrick_kvm_via_usb_otg.md)
 * [Come esportare i log del dispositivo e dell'app](how_to_export_device_and_app_logs.md)
 * [Come esportare i log della connessione cellulare](how_to_export_cellular_logs.md)

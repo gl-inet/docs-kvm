@@ -2,6 +2,20 @@
 
 In diesem Tutorial erfahren Sie, wie Sie ein GL.iNet KVM mit RKDevTool debricken. Es gilt für Fälle, in denen das KVM nicht mehr startet und weder über reguläre Firmware-Updates noch über den U-Boot-Failsafe-Modus wiederhergestellt werden kann.
 
+**Hinweis:** GL-RMQ1 (Comet Q) unterstützt das Flashen der Firmware über RKDevTool nicht. Stellen Sie das Gerät über USB OTG wieder her. Siehe [KVM über USB OTG entbricken](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Unterstützte Modelle {#supported-models}
+
+!!! note "Unterstützte Modelle"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Nicht unterstützte Modelle"
+    - GL-RMQ1 (Comet Q)
+
 ## Vorbereitung {#preparation}
 
 Bereiten Sie die folgenden Werkzeuge für das Debricking vor.
