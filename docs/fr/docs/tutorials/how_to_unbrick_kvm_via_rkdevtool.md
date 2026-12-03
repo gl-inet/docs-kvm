@@ -2,6 +2,20 @@
 
 Ce tutoriel explique comment restaurer un KVM GL.iNet bloqué à l’aide de RKDevTool. Cette méthode s’applique lorsque l’appareil ne peut pas être récupéré par une mise à jour normale du micrologiciel ou par le mode de secours U-Boot.
 
+**Remarque :** Le GL-RMQ1 (Comet Q) ne prend pas en charge l’installation du micrologiciel via RKDevTool. Restaurez-le via USB OTG. Consultez [Restaurer un KVM via USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Modèles pris en charge {#supported-models}
+
+!!! note "Modèles pris en charge"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Modèles non pris en charge"
+    - GL-RMQ1 (Comet Q)
+
 ## Préparation {#preparation}
 
 Préparez les éléments suivants pour la restauration.

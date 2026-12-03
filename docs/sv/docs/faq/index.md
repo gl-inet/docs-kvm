@@ -40,7 +40,7 @@ Om din fråga inte finns med nedan kan du kontakta vårt tekniska supportteam f�
 ## Problem med strömförsörjningen {#device-power-issues}
 
 * [Vad gör jag om min KVM inte startar?](power_cable_connected_but_device_unpowered.md)
-* [Vad gör jag om min KVM har blivit obrukbar?](debrick.md)
+* [Vad gör jag om min KVM har blivit obrukbar?](how_to_unbrick_kvm_via_u-boot.md)
 
 ## Problem med GLKVM-appen {#glkvm-app-issues}
 

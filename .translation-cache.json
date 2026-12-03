@@ -63,59 +63,59 @@
     "targets": {
       "de": {
         "model": "codex",
-        "updated_at": 1795391357,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "517f788fbc851d77168e56671497ba827393bf1034d0e2fc19a177088d138097",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342076,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "ea12ecc1932aae38fc11caae30ddc71e2b9bbc10c62e259ae6d7602719b3707e",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "ja": {
         "model": "codex",
-        "updated_at": 1795391361,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "7ee386713cb978c951c97a73167412ef6dbdc753187308e19b96c3abea4d29b7",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342083,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "6e016c7d8b3f0a68af23ad0e766ec08637eafafd0a13dbd850f4ee5c06d0ef77",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "es": {
         "model": "codex",
-        "updated_at": 1795391358,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "87c3edb43c7ccfb3b4fa542cd809ab94329fbf69964424bbb129d5f06acec7f1",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342078,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "26a11240733100c786aa1091c1c8c389252c8938f0bf938d78ec0168b6b04726",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "fr": {
         "model": "codex",
-        "updated_at": 1795391359,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "d0e24eddab9516a2a1684d403116771238c5b6e0cb767ecf8fefb84563bdf023",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342080,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "a75e8a8ad3da116bf698217a6be56ead8eb5cf60247385d9399b2a060f427ba0",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "it": {
         "model": "codex",
-        "updated_at": 1795391360,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "f29d7e0c0a216e5baa0414b2caa452289afbe1202dac90c454c0e4e77b3f979b",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342081,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "09eb9a279c131b03396e17edd29a90d197ea5a0d84d8fb58d703a6a645227a5b",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "pl": {
         "model": "codex",
-        "updated_at": 1795391363,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "b38c468a41d9255f0571c30ba647ca1344a36ebe229068595c07855af5b586f3",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342086,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "bb5b50433dac6854fc15df33652de87989224391365865431aa585b9928329d0",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "nl": {
         "model": "codex",
-        "updated_at": 1795391362,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "7e2745ab8e5c232d7ce2925f94848507c4fc18861d8c598964fbc8be23720a93",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342085,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "b64c8e732b854a100cef092d2379f6b1cca67b1ccbda5cc62d5414b4204b5ee3",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       },
       "sv": {
         "model": "codex",
-        "updated_at": 1795391364,
-        "source_hash": "c6bbef22cdbc87a23edcfb9141b1b1fe0ecf39c06c2ae116dd771b81b13d8629",
-        "target_hash": "762a59ed7970251895485aba9208ecb2db05b2ff614dfffceaaa423fde7e7ac0",
-        "source_blob": "0001e534a6cf543c4db2c1ecb825d36ba17a93c5"
+        "updated_at": 1796342088,
+        "source_hash": "e90a115cecb3d387afba38444fc86b98993083ec47646daa5e0aafb018f2036a",
+        "target_hash": "f28370f4f554b97db1e92cd73961c01bde98aa8c3f337bfd742eeed495590d69",
+        "source_blob": "f43b5e9070dee8af7acd65524e23522376a7fdec"
       }
     }
   },
@@ -296,66 +296,6 @@
         "source_hash": "19bd8529a1339b8d369ccf5c840ff93fc8260c78b2c4c5fef2d02162eb0c9d52",
         "source_blob": "69957a93bc7b3197873913948540df4cfd144366",
         "target_hash": "76dfc58602178e0b21d30ea3760e6615c9642002b1932b4f31787b0a270f55b1"
-      }
-    }
-  },
-  "docs/en/docs/faq/debrick.md": {
-    "targets": {
-      "de": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "6c77e7ea96dd2a676732ef5ed0b5681ede86e422aed52f92e4583756fca5edbd"
-      },
-      "ja": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "4f3a0a3879a11482b4c866dd72add25e0d25fad45cbf2fcba70b680b3c2a2fa6"
-      },
-      "es": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "9678aa3cf0d9e3cf17aad42e912aa6566487205886560ecf74697f3f5081bf79"
-      },
-      "fr": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "4d332eb47beda56e4b78e794d705b1dd9d99f6f123261be05b60c1b84a647faf"
-      },
-      "it": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "f596e8e4061b7e371c06fdd46a511b6755f341769834dce42945419e0659ee46"
-      },
-      "pl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "9ca16ea5a62bc5c28021ee650da09118907a868059ceb547ee8d75dbaa8158b3"
-      },
-      "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "3580c0225d7aa9cf047161e68eb788ea0425815155dc3f9c838f7762a2a6200b"
-      },
-      "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "2e78d307567fae6d141c236abbf0cdf3a7f22bae60426c33b46e4e80019fb42f",
-        "source_blob": "fc2e9c94b740b0aa539e40a5d71104573f9e2306",
-        "target_hash": "0ba3b7b392fbe4d449511b1effd519e9e37c17048803f586ce1b900fab5dca94"
       }
     }
   },
@@ -843,59 +783,59 @@
     "targets": {
       "de": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "a6ecd1fd7e0af9c3780cab09e78b23a6defe388f1fcedb5b5b947dddb24e386a",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342073,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "db28398b1fc6dfbf8afb1a5d62add84aea2ba86c428f51ffe7aa5e19bbf06a6b",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "ja": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "0a12aa7a8ffe14d9708aba0cd9c253de90f70979ee9e1cfcd02a800fdbd968bd",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342073,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "9b69e6825155aa38b622c4d7102f0e344a602b02251d4ea96483a7590af5d7ab",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "es": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "5cda76105a218251a9ca6f5565b4a29a035aab9fb84b3651a7c56f7264e076c8",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342073,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "5c5e6b96594433884bc143702cc102751469ff503ae949825d62abdf8f5fe0d5",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "fr": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "7a40614f1c6c1bd07731c89eb03c24cf0033cbc4e8a641799eadd7546f562d6c",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342073,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "33e42a02b97442e17f802d24fe10f7fb6dd42647702d7027e6a2e83fd74e50ee",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "it": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "855a34c695b981c8de678ea86e53791a6b8d346b8fcf9a2a4417a44286975ed6",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342073,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "d9b14dced9191c9d44b8f4878f03ba914f7b21d48fdc1a7ebedc8b917a213e92",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "pl": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "2c85d93bfa65c2e0f9f891881d144a120e277ef5c12fee90c3737cdff8a2deff",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342074,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "5c18040d8b592e01e969da1854ca730d160ab6b9df7392de2f0df9e9d96fdf25",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "nl": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "fd8be6638f7ce8bee91cd35a183e6d30a777692c2bebddc10953c2b9f2de9341",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342073,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "a39db292ca8c8bc0b7dd8bbc515ee1f3c8199aa6170956bda46bd532b1c599e4",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       },
       "sv": {
         "model": "codex",
-        "updated_at": 1795391356,
-        "source_hash": "9d958175fc6d6fb4a01fc06eebfe85f6f8526100cb3cd7482600d750c8b038de",
-        "target_hash": "6d9bfa5b36f5ab54eef3a17614aabf250e908dcd19ebd572542d418fa4a8783f",
-        "source_blob": "e9cd669d73f0874e67e7ad864c35fee715299e11"
+        "updated_at": 1796342074,
+        "source_hash": "f762fbc275d90f615c2902b59d2fc13b92f22dd162e42bb33298c281d1e83c05",
+        "target_hash": "3ba045843850a9c55e9a4d8414d406632380ed2257543f2be2019bac68ef44d1",
+        "source_blob": "754f2d90b85294b11bdcba73ee193c4a29c47fe0"
       }
     }
   },
@@ -1202,60 +1142,60 @@
   "docs/en/docs/faq/privacy_error_from_your_browser.md": {
     "targets": {
       "de": {
-        "model": "gpt-6",
-        "updated_at": 1792139366,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "9fb97b1c4e8c531835134ea5b0a242f9c0320a0defafb6eb733c921cfaa1c407"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "de867ec94dbd94ff55b000fb2bd9a106732dcc68d4f83b26103107640dfbc6b9",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "ja": {
-        "model": "gpt-6",
-        "updated_at": 1792139366,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "e2666b88231a984bee6e4c31696c3d630eda4512e397d0f171e17d471cdc5990"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "f7688a35c4706885ccde9570c0fbf12616bd4c508223ef1531d99d15bdcd0aac",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "es": {
-        "model": "gpt-6",
-        "updated_at": 1792139366,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "6ae6d54448f4b890e9162ff6da6c4bb70c5fdf9c37b8c55d41e73dedf89455c7"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "997e29b9789c21fc7afd053fcbcc9e091caa0924eb55e1953e07ef1af3fc5fbb",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "fr": {
         "model": "codex",
-        "updated_at": 1792142549,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "696a12fe0ebde754cfd777af0bb3a7e5f34f5baeef39fc611ddc5a9331724094"
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "911fb23bfba598193166ff35700a427e535f2d457c6f299df7f7dc485bc07f40",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "it": {
         "model": "codex",
-        "updated_at": 1792144005,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "1eb6a3cce9ac52d0d7669d2e87991f32098afb6a99e7cadd126e4e4da85fe240"
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "018728b53fb0e68b54fab0926ab96b451611232d260fe81e928f189eeb8f813c",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "pl": {
         "model": "codex",
-        "updated_at": 1792145213,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "0f5b07069a935e86c2ac9ad7132913f178ea9085eb393a632aa8e32e684af4b5"
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "10eaa8ee4e48dd91dbae0c3e7d759827d202835457b49c2f6429d627c8686ba1",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "9a2c318c84bc9cc43f15b78d114c84f0292ab827d99157248fe04d08782dae77"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "d89b76c6498eec3a850b83b8a0d54f265bd25d220fe4a4a7cf77e3de2a591ece",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       },
       "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "8049a0d61d8c48840346d3294baaec62ee4c4e4d57746042df802811d397f7a4",
-        "source_blob": "0f2f22519500d137f426a28ef625cac5fffcdc03",
-        "target_hash": "0d616a1253c42ee036bfecc5b8a01740da4a4bd53991408783dfa4e5b596842a"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "b2e362ba504c844f9e06e17de74f6ea04e48b7595e60aeca8089f6a403925cda",
+        "target_hash": "a54086ba427440283698c1422c324584f334e39ac22dec76fe7b31bd83ad073f",
+        "source_blob": "b7cd1d08133df99c796cd2586695663a8a75e6f3"
       }
     }
   },
@@ -2819,66 +2759,6 @@
       }
     }
   },
-  "docs/en/docs/tutorials/how_to_debrick_kvm_via_rkdevtool.md": {
-    "targets": {
-      "de": {
-        "model": "pre-existing",
-        "updated_at": 1785325473,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "fe651f60878ce0817b43edf2f7f3f0f2c01c134c3fcf09d8559e545bc6e30ccd"
-      },
-      "ja": {
-        "model": "gpt-5-codex",
-        "updated_at": 1787215459,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "2e65fe16ef374d972f6c563e40d3fccd6f1c2589722d40d71344ff2fabccddf4"
-      },
-      "es": {
-        "model": "gpt-6",
-        "updated_at": 1792054801,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "24bc660c90a3aecf2a00ca85aa237799c7b3971c5fe48ec3a5358439f97db96d"
-      },
-      "fr": {
-        "model": "codex",
-        "updated_at": 1792142549,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "133399d559651ddbee471bb0363b6e5a3964a6e063e612f0d8911d88caf39e0c"
-      },
-      "it": {
-        "model": "codex",
-        "updated_at": 1792144005,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "5015ee3bcf0a9fce6ea07198065beb36f95c5ff2db8239cb5b4346d4534c094d"
-      },
-      "pl": {
-        "model": "codex",
-        "updated_at": 1792145213,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "3017874ea95ea5330d54b432bd3c03c4846baea6b9afe7e2856b0d12ea25ee52"
-      },
-      "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "c630bb79625aabd4bb3853ce04c1f4098720248cfa6640740d8a1d0e02518757"
-      },
-      "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "34676a3b41326dfe8e92a461cbf7f89b78f69742bc9bbd43df7092e6c2ad8588",
-        "source_blob": "dda99568f9ef89e7ae9f5e3e0a3dcdb93a264048",
-        "target_hash": "6fbeece4718f943e9423d9b73308d9d2560a62bc10ad8ab89f44acf0e499bd40"
-      }
-    }
-  },
   "docs/en/docs/tutorials/how_to_disable_ping_icmp_packets.md": {
     "targets": {
       "de": {
@@ -3002,60 +2882,60 @@
   "docs/en/docs/tutorials/how_to_export_device_and_app_logs.md": {
     "targets": {
       "de": {
-        "model": "pre-existing",
-        "updated_at": 1785319521,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "45a9c75d3e1b21af7b6235655d104109aaf86b42dfa3c075dd8b4d8548c78806"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "551dbc6dff6b7fb27dcc3d5ba0da0dec66e4998eae702d2b6acffed97fa7b280",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "ja": {
-        "model": "gpt-5-codex",
-        "updated_at": 1787215459,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "35e56c3202e4cc7085c7a03c38f5aae3647505e1d165911c92b1abefc0dbd1c8"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "301db5ff610a8c5251eef0f4146787f225cb8a6ac1c530ae53296bd62a11b5da",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "es": {
-        "model": "gpt-6",
-        "updated_at": 1792054801,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "c202679e51dedd7547bd7beb5f3fba386c5e7e6dfbc635ff0c43d8025d7bcbbd"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "866586a39b8d07b8b7961d4174f179a0b3ad35b59cedc732890d90b28180ea45",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "fr": {
         "model": "codex",
-        "updated_at": 1792142549,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "be8f2ef497ef3def67ca26d20edf1829bd5dbdf1274dbbead42da1615c91ad7c"
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "df02bd9307004a255b80fd6382e9511a113589a92b8d2c0962e1a9bda1be3353",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "it": {
         "model": "codex",
-        "updated_at": 1792144005,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "d2602953531604e0968c8b34fa158db85f37468b009f88a0e258b73c072477dc"
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "084af7c49dc6002ccc7001cd06091b7391ae90ada4ca22c58d1526df46aad9f9",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "pl": {
         "model": "codex",
-        "updated_at": 1792145213,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "60cb388a515cc073a9ceeae372be681314d2d7414d9b9449c450a3b657a0c763"
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "9158e6c89c0b98a3bc6d040c4d98a94cb36cc6a1324e8c197681b54d0eabe4df",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "0bc30c37cdf8fb6ddcb8bf132747e4acc7e0618b3d1bb59337173b93505eef95"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "fdfe70d94aa4222cbe5c4d28599166219942b0e9df066f52dd3d3f7aa15ca3ad",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       },
       "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "534182178eef161648d4ec1a55552b95cf376f5a24ff5bdc57fafa21e8f3b1c1",
-        "source_blob": "dab46db104cf165d6adb8abd7bfbeb55ff251923",
-        "target_hash": "3987ebdfacc356c9db32b836c7483cc834b7472419bb6a113073b62ca8699e11"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "5ded5780b10390ae3022b0320a903498f8415c6efe6244880d691f5129d02663",
+        "target_hash": "3005522a9b6d0625c98fc8a21eb3d681d6fd7c53c9c24b37a7a7ed9a284c8cb1",
+        "source_blob": "212325888ceac18f9b470f94886bd176dcf2b34f"
       }
     }
   },
@@ -3482,60 +3362,60 @@
   "docs/en/docs/tutorials/how_to_unbrick_kvm_via_usb_otg.md": {
     "targets": {
       "de": {
-        "model": "gpt-6",
-        "updated_at": 1792139366,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "740794897c50db75e680511248052c0caea92298ba0ffea550c1fc2d670cba25"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "4754faeb3191809d095cb40a7b72b445d5933122fc25d41f050a7d9c93c830a3",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "ja": {
-        "model": "gpt-6",
-        "updated_at": 1792139366,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "4356081f944f013d913dbdea18a20a6a057d5ba3336a87af91720ac9c41460cf"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "21d7b342ea7160f4a24a141d5e5195dbd8aa5b3cabf96318e6711c68d46d0424",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "es": {
-        "model": "gpt-6",
-        "updated_at": 1792139366,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "5f3a3a26bf253bc4e6c2bb162ba10f20f27ac3f816e73c06d875ab019a5949d2"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "527e9f53c3bc6bb86b1c3b06d97a9f45efe67097178c80dcd6a2ec8a1522bccf",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "fr": {
         "model": "codex",
-        "updated_at": 1792142549,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "d8f507130c374fb9a3359b8342e25a7044b2dad09a9769f33f8253dbb7a4c24a"
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "9e6b9ed5320853b5f4561bfb8ce0e70406aaa23c94d44520a3cc87b6e24692b0",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "it": {
         "model": "codex",
-        "updated_at": 1792144005,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "d3f005fe9fafe80ec3ca348c8cbf8d088340bedb6a00f817febca36cdd82f929"
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "e73c915eb5aaf7724a17a38c7c40453ab5cd499c781e7f5a71ae5a6eefc4466d",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "pl": {
         "model": "codex",
-        "updated_at": 1792145213,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "9ef7e45f2c020adb3939930936d6643049cea1c313c7660b9497815a774b1104"
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "c59f886c256906d6682012738a604b2a0ab5abcdd48c67ec894ee420263154ce",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "360dd748d4a52514613d1365d0e36ad4f43574f92ace5246373778ee1430c379"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "efc96e2fcfd079c3f3239be90e8a2ba24dedb26ca566432998969ba88aa4bab3",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       },
       "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "5b663dfd17858e549f897b90de31f6bf9ff4d2c8fabf7c48f7b4094b5561b1ea",
-        "source_blob": "46618661b98f75b0d5a8f3c84b58e7f705aa3ddb",
-        "target_hash": "5dbb125debc7e49197109b0b0a014c7c8e88e30a9115e0807faecf7cd1471951"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "8731941c83aef46c07820b512af05dd80d097bd7fcf83ccb94b821686edcbf36",
+        "target_hash": "de8e7aef45ee9fe204afcde05fc72d0a2593d0abb1b55334de4023562735cdd1",
+        "source_blob": "ff55e95a7ee9123360b3cb0855ca8b185a68a0a2"
       }
     }
   },
@@ -3602,60 +3482,60 @@
   "docs/en/docs/tutorials/index.md": {
     "targets": {
       "de": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "19c14e92c5f5527fbd4a60f4b7a7443c25140b0a62deb5d6c1c9e98d1b4da1b1"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "5a3d3363d1aed97dd6275653330e06c8731ea33f8d62cb2bf6bf000148eb2811",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "ja": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "e117c55ea8274c1396279b2a3cd7fd1c2cebbfc8c3f823643d46a3e9039babf1"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "763e80c1136e32790f942370388c43085a495d9ebb64f69bfd034fb6c0075930",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "es": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "7b8fb675df7f1fd20038b785f9db0fe266a624fca020d76270636cc6b918dfb0"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "525b9ec78f5fcff22910473573b2d708c036ab770758e5e1d471c08352c87a88",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "fr": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "ab97bfe7fbf866f835a352e1c42c53252022728a38c0e7f197646990a47099fb"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "4b257bd881ad76e7b213008b89deb53a5a7e108cbd8983a36de655646746d26f",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "it": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "fdf4370a2e0feeb1c26639badfbb27f34062ec5f8b23eb407055da5535447ee2"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "a875651c4c64b89d69462d9389a94e6b0589476dd1b4149afa04b563b5e3639c",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "pl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "f074d8b937015c138d2339388fbe1c7e4f41aa58edbf2ec194b63cf3dc157fd3"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "a15e230bf6668424d2f8d8a43515771e3f61323b9f4bc725972a5f9b49856e2a",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "6ef7e0dcc36fd0981d451af2d87335a72c526ef1287cba08f2e7a17a282442d8"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "63b330dccceb77645c4bb10de9d6ceae345576f1a5bde2b37d09949ae491da00",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       },
       "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "5af8fca2ac0ec827488562b1006c631a3cd7c9ee31b866d096dc4d258f9a8684",
-        "source_blob": "e56931ab0cc7cac7c41731760b69bbf0697a91e9",
-        "target_hash": "ca5ae4803e81bf58b5d6307d929df002bc58be4409ec39cbcae979636a5e7116"
+        "model": "codex",
+        "updated_at": 1796342074,
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "3886985fb8894a1c034491d0f1edcd24da723118d4c38558bcbd689f70fb3a70",
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       }
     }
   },
@@ -6494,6 +6374,126 @@
         "model": "codex",
         "updated_at": 1795391356,
         "source_blob": "f998d2caefcfffdd1996a6ec46128b86c0c145b6"
+      }
+    }
+  },
+  "docs/en/docs/faq/how_to_unbrick_kvm_via_u-boot.md": {
+    "targets": {
+      "de": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "99f3487ec95af95fc7e6f272e010f3975b40016117e84eb26219b181832b3456",
+        "model": "codex",
+        "updated_at": 1796342088,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "es": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "b1c3f36f340db417609536c2630f21e2e3f2a30480c0bc7465f3f5cec382e6b6",
+        "model": "codex",
+        "updated_at": 1796342088,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "fr": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "36f3adc4eb59d3d9d5d20cb12f6bc59509a61ffc7445114eb46d39bf78359141",
+        "model": "codex",
+        "updated_at": 1796342088,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "it": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "1497f6d3674e6a2ebc8c1cacf72081e37672acb4a9532d8cf117b95bfc964d87",
+        "model": "codex",
+        "updated_at": 1796342088,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "ja": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "43e13b619838fda585263d9fbe12f68de14bd6aa52595abc036d6cb2c34c5b18",
+        "model": "codex",
+        "updated_at": 1796342088,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "nl": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "c98f3212cc9e09255390807af63e1a4df0f1f71d4839792181f2865684271820",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "pl": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "fcde118c558e8c8b3092edd6de830aa88919e1413d8263fd77b9fff4a7793847",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      },
+      "sv": {
+        "source_hash": "f31f417f043e2c3df4fa848e6fff7c68b5c22180366d46f9d1c84f64577ebd14",
+        "target_hash": "137147ea5570601bbe36496c45b630a98d1b334ec8925c9d2b8ca79dc4bd937c",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "e6ac2abbaf2672ddc4b8909e95440f7129e44899"
+      }
+    }
+  },
+  "docs/en/docs/tutorials/how_to_unbrick_kvm_via_rkdevtool.md": {
+    "targets": {
+      "de": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "6f7052914f3bb35cbc315689a69b528a04e8ad50006b3a4f587cbe8e1e71c54f",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "es": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "a7f009cd5c20dbdf6a6a9b774ff2a4dc96f49b5f606ff7d6c488140e8905575c",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "fr": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "459681013379056825d74e52f684e969214e6f61931c8941020c071caa592b28",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "it": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "f503b577f293ea1139c70bc6ab65ab5a3f434a766d4bcb8e1aaaec6a01d0004c",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "ja": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "016b03630f19c6fd835d76a02897c65d3920689d85a2e5b9d9938d19125d0b48",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "nl": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "2f8104c6b80c7027ee3549edc1a539867f70d35e4aad54cc92f931495dd69e09",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "pl": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "6c7ec9523fb6c93c19801d19f51e5f7a191cd0032703e69aee7d13222703aef8",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
+      },
+      "sv": {
+        "source_hash": "6cd950f82c3651ac7c034c4625d3493e8295d72b70c5c85ad536ae17d9a9fcbb",
+        "target_hash": "85de791fb193a79e1fe5426134102e5b6816b86c9bbed386bcdf6fc4568a5c92",
+        "model": "codex",
+        "updated_at": 1796342089,
+        "source_blob": "9519424e184aaa2bca4a64325345ded54a9826b5"
       }
     }
   }

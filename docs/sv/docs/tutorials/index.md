@@ -39,8 +39,8 @@ Lär dig att använda våra enheter på rätt sätt eller felsöka med detaljera
 
 ## Felsökning {#troubleshooting}
 
-* [Så återställer du en obrukbar KVM via U-Boot](../faq/debrick.md)
-* [Så återställer du en obrukbar KVM via RKDevTool](how_to_debrick_kvm_via_rkdevtool.md)
+* [Så återställer du en obrukbar KVM via U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md)
+* [Så återställer du en obrukbar KVM via RKDevTool](how_to_unbrick_kvm_via_rkdevtool.md)
 * [Så återställer du en obrukbar KVM via USB OTG](how_to_unbrick_kvm_via_usb_otg.md)
 * [Så exporterar du enhets- och apploggar](how_to_export_device_and_app_logs.md)
 * [Så exporterar du mobilnätsloggar](how_to_export_cellular_logs.md)

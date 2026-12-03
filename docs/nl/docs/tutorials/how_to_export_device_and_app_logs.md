@@ -16,9 +16,9 @@ Meld u voor de desktop-app aan bij uw GLKVM-app, klik rechtsboven op het vraagte
 
 ![Logboek van de desktop-app](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/web_app_log.png){class="glboxshadow"}
 
-Meld u voor de mobiele app aan bij uw GLKVM-app, ga naar **Settings** -> **Help Center** en klik op **Export Logs**.
+Meld u voor de mobiele app aan bij uw GLKVM-app, ga naar **Settings** en klik op **Export Logs**.
 
-![Logboek van de iOS-app](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow"}
+![Logboek van de iOS-app](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow" width=450}
 
 ---
 

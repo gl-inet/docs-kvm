@@ -1,22 +1,36 @@
-# Återställ en obrukbar KVM med U-Boot {#using-u-boot-to-unbrick-your-kvm}
+# Så återställer du en obrukbar KVM via U-Boot {#how-to-unbrick-kvm-via-u-boot}
 
 Om din KVM har blivit obrukbar på grund av egna projekt eller installation av fel firmware kanske den inte startar korrekt. I så fall kan du installera om firmwaren med hjälp av U-Boot-felsäkerhetsläget.
 
+**Obs!:** GL-RMQ1 (Comet Q) stöder inte flashning av firmware via U-Boot. Återställ enheten via USB OTG. Se [Så återställer du en obrukbar KVM via USB OTG](../tutorials/how_to_unbrick_kvm_via_usb_otg.md).
+
+## Modeller som stöds {#supported-models}
+
+!!! note "Modeller som stöds"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Modeller som inte stöds"
+    - GL-RMQ1 (Comet Q)
+
 ## Förberedelser {#preparation}
 
-Förbered en stationär eller bärbar dator med en Ethernet-port. Om datorn saknar Ethernet-port behöver du en USB-Ethernet-adapter.
+- Förbered en stationär eller bärbar dator med en Ethernet-port. Om datorn saknar Ethernet-port behöver du en USB-Ethernet-adapter.
+- En nätadapter (för KVM-enheten)
+- Ett stift (för Reset-hålet)
 
 ## Steg för återställning {#unbrick-steps}
 
 Följ stegen nedan noggrant för att undvika att återställningen misslyckas.
 
-1. Ladda ned firmwaren [här](https://dl.gl-inet.com/kvm){target="_blank"} till datorn.
+1. Ladda ned firmwaren från [hämtningscentret för KVM-firmware](https://dl.gl-inet.com/kvm){target="_blank"} till datorn.
 
 2. Koppla bort strömmen från KVM-enheten. Anslut datorn till KVM-enhetens Ethernet-port.
 
-3. Håll återställningsknappen (Reset) stadigt intryckt **och slå samtidigt på strömmen till KVM-enheten**.
-
-    Vänta tills lysdioden har blinkat i ett regelbundet mönster flera gånger. Släpp återställningsknappen **efter** att blinkmönstret har ändrats.
+3. Håll återställningsknappen intryckt och **slå samtidigt på KVM-enheten**. **Släpp knappen vid signalen som anges för din modell nedan.** Om enheten har en pekskärm väntar du på uppmaningen på skärmen.
 
     !!! note "Blinkmönster för lysdioden per enhetsmodell"
 
@@ -24,9 +38,11 @@ Följ stegen nedan noggrant för att undvika att återställningen misslyckas.
 
         - **Comet PoE (GL-RM1PE)**: medan du håller in återställningsknappen blinkar den blå lysdioden 5 gånger. Släpp återställningsknappen efter de 5 blinkningarna, så lyser den blå lysdioden med fast sken.
 
-        - **Comet Pro (GL-RM10)**: håll in återställningsknappen i cirka 5 sekunder och slå samtidigt på strömmen till KVM-enheten under tiden. Släpp sedan knappen. Enheten går in i U-Boot-läge.
+        - **Comet Pro (GL-RM10)**: Håll återställningsknappen intryckt i cirka 5 sekunder medan du slår på KVM-enheten. Släpp knappen först när skärmen uppmanar dig till det. Enheten går då in i U-Boot-läge.
 
-        - **Comet 5G (GL-RM10RC)**: håll in återställningsknappen i cirka 5 sekunder och slå samtidigt på strömmen till KVM-enheten under tiden. Släpp sedan knappen. Enheten går in i U-Boot-läge.
+        - **Comet 5G (GL-RM10RC)**: Håll återställningsknappen intryckt i cirka 5 sekunder medan du slår på KVM-enheten. Släpp knappen först när skärmen uppmanar dig till det. Enheten går då in i U-Boot-läge.
+
+        - **Comet X (GL-RM4PE)**: Håll återställningsknappen intryckt i cirka 5 sekunder medan du slår på KVM-enheten. Släpp knappen först när skärmen uppmanar dig till det. Enheten går då in i U-Boot-läge.
 
 4. Ange datorns IP-adress manuellt till **192.168.1.2**. Se stegvisa instruktioner för olika operativsystem nedan.
 
@@ -40,11 +56,13 @@ Följ stegen nedan noggrant för att undvika att återställningen misslyckas.
 
         4. Ange **IP address** manuellt till `192.168.1.2`.
 
-        5. Ange **Subnet mask** till `255.255.255.0`.
+        5. Ange **Subnet mask** till `255.255.255.0`. Ange `192.168.1.1` i **Default gateway**.
 
             ![Egenskaper för IPv4](https://static.gl-inet.com/docs/kvm/faq/debrick/win7_set_ip.jpg){class="glboxshadow"}
 
-        6. Klicka på knappen **OK**.
+        6. Du kan lämna den föredragna DNS-servern tom. Om den krävs anger du `192.168.1.1` eller `8.8.8.8`.
+
+        7. Klicka på knappen **OK**.
 
     ??? "Windows 11"
 
@@ -70,11 +88,15 @@ Följ stegen nedan noggrant för att undvika att återställningen misslyckas.
 
             ![Redigera Ethernet i Windows 11](https://static.gl-inet.com/docs/kvm/faq/debrick/win11_ethernet_ip_edit3.png){class="glboxshadow"}
 
-        8. Ange **Subnet mask** till **255.255.255.0**.
+        8. Ange **Subnet mask** till **255.255.255.0**. Ange `192.168.1.1` i **Gateway**.
 
-        9. Klicka på knappen **Save**.
+        9. Du kan lämna den föredragna DNS-servern tom. Om den krävs anger du `192.168.1.1` eller `8.8.8.8`.
+
+        10. Klicka på knappen **Save**.
 
     ??? "macOS"
+
+        **Obs!:** Stegen visar macOS Big Sur 11. För en annan version väljer du din macOS-version på [Apple-supporten](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"}.
 
         1. Klicka på **Apple**-ikonen i skärmens övre vänstra hörn och välj **System Preferences**.
 
@@ -92,17 +114,33 @@ Följ stegen nedan noggrant för att undvika att återställningen misslyckas.
 
             ![Manuell IP-adress i macOS](https://static.gl-inet.com/docs/kvm/faq/debrick/mac_ip_manually_2.png){class="glboxshadow"}
 
+    ??? "Linux"
+
+        I stegen nedan används Ubuntu 24.04 LTS Desktop som exempel.
+
+        1. Öppna **Settings** -> **Network** och klicka på kugghjulet bredvid **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/kvm/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Välj **IPv4** och ställ in **IPv4 Method** på **Manual**. Under **Addresses** anger du `192.168.1.2` i **Address** och `255.255.255.0` i **Netmask**.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/kvm/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klicka på **Apply** och koppla från och återanslut den trådbundna anslutningen för att tillämpa ändringarna.
+
 5. Gå till **http://192.168.1.1** i webbläsaren. Detta är U-Boots webbgränssnitt.
 
     ![U-Boots webbgränssnitt](https://static.gl-inet.com/docs/kvm/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
 
-    **Obs!** U-Boots webbgränssnitt ovan kanske inte ser exakt likadant ut som det du ser, eftersom U-Boot-versionen skiljer sig mellan olika tillverkningsdatum. Av säkerhetsskäl tillhandahåller vi för närvarande inga separata U-Boot-uppgraderingar. Om en uppdatering behövs integrerar vi den i den nya firmwaren.
+    !!! Note
+
+        - Om du inte kan öppna U-Boots webbgränssnitt kontrollerar du om en VPN- eller proxytjänst körs på datorn och inaktiverar den vid behov.
+
+        - Webbgränssnittet kan variera beroende på tillverkningsdatum och U-Boot-version. Av säkerhetsskäl tillhandahåller vi för närvarande inga separata uppgraderingar för U-Boot.
 
 6. Klicka på **Choose file** och välj firmwarefilen. Klicka sedan på knappen **Update firmware**.
 
-7. Vänta i cirka 3 minuter. **Stäng INTE av KVM-enheten under uppdateringen.**
-
-    KVM-enheten är klar när lysdioden **blinkar vitt**.
+7. Vänta i cirka 3 minuter. **Stäng INTE av KVM-enheten under uppdateringen.** KVM-enheten startar om automatiskt när firmwaren har installerats.
 
 8. Återställ de IP-inställningar på datorn som du gjorde i steg 4.
 

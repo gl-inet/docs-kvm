@@ -1,22 +1,36 @@
-# KVM mit U-Boot wiederherstellen {#using-u-boot-to-unbrick-your-kvm}
+# KVM mit U-Boot wiederherstellen {#how-to-unbrick-kvm-via-u-boot}
 
 Wenn Ihr KVM durch DIY-Projekte oder das Flashen einer falschen Firmware nicht mehr funktioniert, kann es möglicherweise nicht mehr korrekt starten. In diesem Fall können Sie die Firmware über U-Boot-Failsafe neu installieren.
 
+**Hinweis:** GL-RMQ1 (Comet Q) unterstützt die Firmware-Installation über U-Boot nicht. Stellen Sie das Gerät über USB OTG wieder her. Siehe [KVM mit USB OTG wiederherstellen](../tutorials/how_to_unbrick_kvm_via_usb_otg.md).
+
+## Unterstützte Modelle {#supported-models}
+
+!!! note "Unterstützte Modelle"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Nicht unterstützte Modelle"
+    - GL-RMQ1 (Comet Q)
+
 ## Vorbereitung {#preparation}
 
-Bitte bereiten Sie einen Computer oder Laptop mit Ethernet-Anschluss vor. Wenn Ihr Computer keinen Ethernet-Anschluss hat, benötigen Sie zusätzlich einen USB-Ethernet-Adapter.
+- Bitte bereiten Sie einen Computer oder Laptop mit Ethernet-Anschluss vor. Wenn Ihr Computer keinen Ethernet-Anschluss hat, benötigen Sie zusätzlich einen USB-Ethernet-Adapter.
+- Netzteil (für das KVM-Gerät)
+- Ein Stift (für die Reset-Öffnung)
 
 ## Schritte zur Wiederherstellung {#unbrick-steps}
 
 Befolgen Sie die folgenden Schritte genau, um Fehler bei der Wiederherstellung zu vermeiden.
 
-1. Laden Sie die Firmware [hier](https://dl.gl-inet.com/kvm){target="_blank"} auf Ihren Computer herunter.
+1. Laden Sie die Firmware im [KVM-Firmware-Downloadcenter](https://dl.gl-inet.com/kvm){target="_blank"} auf Ihren Computer herunter.
 
 2. Trennen Sie die Stromversorgung des KVM. Verbinden Sie Ihren Computer mit dem Ethernet-Anschluss des KVM.
 
-3. Halten Sie die Reset-Taste fest gedrückt und **schalten Sie gleichzeitig Ihr KVM ein**.
-
-    Warten Sie, bis die LED mehrmals in regelmäßiger Abfolge blinkt. Lassen Sie die Reset-Taste **erst los, nachdem** sich das Blinkmuster geändert hat.
+3. Halten Sie die Reset-Taste fest gedrückt und **schalten Sie das KVM gleichzeitig ein**. **Lassen Sie die Taste beim unten angegebenen Signal für Ihr Modell los.** Hat Ihr KVM einen Touchscreen, warten Sie auf die Aufforderung auf dem Bildschirm.
 
     !!! note "LED-Blinkmuster nach Gerätemodell"
 
@@ -24,9 +38,11 @@ Befolgen Sie die folgenden Schritte genau, um Fehler bei der Wiederherstellung z
 
         - **Comet PoE (GL-RM1PE)**: Wenn Sie die Reset-Taste gedrückt halten, blinkt die blaue LED 5-mal. Lassen Sie die Reset-Taste nach den 5 Blinksignalen los; die blaue LED leuchtet danach dauerhaft.
 
-        - **Comet Pro (GL-RM10)**: Halten Sie die Reset-Taste etwa 5 Sekunden gedrückt und schalten Sie das KVM gleichzeitig ein. Lassen Sie die Taste anschließend los. Das Gerät wechselt in den U-Boot-Modus.
+        - **Comet Pro (GL-RM10)**: Halten Sie die Reset-Taste beim Einschalten etwa 5 Sekunden gedrückt. Lassen Sie sie erst los, wenn der Bildschirm Sie dazu auffordert. Das KVM wechselt in den U-Boot-Modus.
 
-        - **Comet 5G (GL-RM10RC)**: Halten Sie die Reset-Taste etwa 5 Sekunden gedrückt und schalten Sie das KVM gleichzeitig ein. Lassen Sie die Taste anschließend los. Das Gerät wechselt in den U-Boot-Modus.
+        - **Comet 5G (GL-RM10RC)**: Halten Sie die Reset-Taste beim Einschalten etwa 5 Sekunden gedrückt. Lassen Sie sie erst los, wenn der Bildschirm Sie dazu auffordert. Das KVM wechselt in den U-Boot-Modus.
+
+        - **Comet X (GL-RM4PE)**: Halten Sie die Reset-Taste beim Einschalten etwa 5 Sekunden gedrückt. Lassen Sie sie erst los, wenn der Bildschirm Sie dazu auffordert. Das KVM wechselt in den U-Boot-Modus.
 
 4. Stellen Sie die IP-Adresse Ihres Computers manuell auf **192.168.1.2** ein. Unten finden Sie Schritt-für-Schritt-Anleitungen für verschiedene Betriebssysteme.
 
@@ -40,11 +56,13 @@ Befolgen Sie die folgenden Schritte genau, um Fehler bei der Wiederherstellung z
 
         4. Stellen Sie die **IP address** manuell auf `192.168.1.2` ein.
 
-        5. Stellen Sie die **Subnet mask** auf `255.255.255.0` ein.
+        5. Stellen Sie die **Subnet mask** auf `255.255.255.0` ein. Stellen Sie **Default gateway** auf `192.168.1.1` ein.
 
             ![ipv4 properties](https://static.gl-inet.com/docs/kvm/faq/debrick/win7_set_ip.jpg){class="glboxshadow"}
 
-        6. Klicken Sie auf **OK**.
+        6. Sie können den bevorzugten DNS-Server leer lassen. Falls erforderlich, geben Sie `192.168.1.1` oder `8.8.8.8` ein.
+
+        7. Klicken Sie auf **OK**.
 
     ??? "Windows 11"
 
@@ -70,11 +88,15 @@ Befolgen Sie die folgenden Schritte genau, um Fehler bei der Wiederherstellung z
 
             ![windows 11 ethernet edit](https://static.gl-inet.com/docs/kvm/faq/debrick/win11_ethernet_ip_edit3.png){class="glboxshadow"}
 
-        8. Geben Sie als **Subnet mask** **255.255.255.0** an.
+        8. Geben Sie als **Subnet mask** **255.255.255.0** an. Stellen Sie **Gateway** auf `192.168.1.1` ein.
 
-        9. Klicken Sie auf **Save**.
+        9. Sie können den bevorzugten DNS-Server leer lassen. Falls erforderlich, geben Sie `192.168.1.1` oder `8.8.8.8` ein.
+
+        10. Klicken Sie auf **Save**.
 
     ??? "macOS"
+
+        **Hinweis:** Die Schritte zeigen macOS Big Sur 11. Wählen Sie für andere Versionen Ihre macOS-Version beim [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} aus.
 
         1. Klicken Sie oben links auf dem Bildschirm auf das **Apple**-Symbol und wählen Sie **System Preferences**.
 
@@ -92,17 +114,33 @@ Befolgen Sie die folgenden Schritte genau, um Fehler bei der Wiederherstellung z
 
             ![macos ip manually](https://static.gl-inet.com/docs/kvm/faq/debrick/mac_ip_manually_2.png){class="glboxshadow"}
 
+    ??? "Linux"
+
+        Die folgenden Schritte beziehen sich auf Ubuntu 24.04 LTS Desktop.
+
+        1. Öffnen Sie **Settings** -> **Network** und klicken Sie neben **Wired** auf das Zahnradsymbol.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/kvm/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Wählen Sie **IPv4** und stellen Sie **IPv4 Method** auf **Manual**. Stellen Sie unter **Addresses** die **Address** auf `192.168.1.2` und **Netmask** auf `255.255.255.0` ein.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/kvm/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klicken Sie auf **Apply**. Schalten Sie die Kabelverbindung aus und wieder ein, damit die Änderungen wirksam werden.
+
 5. Öffnen Sie im Browser **http://192.168.1.1**. Dies ist die U-Boot Web UI.
 
     ![Uboot web ui](https://static.gl-inet.com/docs/kvm/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
 
-    **Hinweis:** Die oben gezeigte U-Boot Web UI kann je nach Produktionsdatum und U-Boot-Version von Ihrer Ansicht abweichen. Aus Sicherheitsgründen stellen wir derzeit keine separaten U-Boot-Upgrades bereit. Falls ein Update erforderlich ist, integrieren wir es in eine neue Firmware.
+    !!! Note
+
+        - Wenn die U-Boot-Weboberfläche nicht erreichbar ist, prüfen Sie, ob auf Ihrem Computer ein VPN oder Proxy aktiv ist, und deaktivieren Sie ihn gegebenenfalls.
+
+        - Die gezeigte Weboberfläche kann je nach Produktionsdatum und U-Boot-Version abweichen. Aus Sicherheitsgründen bieten wir derzeit keine separaten U-Boot-Upgrades an.
 
 6. Klicken Sie auf **Choose file** und wählen Sie die Firmware-Datei aus. Klicken Sie anschließend auf **Update firmware**.
 
-7. Warten Sie etwa 3 Minuten. **Schalten Sie Ihr KVM während des Updates NICHT aus.**
-
-    Das KVM ist bereit, wenn seine LED **weiß blinkt**.
+7. Warten Sie etwa 3 Minuten. **Schalten Sie Ihr KVM während des Updates NICHT aus.** Das KVM startet nach erfolgreicher Installation automatisch neu.
 
 8. Setzen Sie die IP-Einstellungen des Computers zurück, die Sie in Schritt 4 geändert haben.
 

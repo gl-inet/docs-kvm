@@ -16,9 +16,9 @@ W aplikacji komputerowej zaloguj się do GLKVM, kliknij ikonę znaku zapytania w
 
 ![Logi aplikacji komputerowej](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/web_app_log.png){class="glboxshadow"}
 
-W aplikacji mobilnej zaloguj się do GLKVM, przejdź do **Settings** -> **Help Center** i kliknij **Export Logs**.
+W aplikacji mobilnej zaloguj się do GLKVM, przejdź do **Settings** i kliknij **Export Logs**.
 
-![Logi aplikacji mobilnej](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow"}
+![Logi aplikacji mobilnej](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow" width=450}
 
 ---
 

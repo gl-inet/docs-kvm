@@ -39,8 +39,8 @@
 
 ## トラブルシューティング {#troubleshooting}
 
-* [U-Boot 経由で KVM をアンブリックする方法](../faq/debrick.md)
-* [RKDevTool 経由で KVM をアンブリックする方法](how_to_debrick_kvm_via_rkdevtool.md)
+* [U-Boot 経由で KVM をアンブリックする方法](../faq/how_to_unbrick_kvm_via_u-boot.md)
+* [RKDevTool 経由で KVM をアンブリックする方法](how_to_unbrick_kvm_via_rkdevtool.md)
 * [USB OTG 経由で KVM をアンブリックする方法](how_to_unbrick_kvm_via_usb_otg.md)
 * [デバイスとアプリのログをエクスポートする方法](how_to_export_device_and_app_logs.md)
 * [セルラーログのエクスポート方法](how_to_export_cellular_logs.md)

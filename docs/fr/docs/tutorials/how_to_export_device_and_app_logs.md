@@ -16,9 +16,9 @@ Dans l’application de bureau GLKVM, connectez-vous, cliquez sur l’icône en 
 
 ![Journaux du client Web](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/web_app_log.png){class="glboxshadow"}
 
-Dans l’application mobile GLKVM, connectez-vous, accédez à **Settings** -> **Help Center**, puis cliquez sur **Export Logs**.
+Dans l’application mobile GLKVM, connectez-vous, accédez à **Settings**, puis cliquez sur **Export Logs**.
 
-![Journaux de l’application iOS](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow"}
+![Journaux de l’application iOS](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow" width=450}
 
 ---
 

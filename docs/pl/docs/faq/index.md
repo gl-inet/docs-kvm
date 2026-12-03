@@ -40,7 +40,7 @@ Jeśli nie znajdziesz poniżej swojego pytania, skontaktuj się z naszym zespoł
 ## Problemy z zasilaniem urządzenia {#device-power-issues}
 
 * [Co zrobić, jeśli KVM się nie włącza](power_cable_connected_but_device_unpowered.md)
-* [Co zrobić, jeśli KVM przestał działać](debrick.md)
+* [Co zrobić, jeśli KVM przestał działać](how_to_unbrick_kvm_via_u-boot.md)
 
 ## Problemy z aplikacją GLKVM {#glkvm-app-issues}
 

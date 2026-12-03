@@ -2,21 +2,32 @@
 
 Este tutorial explica cómo recuperar un KVM GL.iNet que ha quedado inutilizable mediante USB OTG cuando no se puede restaurar con una actualización normal de firmware ni con el modo de recuperación de U-Boot.
 
-## Dispositivos compatibles {#supported-devices}
+**Nota:** Este método solo se aplica al GL-RMQ1 (Comet Q). Para los demás modelos de KVM, utilice U-Boot. Consulte [Recuperar el KVM mediante U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md).
 
-- RMQ1
+## Modelos compatibles {#supported-models}
 
-## Requisitos previos {#prerequisites}
+!!! note "Modelos compatibles"
+    2. GL-RMQ1 (Comet Q)
+
+!!! note "Modelos no compatibles"
+    2. GL-RM1 (Comet)
+    2. GL-RM1PE (Comet PoE)
+    2. GL-RM10 (Comet Pro)
+    2. GL-RM10RC (Comet 5G)
+    2. GL-RM4PE (Comet X)
+
+## Preparación {#preparation}
 
 Prepare lo siguiente para recuperar el dispositivo.
 
-- Un equipo con Windows, macOS o Ubuntu.
+- Un equipo con Windows, macOS o Ubuntu y un puerto USB-C que admita la transferencia de datos.
+- Una punta fina (para introducirla en el orificio de Reset)
 
-**Nota**
+**Nota**:
 
-- No conecte el RMQ1 a un adaptador de corriente mediante su puerto USB-C.
+- No conecte el GL-RMQ1 a un adaptador de corriente mediante el cable USB-C integrado.
 
-- Antes de instalar el firmware, haga una copia de seguridad de la partición `factory` para conservar los datos específicos del dispositivo, como la dirección MAC y el certificado. Si todavía puede acceder a la interfaz web, vaya a **Toolbox** → **Terminal** → **Access** y ejecute:
+- Antes de instalar el firmware, haga una copia de seguridad de la partición `factory` para conservar los datos del dispositivo, como la dirección MAC y el certificado. Si aún puede acceder a la interfaz web, vaya a **Toolbox** -> **Terminal**, haga clic en **Access** y ejecute este comando:
 
       ```
       dd if=/dev/mtd6 of=/userdata/media/factory.bin
@@ -24,23 +35,21 @@ Prepare lo siguiente para recuperar el dispositivo.
 
       El archivo de copia de seguridad aparecerá en **Virtual Media** y podrá descargarlo en su equipo local.
 
-- No desconecte el cable USB-C entre el RMQ1 y el equipo durante la recuperación, ya que podría dañar el dispositivo.
-
-- Si desea que el dispositivo se reinicie automáticamente después de instalar el firmware, vaya a **Settings** → **Options** → **Reboot to Normal Mode After Download** y active la opción antes de comenzar. Si no la activa, deberá reiniciar el dispositivo manualmente al terminar, desconectando y volviendo a conectar la alimentación.
+- No desconecte el cable USB-C entre el GL-RMQ1 y el equipo durante la recuperación, ya que podría dañar el dispositivo.
 
 ## Pasos de recuperación {#unbrick-steps}
 
 ### Windows {#windows}
 
-1. Descargue el firmware U-Boot para su RMQ1 desde [aquí](https://dl.gl-inet.com/kvm/rmq1/stable) y seleccione **DOWNLOAD FOR USB OTG**.
+1. Descargue el firmware U-Boot para su GL-RMQ1 desde [aquí](https://dl.gl-inet.com/kvm/rmq1/stable) y seleccione **DOWNLOAD FOR USB OTG**.
 
-      ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
+      ![GL-RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 2. Instale los controladores USB:
 
-      * Descargue el paquete de controladores desde [aquí](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) y extráigalo en cualquier carpeta del equipo.
+      1. Descargue el paquete de controladores desde [aquí](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) y extráigalo en cualquier carpeta del equipo.
 
-      * Haga doble clic en `DriverSetup.exe` para ejecutar el instalador.
+      2. Haga doble clic en `DriverSetup.exe` para ejecutar el instalador.
 
          ![Instalador del controlador](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/driver-1.png){class="glboxshadow"}
 
@@ -50,13 +59,17 @@ Prepare lo siguiente para recuperar el dispositivo.
 
 3. Instale AXDL Tool.
 
-      * Descargue AXDL desde [aquí](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) y extráigalo en una carpeta de fácil acceso.
+      1. Descargue AXDL desde [aquí](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) y extráigalo en una carpeta de fácil acceso.
 
-      * Haga doble clic en `AXDL.exe` para ejecutar la herramienta de instalación de firmware.
+      2. Haga doble clic en `AXDL.exe` para ejecutar la herramienta de instalación de firmware.
 
          ![Herramienta AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. En el panel de AXDL, haga clic en `load.axp` y seleccione el firmware descargado en el paso 1.
+4. Paso opcional. Para reiniciar el dispositivo automáticamente tras instalar el firmware, abra **Settings** -> **Options** en AXDL. Active **Reboot to normal after download** y haga clic en **OK**. Si la opción está desactivada, desconecte y vuelva a conectar el cable de alimentación al terminar la instalación.
+
+      ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
+
+5. En el panel de AXDL, haga clic en `load.axp` y seleccione el firmware descargado en el paso 1.
 
       ![Cargar el firmware en AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-2.png){class="glboxshadow"}
 
@@ -64,9 +77,9 @@ Prepare lo siguiente para recuperar el dispositivo.
 
       ![Iniciar la instalación](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-3.png){class="glboxshadow"}
 
-5. Apague el KVM. Mantenga pulsado RESET, en la parte inferior del RMQ1, y conecte el dispositivo al equipo con el cable USB-C incluido.
+6. Apague el GL-RMQ1. Introduzca una punta fina en el orificio RESET de la parte inferior y **mantenga pulsado el botón mientras conecta el GL-RMQ1 al equipo con el cable USB-C incluido**.
 
-6. Cuando aparezca `Downloading...` en la columna de estado, suelte RESET.
+      Cuando aparezca `Downloading...` en la columna de estado, suelte RESET.
 
       ![Instalación en curso](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-4.png){class="glboxshadow"}
 
@@ -80,9 +93,9 @@ La herramienta oficial AXDL solo está disponible para Windows. En macOS y Linux
 
 1. Instale las herramientas de Rust mediante [rustup](https://rustup.rs/).
 
-2. Descargue el firmware U-Boot para su RMQ1 desde [aquí](https://dl.gl-inet.com/kvm/rmq1/stable) y seleccione **DOWNLOAD FOR USB OTG**.
+2. Descargue el firmware U-Boot para su GL-RMQ1 desde [aquí](https://dl.gl-inet.com/kvm/rmq1/stable) y seleccione **DOWNLOAD FOR USB OTG**.
 
-      ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
+      ![GL-RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 3. Clone el repositorio de código fuente y acceda a su directorio. Este paso es necesario tanto en macOS como en Linux. Compruebe que Git está instalado y ejecute:
 
@@ -138,17 +151,11 @@ La herramienta oficial AXDL solo está disponible para Windows. En macOS y Linux
 
       La herramienta mostrará `Waiting for device to be ready` y quedará a la espera.
 
-7. Apague el KVM. Mantenga pulsado RESET, en la parte inferior del RMQ1, y conecte el dispositivo al equipo con el cable USB-C incluido.
+7. Apague el GL-RMQ1. Introduzca una punta fina en el orificio RESET de la parte inferior y **mantenga pulsado el botón mientras conecta el GL-RMQ1 al equipo con el cable USB-C incluido**.
 
 8. Espere a que finalice la instalación.
 
-      **Nota:** el dispositivo puede no reiniciarse automáticamente. **Desconecte y vuelva a conectar la alimentación** del RMQ1 para activar el nuevo firmware.
-
-      **Salida esperada**
-
-      Si la instalación finaliza correctamente, el terminal mostrará la siguiente salida.
-
-      Nota: las advertencias del compilador pueden ignorarse.
+      Cuando termine la instalación, el terminal debería mostrar una salida similar a la siguiente. Puede ignorar las advertencias del compilador.
 
       ```
       $ cargo run --bin axdl-cli --package axdl-cli -- --file glkvm-RMQ1-nand-1.8.1-0518-1779101289.axp --wait-for-device
@@ -175,6 +182,8 @@ La herramienta oficial AXDL solo está disponible para Windows. En macOS y Linux
       Downloading image SPL
       Done
       ```
+
+      Si el GL-RMQ1 no se reinicia automáticamente al terminar, apáguelo y vuelva a encenderlo para arrancar con el nuevo firmware.
 
 ---
 
