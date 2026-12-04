@@ -28,7 +28,7 @@ Bereiten Sie für die Wiederherstellung Folgendes vor.
 
 Befolgen Sie die folgenden Schritte genau, um Fehler bei der Wiederherstellung zu vermeiden.
 
-1. Laden Sie die Firmware [KVM-Firmware-Downloadcenter](https://dl.gl-inet.com/kvm){target="_blank"} auf Ihren Computer herunter.
+1. Laden Sie die Firmware aus dem [KVM-Firmware-Downloadcenter](https://dl.gl-inet.com/kvm){target="_blank"} auf Ihren Computer herunter.
 
 2. Trennen Sie die Stromversorgung des KVM. Verbinden Sie Ihren Computer mit dem Ethernet-Anschluss des KVM.
 
