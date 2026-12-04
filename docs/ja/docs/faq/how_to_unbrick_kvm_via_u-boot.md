@@ -2,7 +2,7 @@
 
 DIY プロジェクトや間違ったファームウェアのフラッシュが原因で KVM をブリックした場合、KVM は正しく電源を入れることができない可能性があります。この場合、U-Boot フェイルセーフを使用してファームウェアを再インストールできます。
 
-**注意：** GL-RMQ1（Comet Q）は U-Boot によるファームウェアの書き込みに対応していません。USB OTG で復旧してください。手順は[USB OTG 経由で KVM を解除する方法](../tutorials/how_to_unbrick_kvm_via_usb_otg.md)を参照してください。
+**注意：** GL-RMQ1（Comet Q）は U-Boot によるファームウェアの書き込みに対応していません。USB OTG で復旧してください。手順は[USB OTG で KVM を復旧する方法](../tutorials/how_to_unbrick_kvm_via_usb_otg.md)を参照してください。
 
 ## 対応モデル {#supported-models}
 
