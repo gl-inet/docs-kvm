@@ -2,7 +2,7 @@
 
 このチュートリアルでは、RKDevTool を使用して GL.iNet KVM のブリックを解除する方法を紹介します。これは、KVM がブリックされ、通常のファームウェア更新または U-Boot フェールセーフ モードでは回復できないシナリオに適用されます。
 
-**注意：** GL-RMQ1（Comet Q）は RKDevTool によるファームウェアの書き込みに対応していません。USB OTG で復旧してください。手順は[USB OTG 経由で KVM を解除する方法](how_to_unbrick_kvm_via_usb_otg.md)を参照してください。
+**注意：** GL-RMQ1（Comet Q）は RKDevTool によるファームウェアの書き込みに対応していません。USB OTG で復旧してください。手順は[USB OTG で KVM を復旧する方法](how_to_unbrick_kvm_via_usb_otg.md)を参照してください。
 
 ## 対応モデル {#supported-models}
 

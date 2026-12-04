@@ -65,7 +65,7 @@ Prepare lo siguiente para la recuperación.
 
          ![Herramienta AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Opcional: para que el dispositivo se reinicie automáticamente tras instalar el firmware, abra el panel de AXDL y vaya a **Settings** -> **Options**. Active **Reboot to normal after download** y haga clic en **OK**. Si no activa la opción, deberá reiniciar el dispositivo manualmente al terminar, desconectando y volviendo a conectar el cable de alimentación.
+4. Opcional: para que el dispositivo se reinicie automáticamente tras instalar el firmware, abra el panel de AXDL, vaya a **Settings** -> **Options**, active **Reboot to normal after download** y haga clic en **OK**. Si no activa la opción, espere a que AXDL muestre `Passed`. A continuación, desconecte y vuelva a conectar el cable USB-C entre el GL-RMQ1 y el equipo para reiniciar el dispositivo.
 
       ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
 
