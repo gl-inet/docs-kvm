@@ -16,9 +16,9 @@ I skrivbordsappen loggar du in i GLKVM-appen, klickar på frågetecknet i det ö
 
 ![Logg från skrivbordsappen](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/web_app_log.png){class="glboxshadow"}
 
-I mobilappen loggar du in i GLKVM-appen, går till **Settings** -> **Help Center** och klickar på **Export Logs**.
+I mobilappen loggar du in i GLKVM-appen, går till **Settings** och klickar på **Export Logs**.
 
-![Logg från iOS-appen](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow"}
+![Logg från iOS-appen](https://static.gl-inet.com/docs/kvm/tutorials/export_device_and_app_logs/ios_app_log.png){class="glboxshadow" width=450}
 
 ---
 

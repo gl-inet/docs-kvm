@@ -2,6 +2,20 @@
 
 Este tutorial explica cómo recuperar un KVM GL.iNet que ha quedado inutilizable mediante RKDevTool cuando no se puede recuperar con una actualización normal de firmware ni con el modo de recuperación de U-Boot.
 
+**Nota:** El GL-RMQ1 (Comet Q) no admite la instalación de firmware mediante RKDevTool. Recupérelo mediante USB OTG. Consulte [Cómo recuperar un KVM que ha quedado inutilizable mediante USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Modelos compatibles {#supported-models}
+
+!!! note "Modelos compatibles"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Modelos no compatibles"
+    - GL-RMQ1 (Comet Q)
+
 ## Preparación {#preparation}
 
 Prepare lo siguiente:

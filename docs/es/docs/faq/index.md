@@ -40,7 +40,7 @@ Si su pregunta no aparece a continuación, póngase en contacto con nuestro equi
 ## Problemas de alimentación del dispositivo {#device-power-issues}
 
 * [Qué hacer si el KVM no se enciende](power_cable_connected_but_device_unpowered.md)
-* [Qué hacer si el KVM queda bloqueado](debrick.md)
+* [Qué hacer si el KVM queda bloqueado](how_to_unbrick_kvm_via_u-boot.md)
 
 ## Problemas con la aplicación GLKVM {#glkvm-app-issues}
 

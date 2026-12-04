@@ -2,6 +2,20 @@
 
 In deze handleiding leest u hoe u een gebrickte GL.iNet KVM herstelt met RKDevTool. Deze methode is bedoeld voor situaties waarin de KVM gebrickt is en niet kan worden hersteld via een gewone firmware-update of de U-Boot-failsafemodus.
 
+**Opmerking:** De GL-RMQ1 (Comet Q) ondersteunt het flashen van firmware via RKDevTool niet. Herstel het apparaat via USB OTG. Zie [Een gebrickte KVM herstellen via USB OTG](how_to_unbrick_kvm_via_usb_otg.md).
+
+## Ondersteunde modellen {#supported-models}
+
+!!! note "Ondersteunde modellen"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
+
+!!! note "Niet-ondersteunde modellen"
+    - GL-RMQ1 (Comet Q)
+
 ## Voorbereiding {#preparation}
 
 Zorg voor de volgende hulpmiddelen voor het herstel.

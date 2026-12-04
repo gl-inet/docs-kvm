@@ -40,7 +40,7 @@ Staat uw vraag hieronder niet vermeld? Neem dan contact op met ons technische su
 ## Problemen met de voeding {#device-power-issues}
   
 * [Wat moet ik doen als mijn KVM niet inschakelt?](power_cable_connected_but_device_unpowered.md)
-* [Wat moet ik doen als mijn KVM gebrickt is?](debrick.md)
+* [Wat moet ik doen als mijn KVM gebrickt is?](how_to_unbrick_kvm_via_u-boot.md)
 
 ## Problemen met de GLKVM-app {#glkvm-app-issues}
 

@@ -2,21 +2,32 @@
 
 このチュートリアルでは、USB OTG を使用して GL.iNet KVM デバイスのブリックを解除する方法について説明します。この方法は、KVM デバイスがブリックされており、標準のファームウェア アップデートまたは U-Boot セーフ モードでは復元できない状況に適しています。
 
-## サポートされているデバイス {#supported-devices}
+**注意：** この方法は GL-RMQ1（Comet Q）専用です。他の KVM モデルは U-Boot で復旧してください。手順は[U-Boot で KVM を復旧する方法](../faq/how_to_unbrick_kvm_via_u-boot.md)を参照してください。
 
-- RMQ1
+## 対応モデル {#supported-models}
 
-## 前提条件 {#prerequisites}
+!!! note "対応モデル"
+    - GL-RMQ1 (Comet Q)
 
-デバイスのブロックを解除するには、次のツールを準備してください。
+!!! note "非対応モデル"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
 
-- Windows、macOS、または Ubuntu が動作するコンピューター
+## 準備 {#preparation}
 
-**Note**
+復旧に必要なものを用意してください。
 
-- USB-C ポートを介して RMQ1 を電源アダプターに接続しないでください。
+- データ転送に対応した USB-C ポートを備える Windows、macOS、または Ubuntu のコンピューター
+- Reset ボタンの穴に差し込むピン
 
-- ファームウェアをフラッシュする前に、`factory` パーティションをバックアップして、デバイス固有のデータ（MAC アドレスや証明書など）を保存します。 Web UI にアクセス可能な場合は、**Toolbox** → **Terminal** → **Access** に移動し、次のコマンドを実行してください。
+**注意**
+
+- GL-RMQ1 の内蔵 USB-C ケーブルを電源アダプターに接続しないでください。
+
+- ファームウェアをフラッシュする前に、`factory` パーティションをバックアップして、デバイス固有のデータ（MAC アドレスや証明書など）を保存します。Web UI にアクセスできる場合は、**Toolbox** -> **Terminal** に移動し、**Access** をクリックして次のコマンドを実行してください。
 
       ```
       dd if=/dev/mtd6 of=/userdata/media/factory.bin
@@ -24,23 +35,21 @@
 
       バックアップ ファイルは **Virtual Media** に表示され、ローカル コンピューターにダウンロードできます。
 
-- リカバリ プロセス中に、RMQ1 とコンピューターの間の USB-C ケーブルを取り外さないでください。そうしないと、デバイスが損傷する可能性があります。
-
-- 点滅後にデバイスを自動的に再起動する場合は、開始する前に、**Settings** → **Options** → **Reboot to Normal Mode After Download** に移動して有効にします。このオプションが有効になっていない場合は、フラッシュの完了後にデバイスを手動で再起動する必要があります（つまり、電源ケーブルを取り外して再接続することによって）。
+- リカバリ プロセス中に、GL-RMQ1 とコンピューターの間の USB-C ケーブルを取り外さないでください。そうしないと、デバイスが損傷する可能性があります。
 
 ## 復旧手順 {#unbrick-steps}
 
 ### Windows {#windows}
 
-1. RMQ1 デバイスの U-Boot ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします（**DOWNLOAD FOR USB OTG** を選択してください）。
+1. GL-RMQ1 デバイスの U-Boot ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします（**DOWNLOAD FOR USB OTG** を選択してください）。
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 2. USB ドライバーをインストールします。
 
-      * [ここ](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) からドライバー パッケージをコンピューターにダウンロードし、任意のディレクトリに解凍します。
+      1. [ここ](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) からドライバー パッケージをコンピューターにダウンロードし、任意のディレクトリに解凍します。
 
-      * `DriverSetup.exe` ファイルをダブルクリックしてインストーラーを実行します。
+      2. `DriverSetup.exe` ファイルをダブルクリックしてインストーラーを実行します。
 
          ![driver-1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/driver-1.png){class="glboxshadow"}
 
@@ -50,13 +59,17 @@
 
 3. AXDL ツールをインストールします。
 
-      * [ここ](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) から AXDL をコンピュータにダウンロードし、簡単にアクセスできるディレクトリに解凍します。
+      1. [ここ](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) から AXDL をコンピュータにダウンロードし、簡単にアクセスできるディレクトリに解凍します。
 
-      * `AXDL.exe` ファイルをダブルクリックして、フラッシュ ツールを実行します。
+      2. `AXDL.exe` ファイルをダブルクリックして、フラッシュ ツールを実行します。
 
          ![axdl-1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. AXDL パネルを開き、`load.axp` をクリックし、手順 1 でダウンロードしたファームウェアを選択してアップロードします。
+4. 必要に応じて、書き込み後の自動再起動を設定します。AXDL パネルを開き、**Settings** -> **Options** に移動します。**Reboot to normal after download** を有効にして **OK** をクリックします。この設定を有効にしない場合は、書き込み完了後に電源ケーブルを抜き差しして手動で再起動してください。
+
+      ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
+
+5. AXDL パネルを開き、`load.axp` をクリックし、手順 1 でダウンロードしたファームウェアを選択してアップロードします。
 
       ![axdl-2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-2.png){class="glboxshadow"}
 
@@ -64,9 +77,9 @@
 
       ![axdl-3](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-3.png){class="glboxshadow"}
 
-5. KVM デバイスの電源を切ります。 RMQ1 の底部にある RESET ボタンを押したままにし、付属の USB-C ケーブルを使用してデバイスをコンピュータに接続します。
+6. GL-RMQ1 の電源を切ります。底面の RESET の穴にピンを差し込み、**ボタンを押したまま、付属の USB-C ケーブルで GL-RMQ1 をコンピューターに接続します**。
 
-6. ステータス列に `Downloading...` が表示されたら、RESET ボタンを放します。
+      ステータス列に `Downloading...` が表示されたら、RESET ボタンを放します。
 
       ![axdl-4](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-4.png){class="glboxshadow"}
 
@@ -80,7 +93,7 @@
 
 1. [rustup](https://rustup.rs/) 経由で Rust ツールチェーンをインストールします
 
-2. RMQ1 デバイスの U-Boot ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします（**DOWNLOAD FOR USB OTG** を選択してください）。
+2. GL-RMQ1 デバイスの U-Boot ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします（**DOWNLOAD FOR USB OTG** を選択してください）。
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -138,17 +151,11 @@
 
       ツールは `Waiting for device to be ready` を表示し、待機状態になります。
 
-7. KVM デバイスの電源を切ります。 RMQ1 の底部にある RESET ボタンを押したままにし、付属の USB-C ケーブルを使用してデバイスをコンピュータに接続します。
+7. GL-RMQ1 の電源を切ります。底面の RESET の穴にピンを差し込み、**ボタンを押したまま、付属の USB-C ケーブルで GL-RMQ1 をコンピューターに接続します**。
 
 8. フラッシュプロセスが完了するまで待ちます。
 
-      **注意:** フラッシュが完了しても、デバイスは自動的に再起動しない場合があります。 RMQ1 を手動で **電源を入れ直し** （電源をオフにしてからオンにします）、新しいファームウェアをアクティブにします。
-
-      **Expected Output**
-
-      フラッシュが成功すると、端末には以下の出力が表示されます。
-
-      注: コンパイラの警告は無視しても問題ありません。
+      書き込みが完了すると、ターミナルに次のような出力が表示されます。コンパイラーの警告は無視してかまいません。
 
       ```
       $ cargo run --bin axdl-cli --package axdl-cli -- --file glkvm-RMQ1-nand-1.8.1-0518-1779101289.axp --wait-for-device
@@ -175,6 +182,8 @@
       Downloading image SPL
       Done
       ```
+
+      書き込み後に自動で再起動しない場合は、GL-RMQ1 の電源を入れ直して新しいファームウェアで起動してください。
 
 ---
 

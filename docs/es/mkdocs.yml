@@ -25,6 +25,8 @@ plugins:
   - git-revision-date-localized
   - redirects:
       redirect_maps:
+        "faq/debrick.md": "faq/how_to_unbrick_kvm_via_u-boot.md"
+        "tutorials/how_to_debrick_kvm_via_rkdevtool.md": "tutorials/how_to_unbrick_kvm_via_rkdevtool.md"
         "faq/what_devices_can_glinet_kvm_control.md": "faq/quick_faqs_about_glinet_kvm.md"
         "faq/frequently_askedquestions_about_glinet_kvm.md": "faq/quick_faqs_about_glinet_kvm.md"
         "faq/power_on_off_control.md": "faq/quick_faqs_about_glinet_kvm.md"
@@ -205,7 +207,7 @@ nav:
           - Eliminar la cuenta en la nube: faq/delete_cloud_account.md
       - Problemas de alimentación:
           - El dispositivo no se enciende: faq/power_cable_connected_but_device_unpowered.md
-          - El dispositivo ha quedado inutilizable: faq/debrick.md
+          - El dispositivo ha quedado inutilizable: faq/how_to_unbrick_kvm_via_u-boot.md
       - Problemas con la aplicación GLKVM:
           - No se encuentra el dispositivo: faq/no_device_is_found_in_the_glkvm_app.md
           - No se puede vincular el dispositivo: faq/failed_to_bind_device_to_glkvm_app.md
@@ -253,8 +255,8 @@ nav:
           - Cómo acceder al KVM de forma remota mediante ZeroTier: faq/remote_access_via_zerotier.md
           - Cómo acceder al KVM de forma remota mediante NetBird: faq/remote_access_via_netbird.md
       - Solución de problemas:
-          - Cómo recuperar el KVM mediante U-Boot: faq/debrick.md
-          - Cómo recuperar el KVM mediante RKDevTool: tutorials/how_to_debrick_kvm_via_rkdevtool.md
+          - Cómo recuperar el KVM mediante U-Boot: faq/how_to_unbrick_kvm_via_u-boot.md
+          - Cómo recuperar el KVM mediante RKDevTool: tutorials/how_to_unbrick_kvm_via_rkdevtool.md
           - Cómo recuperar el KVM mediante USB OTG: tutorials/how_to_unbrick_kvm_via_usb_otg.md
           - Cómo exportar los registros del dispositivo y de la aplicación: tutorials/how_to_export_device_and_app_logs.md
           - Cómo exportar los registros de la conexión móvil: tutorials/how_to_export_cellular_logs.md

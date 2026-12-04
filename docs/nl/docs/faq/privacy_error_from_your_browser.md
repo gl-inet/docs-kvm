@@ -32,17 +32,39 @@ U wordt dan doorgestuurd naar de console van de GL.iNet KVM.
 
 ## Kan ik mijn eigen certificaat gebruiken? {#can-i-use-my-own-certificate}
 
-Ja. U kunt uw eigen SSL/TLS-certificaat op de KVM installeren en gebruiken. Volg de onderstaande stappen.
+Ja. U kunt uw eigen SSL/TLS-certificaat op de KVM installeren en gebruiken. Deze functie is beschikbaar vanaf firmware v1.8.0.
+
+Volg de onderstaande stappen.
 
 1. Verkrijg een SSL/TLS-certificaat dat geldt voor de hostnaam of het IP-adres waarmee u de KVM opent. Om browserwaarschuwingen te voorkomen, moet het certificaat geldig zijn en zijn uitgegeven door een certificeringsinstantie die uw browser vertrouwt. Een zelfondertekend certificaat leidt nog steeds tot een waarschuwing, tenzij u uw besturende apparaat expliciet zo configureert dat het dit certificaat vertrouwt.
 
-2. Meld u aan bij de console van uw KVM. Klik rechtsboven op het schildpictogram om naar **Security** -> **TLS Certificate** te gaan.
+2. Upload het certificaatbestand en de privésleutel via de KVM-console of vervang ze via SSH of WinSCP.
 
-    ![Eigen certificaat 1](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert1.png){class="glboxshadow"}
+    **Methode 1 – via de KVM-console**
 
-    Selecteer in het pop-upvenster **Custom Certificate** en upload uw certificaatbestand en privésleutel. Deze functie is beschikbaar vanaf firmware v1.8.0.
+    Volg de stappen voor de firmwareversie van uw KVM.
 
-    ![Eigen certificaat 2](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert2.png){class="glboxshadow"}
+    ??? "Voor firmware v1.10"
+
+        Meld u aan bij de KVM-console en klik op het tandwielpictogram om **Settings** te openen.
+
+        ![TLS-certificaat in de instellingen](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert1.png){class="glboxshadow"}
+
+        Selecteer **Security** en scrol omlaag naar **TLS Certificate**. Klik op **Custom** en upload uw certificaatbestand en privésleutel.
+
+        ![Een eigen certificaat uploaden](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert2.png){class="glboxshadow"}
+
+    ??? "Voor firmware v1.8 tot en met v1.9"
+
+        Meld u aan bij de console van uw KVM. Klik rechtsboven op het schildpictogram om naar **Security** -> **TLS Certificate** te gaan.
+
+        ![Eigen certificaat 1](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert1.png){class="glboxshadow"}
+
+        Selecteer in het pop-upvenster **Custom Certificate** en upload uw certificaatbestand en privésleutel.
+
+        ![Eigen certificaat 2](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert2.png){class="glboxshadow"}
+
+    **Methode 2 – via SSH of WinSCP**
 
     U kunt het certificaat en de privésleutel op de KVM ook vervangen via een SSH-terminal of WinSCP. Het certificaat en de sleutel staan in de volgende map:
 

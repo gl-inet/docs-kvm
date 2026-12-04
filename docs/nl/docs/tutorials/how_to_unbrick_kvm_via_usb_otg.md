@@ -2,21 +2,32 @@
 
 In deze handleiding leest u hoe u een gebrickt GL.iNet KVM-apparaat herstelt via USB OTG. Deze methode is geschikt voor situaties waarin het KVM-apparaat gebrickt is en niet kan worden hersteld via een gewone firmware-update of de U-Boot-veilige modus.
 
-## Ondersteunde apparaten {#supported-devices}
+**Opmerking:** Deze methode geldt alleen voor de GL-RMQ1 (Comet Q). Gebruik U-Boot om andere KVM-modellen te herstellen. Zie [Een gebrickte KVM herstellen met U-Boot](../faq/how_to_unbrick_kvm_via_u-boot.md).
 
-- RMQ1
+## Ondersteunde modellen {#supported-models}
 
-## Vereisten {#prerequisites}
+!!! note "Ondersteunde modellen"
+    - GL-RMQ1 (Comet Q)
 
-Zorg voor de volgende hulpmiddelen om het apparaat te herstellen.
+!!! note "Niet-ondersteunde modellen"
+    - GL-RM1 (Comet)
+    - GL-RM1PE (Comet PoE)
+    - GL-RM10 (Comet Pro)
+    - GL-RM10RC (Comet 5G)
+    - GL-RM4PE (Comet X)
 
-- Een computer met Windows, macOS of Ubuntu
+## Voorbereiding {#preparation}
+
+Leg het volgende klaar voor het herstel.
+
+- Een computer met Windows, macOS of Ubuntu en een USB-C-poort die gegevensoverdracht ondersteunt
+- Een pin voor de opening van de resetknop
 
 **Opmerking**
 
-- Sluit de RMQ1 niet via de USB-C-poort aan op een voedingsadapter.
+- Sluit de GL-RMQ1 niet via de ingebouwde USB-C-kabel aan op een voedingsadapter.
   
-- Maak vóór het flashen van de firmware een back-up van de partitie `factory` om apparaatspecifieke gegevens (zoals het MAC-adres en het certificaat) te behouden. Als de webinterface nog toegankelijk is, gaat u naar **Toolbox** → **Terminal** → **Access** en voert u de volgende opdracht uit:
+- Maak vóór het flashen van de firmware een back-up van de partitie `factory` om apparaatspecifieke gegevens (zoals het MAC-adres en het certificaat) te behouden. Als de webinterface nog toegankelijk is, gaat u naar **Toolbox** -> **Terminal**, klikt u op **Access** en voert u de volgende opdracht uit:
 
       ```
       dd if=/dev/mtd6 of=/userdata/media/factory.bin
@@ -24,23 +35,21 @@ Zorg voor de volgende hulpmiddelen om het apparaat te herstellen.
       
       Het back-upbestand verschijnt in **Virtual Media** en kan naar uw lokale computer worden gedownload.
 
-- Koppel de USB-C-kabel tussen de RMQ1 en de computer niet los tijdens het herstel, anders kan het apparaat beschadigd raken.
+- Koppel de USB-C-kabel tussen de GL-RMQ1 en de computer niet los tijdens het herstel, anders kan het apparaat beschadigd raken.
   
-- Als u wilt dat het apparaat na het flashen automatisch opnieuw opstart, gaat u vóór het begin naar **Settings** → **Options** → **Reboot to Normal Mode After Download** en schakelt u deze optie in. Als deze optie niet is ingeschakeld, moet u het apparaat na het flashen handmatig opnieuw opstarten (door de voedingskabel los te koppelen en weer aan te sluiten).
-
 ## Stappen voor herstel {#unbrick-steps}
 
 ### Windows {#windows}
 
-1. Download de U-Boot-firmware voor uw RMQ1 [hier](https://dl.gl-inet.com/kvm/rmq1/stable) naar uw computer (selecteer **DOWNLOAD FOR USB OTG**).
+1. Download de U-Boot-firmware voor uw GL-RMQ1 [hier](https://dl.gl-inet.com/kvm/rmq1/stable) naar uw computer (selecteer **DOWNLOAD FOR USB OTG**).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
 2. Installeer de USB-stuurprogramma's:
 
-      * Download het stuurprogrammapakket [hier](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) naar uw computer en pak het uit in een willekeurige map.
+      1. Download het stuurprogrammapakket [hier](https://fw.gl-inet.com/tools/ax/Driver_V1.20.46.1.7z) naar uw computer en pak het uit in een willekeurige map.
       
-      * Dubbelklik op het bestand `DriverSetup.exe` om het installatieprogramma uit te voeren.
+      2. Dubbelklik op het bestand `DriverSetup.exe` om het installatieprogramma uit te voeren.
 
          ![Stuurprogramma 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/driver-1.png){class="glboxshadow"}
 
@@ -50,13 +59,17 @@ Zorg voor de volgende hulpmiddelen om het apparaat te herstellen.
 
 3. Installeer de AXDL-tool.
   
-      * Download AXDL [hier](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) naar uw computer en pak het uit in een gemakkelijk bereikbare map.
+      1. Download AXDL [hier](https://fw.gl-inet.com/tools/ax/AXDL_V1.24.22.1.7z) naar uw computer en pak het uit in een gemakkelijk bereikbare map.
          
-      * Dubbelklik op het bestand `AXDL.exe` om de flashtool te starten.
+      2. Dubbelklik op het bestand `AXDL.exe` om de flashtool te starten.
 
          ![AXDL 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Open het AXDL-venster, klik op `load.axp` en selecteer de firmware die u in stap 1 hebt gedownload om deze te uploaden.
+4. Optioneel: als u het apparaat na het flashen automatisch opnieuw wilt laten opstarten, opent u het AXDL-venster en gaat u naar **Settings** -> **Options**. Schakel **Reboot to normal after download** in en klik op **OK**. Als u deze optie niet inschakelt, moet u het apparaat na het flashen handmatig opnieuw opstarten door de voedingskabel los te koppelen en weer aan te sluiten.
+
+      ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
+
+5. Open het AXDL-venster, klik op `load.axp` en selecteer de firmware die u in stap 1 hebt gedownload om deze te uploaden.
    
       ![AXDL 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-2.png){class="glboxshadow"}
 
@@ -64,9 +77,9 @@ Zorg voor de volgende hulpmiddelen om het apparaat te herstellen.
 
       ![AXDL 3](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-3.png){class="glboxshadow"}
 
-5. Schakel uw KVM-apparaat uit. Houd de RESET-knop aan de onderkant van de RMQ1 ingedrukt en sluit het apparaat met de meegeleverde USB-C-kabel aan op uw computer.
+6. Schakel de GL-RMQ1 uit. Steek een pin in de RESET-opening aan de onderkant en **houd de knop ingedrukt terwijl u de GL-RMQ1 met de meegeleverde USB-C-kabel op uw computer aansluit**.
 
-6. Laat de RESET-knop los zodra in de statuskolom `Downloading...` verschijnt.
+      Laat de RESET-knop los zodra in de statuskolom `Downloading...` verschijnt.
 
       ![AXDL 4](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-4.png){class="glboxshadow"}
 
@@ -80,7 +93,7 @@ De officiële AXDL-tool is alleen beschikbaar voor Windows. Voor macOS en Linux 
 
 1. Installeer de Rust-toolchain via [rustup](https://rustup.rs/)
 
-2. Download de U-Boot-firmware voor uw RMQ1 [hier](https://dl.gl-inet.com/kvm/rmq1/stable) naar uw computer (selecteer **DOWNLOAD FOR USB OTG**).
+2. Download de U-Boot-firmware voor uw GL-RMQ1 [hier](https://dl.gl-inet.com/kvm/rmq1/stable) naar uw computer (selecteer **DOWNLOAD FOR USB OTG**).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -138,17 +151,11 @@ De officiële AXDL-tool is alleen beschikbaar voor Windows. Voor macOS en Linux 
 
       De tool toont `Waiting for device to be ready` en gaat wachten.
 
-7. Schakel uw KVM-apparaat uit. Houd de RESET-knop aan de onderkant van de RMQ1 ingedrukt en sluit het apparaat met de meegeleverde USB-C-kabel aan op uw computer.
+7. Schakel de GL-RMQ1 uit. Steek een pin in de RESET-opening aan de onderkant en **houd de knop ingedrukt terwijl u de GL-RMQ1 met de meegeleverde USB-C-kabel op uw computer aansluit**.
   
 8. Wacht tot het flashen is voltooid.
 
-      **Opmerking:** Na het flashen start het apparaat mogelijk niet automatisch opnieuw op. Schakel de RMQ1 handmatig uit en weer in (**power cycle**) om de nieuwe firmware te activeren.
-
-      **Verwachte uitvoer**
-
-      Na een geslaagde flash toont de terminal de onderstaande uitvoer.
-
-      Opmerking: compilerwaarschuwingen kunnen veilig worden genegeerd
+      Na het flashen geeft de terminal uitvoer weer die lijkt op het volgende voorbeeld. U kunt compilerwaarschuwingen negeren.
 
       ```
       $ cargo run --bin axdl-cli --package axdl-cli -- --file glkvm-RMQ1-nand-1.8.1-0518-1779101289.axp --wait-for-device
@@ -175,6 +182,8 @@ De officiële AXDL-tool is alleen beschikbaar voor Windows. Voor macOS en Linux 
       Downloading image SPL
       Done
       ```
+
+      Als het apparaat na het flashen niet automatisch opnieuw opstart, schakelt u de GL-RMQ1 uit en weer in om met de nieuwe firmware op te starten.
 
 ---
 

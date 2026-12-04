@@ -39,8 +39,8 @@ Erfahren Sie in detaillierten Schritten, wie Sie unsere Geräte korrekt verwende
 
 ## Fehlerbehebung {#troubleshooting}
 
-* [KVM über U-Boot entbricken](../faq/debrick.md)
-* [KVM mit RKDevTool debricken](how_to_debrick_kvm_via_rkdevtool.md)
+* [KVM über U-Boot entbricken](../faq/how_to_unbrick_kvm_via_u-boot.md)
+* [KVM mit RKDevTool debricken](how_to_unbrick_kvm_via_rkdevtool.md)
 * [KVM mit USB OTG debricken](how_to_unbrick_kvm_via_usb_otg.md)
 * [Geräte- und App-Protokolle exportieren](how_to_export_device_and_app_logs.md)
 * [Mobilfunkprotokolle exportieren](how_to_export_cellular_logs.md)

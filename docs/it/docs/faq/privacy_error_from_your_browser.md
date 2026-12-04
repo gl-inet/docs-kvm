@@ -32,17 +32,39 @@ Verrai quindi reindirizzato alla console del KVM GL.iNet.
 
 ## Posso usare un certificato personale? {#can-i-use-my-own-certificate}
 
-Sì. Puoi installare e usare un certificato SSL/TLS personale sul KVM. Segui i passaggi indicati di seguito.
+Sì. Puoi installare e usare un certificato SSL/TLS personale sul KVM. Questa funzione è disponibile dal firmware v1.8.0.
+
+Segui i passaggi indicati di seguito.
 
 1. Procurati un certificato SSL/TLS che includa il nome host o l'indirizzo IP usato per accedere al KVM. Per evitare gli avvisi del browser, il certificato deve essere valido ed emesso da un'autorità di certificazione attendibile per il browser. Un certificato autofirmato continuerà a generare un avviso, a meno che il dispositivo di controllo non sia configurato esplicitamente per considerarlo attendibile.
 
-2. Accedi alla console del KVM. Fai clic sull'icona a forma di scudo nell'angolo in alto a destra per andare su **Security** -> **TLS Certificate**.
+2. Carica il file del certificato e la chiave privata dalla console del KVM oppure sostituiscili tramite SSH o WinSCP.
 
-    ![custom cert 1](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert1.png){class="glboxshadow"}
+    **Metodo 1 – dalla console del KVM**
 
-    Nella finestra visualizzata, seleziona **Custom Certificate**, quindi carica il file del certificato e la chiave privata. Questa funzione è disponibile dal firmware v1.8.0.
+    Segui i passaggi per la versione del firmware del tuo KVM.
 
-    ![custom cert 2](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert2.png){class="glboxshadow"}
+    ??? "Per il firmware v1.10"
+
+        Accedi alla console del KVM e fai clic sull'icona a forma di ingranaggio per aprire **Settings**.
+
+        ![Certificato TLS nelle impostazioni](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert1.png){class="glboxshadow"}
+
+        Seleziona **Security** e scorri fino alla sezione **TLS Certificate**. Fai clic su **Custom**, quindi carica il file del certificato e la chiave privata.
+
+        ![Caricamento di un certificato personale](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert2.png){class="glboxshadow"}
+
+    ??? "Per le versioni del firmware da v1.8 a v1.9"
+
+        Accedi alla console del KVM. Fai clic sull'icona a forma di scudo nell'angolo in alto a destra per andare su **Security** -> **TLS Certificate**.
+
+        ![custom cert 1](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert1.png){class="glboxshadow"}
+
+        Nella finestra visualizzata, seleziona **Custom Certificate**, quindi carica il file del certificato e la chiave privata.
+
+        ![custom cert 2](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/custom_cert2.png){class="glboxshadow"}
+
+    **Metodo 2 – tramite SSH o WinSCP**
 
     In alternativa, puoi sostituire il certificato e la chiave privata sul KVM tramite un terminale SSH o WinSCP. Il certificato e la chiave si trovano nella seguente directory:
 
