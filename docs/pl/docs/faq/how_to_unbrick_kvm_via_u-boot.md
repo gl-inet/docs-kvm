@@ -28,7 +28,7 @@ Przygotuj poniższe elementy do przywrócenia działania urządzenia.
 
 Aby przywracanie się powiodło, ściśle przestrzegaj poniższych kroków.
 
-1. Pobierz na komputer oprogramowanie sprzętowe dostępne [Centrum pobierania firmware KVM](https://dl.gl-inet.com/kvm){target="_blank"}.
+1. Pobierz na komputer oprogramowanie sprzętowe z [Centrum pobierania firmware KVM](https://dl.gl-inet.com/kvm){target="_blank"}.
 
 2. Odłącz zasilanie KVM. Połącz komputer z portem Ethernet urządzenia KVM.
 

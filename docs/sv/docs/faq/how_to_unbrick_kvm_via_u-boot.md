@@ -28,7 +28,7 @@ Förbered följande för återställningen.
 
 Följ stegen nedan noggrant för att undvika att återställningen misslyckas.
 
-1. Ladda ned firmwaren [Nedladdningscenter för KVM-firmware](https://dl.gl-inet.com/kvm){target="_blank"} till datorn.
+1. Ladda ned firmwaren från [Nedladdningscenter för KVM-firmware](https://dl.gl-inet.com/kvm){target="_blank"} till datorn.
 
 2. Koppla bort strömmen från KVM-enheten. Anslut datorn till KVM-enhetens Ethernet-port.
 

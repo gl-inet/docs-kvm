@@ -98,7 +98,7 @@ Per evitare che il ripristino non riesca, segui scrupolosamente i passaggi indic
 
     ??? "macOS"
 
-        **Nota:** I passaggi seguenti si riferiscono a macOS Big Sur 11. Per altre versioni, consulta il sito del [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} e seleziona la tua versione di macOS.
+        **Nota:** I passaggi seguenti si riferiscono a macOS Big Sur 11. Per altre versioni, consulta il sito [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} e seleziona la tua versione di macOS.
 
         1. Fai clic sull'icona **Apple** nell'angolo in alto a sinistra dello schermo e seleziona **System Preferences**.
 

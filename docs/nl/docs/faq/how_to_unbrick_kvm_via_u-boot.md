@@ -28,7 +28,7 @@ Leg het volgende klaar voor het herstel.
 
 Volg de onderstaande stappen nauwkeurig om te voorkomen dat het herstel mislukt.
 
-1. Download de firmware [Downloadcentrum voor KVM-firmware](https://dl.gl-inet.com/kvm){target="_blank"} naar uw computer.
+1. Download de firmware via het [Downloadcentrum voor KVM-firmware](https://dl.gl-inet.com/kvm){target="_blank"} naar uw computer.
 
 2. Koppel de voeding van de KVM los. Sluit uw computer aan op de ethernetpoort van de KVM.
 
