@@ -65,7 +65,7 @@ Bereiten Sie für die Wiederherstellung Folgendes vor.
 
          ![axdl-1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Optional: Soll das Gerät nach dem Flashen automatisch neu starten, öffnen Sie das AXDL-Fenster und gehen Sie zu **Settings** -> **Options**. Aktivieren Sie **Reboot to normal after download** und klicken Sie auf **OK**. Andernfalls müssen Sie das Gerät nach dem Flashen manuell neu starten. Trennen Sie dazu das Stromkabel und schließen Sie es wieder an.
+4. Optional: Soll das Gerät nach dem Flashen automatisch neu starten, öffnen Sie das AXDL-Fenster und gehen Sie zu **Settings** -> **Options**. Aktivieren Sie **Reboot to normal after download** und klicken Sie auf **OK**. Wenn Sie die Option nicht aktivieren, warten Sie, bis AXDL `Passed` anzeigt. Trennen Sie dann das USB-C-Kabel zwischen dem GL-RMQ1 und dem Computer und schließen Sie es wieder an, um das Gerät neu zu starten.
 
       ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
 
