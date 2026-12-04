@@ -54,7 +54,7 @@ Siga estos pasos.
 
         ![Carga de un certificado personalizado](https://static.gl-inet.com/docs/kvm/faq/privacy_error_from_your_browser/1.10_custom_cert2.png){class="glboxshadow"}
 
-    ??? "Para el firmware v1.8 a v1.9"
+    ??? "Para las versiones de firmware de v1.8 a v1.9"
 
         Inicie sesión en la consola KVM. Haga clic en el icono de escudo de la esquina superior derecha para acceder a **Security** -> **TLS Certificate**.
 

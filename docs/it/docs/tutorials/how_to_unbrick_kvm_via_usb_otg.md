@@ -65,7 +65,7 @@ Prepara quanto segue per il ripristino.
 
          ![axdl-1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/axdl-1.png){class="glboxshadow"}
 
-4. Facoltativo: per riavviare automaticamente il dispositivo dopo la scrittura del firmware, apri il pannello di AXDL e vai su **Settings** -> **Options**. Attiva **Reboot to normal after download** e fai clic su **OK**. Se l'opzione è disattivata, al termine della scrittura dovrai riavviare manualmente il dispositivo scollegando e ricollegando il cavo di alimentazione.
+4. Facoltativo: per riavviare automaticamente il dispositivo dopo la scrittura del firmware, apri il pannello di AXDL e vai su **Settings** -> **Options**. Attiva **Reboot to normal after download** e fai clic su **OK**. Se l'opzione è disattivata, attendi che AXDL mostri `Passed`, quindi scollega e ricollega il cavo USB-C tra il GL-RMQ1 e il computer per riavviare il dispositivo.
 
       ![AXDL](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/enable_reboot.png){class="glboxshadow"}
 

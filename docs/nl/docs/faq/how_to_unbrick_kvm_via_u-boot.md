@@ -134,7 +134,7 @@ Volg de onderstaande stappen nauwkeurig om te voorkomen dat het herstel mislukt.
 
     ![Webinterface van U-Boot](https://static.gl-inet.com/docs/kvm/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
 
-    !!! Note
+    !!! note "Opmerking"
 
         - Als u de webinterface van U-Boot niet kunt openen, controleer dan of er VPN- of proxysoftware op uw computer actief is. Schakel deze zo nodig uit.
 
