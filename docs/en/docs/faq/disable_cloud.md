@@ -1,16 +1,18 @@
 # How to disable Cloud service {#how-to-disable-cloud-service}
 
-GL.iNet KVM Cloud service is enabled by default, allowing users to bind KVM devices to their Cloud account for remote access. 
+The GL.iNet KVM Cloud service allows you to bind KVM devices to your Cloud account for remote access.
 
-If you don't want to use Cloud service, you can manually disable it. Once disabled, remote access from the Cloud Service and GLKVM App will be unavailable. To re-enable it, you need to log in to your KVM locally via domain or IP address, or remotely via Tailscale.
+If you don't want to use the Cloud service, follow the steps below to disable it.
 
-Follow the steps below to disable Cloud service if required.
+**Note**: Once the Cloud service is disabled, remote access through the Cloud service and the GLKVM App will be unavailable. To re-enable it, you need to log in to your KVM locally using its domain or IP address, or remotely via Tailscale.
 
-1. Log in to your KVM device, and navigate to **Cloud Service** in the upper right corner. Click the gear icon and click **Disable**.
+1. Log in to your KVM device locally using its domain or IP address and navigate to **Cloud Service** in the upper right corner. Click the gear icon and select **Disable**.
 
     ![disable cloud](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_1.png){class="glboxshadow" width="400"}
 
-2. Once disabled, the page will be displayed as shown below.
+    **Note**: The Cloud icon is hidden when you access your KVM remotely through the Cloud. You cannot disable the Cloud service remotely through the Cloud or the GLKVM App.
+
+2. Once the Cloud service is disabled, the page will be displayed as shown below.
 
     ![disable cloud](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_2.png){class="glboxshadow"}
 
