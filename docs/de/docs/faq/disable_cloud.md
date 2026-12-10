@@ -1,16 +1,18 @@
 # Cloud-Dienst deaktivieren {#how-to-disable-cloud-service}
 
-Der GL.iNet KVM Cloud-Dienst ist standardmäßig aktiviert. Dadurch können Benutzer KVM-Geräte für den Fernzugriff mit ihrem Cloud-Konto binden.
+Mit dem GL.iNet KVM Cloud-Dienst können Sie KVM-Geräte für den Fernzugriff an Ihr Cloud-Konto binden.
 
-Wenn Sie den Cloud-Dienst nicht verwenden möchten, können Sie ihn manuell deaktivieren. Nach der Deaktivierung ist Fernzugriff über den Cloud-Dienst und die GLKVM App nicht mehr verfügbar. Zum erneuten Aktivieren müssen Sie sich lokal per Domain oder IP-Adresse am KVM anmelden oder remote über Tailscale zugreifen.
+Wenn Sie den Cloud-Dienst nicht verwenden möchten, deaktivieren Sie ihn wie unten beschrieben.
 
-Führen Sie bei Bedarf die folgenden Schritte aus, um den Cloud-Dienst zu deaktivieren.
+**Hinweis**: Nach der Deaktivierung ist der Fernzugriff über den Cloud-Dienst und die GLKVM-App nicht mehr verfügbar. Um den Dienst wieder zu aktivieren, müssen Sie sich lokal über den Domainnamen oder die IP-Adresse oder aus der Ferne über Tailscale an Ihrem KVM anmelden.
 
-1. Melden Sie sich an Ihrem KVM-Gerät an und öffnen Sie oben rechts **Cloud Service**. Klicken Sie auf das Zahnradsymbol und dann auf **Disable**.
+1. Melden Sie sich über den Domainnamen oder die IP-Adresse lokal an Ihrem KVM-Gerät an und öffnen Sie oben rechts **Cloud Service**. Klicken Sie auf das Zahnradsymbol und wählen Sie **Disable**.
 
     ![disable cloud](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_1.png){class="glboxshadow" width="400"}
 
-2. Nach der Deaktivierung wird die Seite wie unten dargestellt angezeigt.
+    **Hinweis**: Wenn Sie über die Cloud aus der Ferne auf Ihr KVM zugreifen, wird das Cloud-Symbol ausgeblendet. Sie können den Cloud-Dienst weder über die Cloud noch über die GLKVM-App aus der Ferne deaktivieren.
+
+2. Nach der Deaktivierung des Cloud-Dienstes sieht die Seite wie unten abgebildet aus.
 
     ![disable cloud](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_2.png){class="glboxshadow"}
 

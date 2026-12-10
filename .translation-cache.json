@@ -422,60 +422,60 @@
   "docs/en/docs/faq/disable_cloud.md": {
     "targets": {
       "de": {
-        "model": "pre-existing",
-        "updated_at": 1785325473,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "ee444b91a0bc60e1d49f7f01c133e72dbb77a0661cf0b1de69af5fa2b797cf7a"
+        "model": "codex",
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "6f0fcd0cdd7ca44f86156f871f91c0e8ee67d52ac573084d8ce941f3486b5102",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "ja": {
-        "model": "gpt-5-codex",
-        "updated_at": 1787215459,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "9fd1585b2c81cf2a1c4f90be560a6413729cf484097728283ed23284ba736618"
+        "model": "codex",
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "edf9441d1f7256c49c0481210a823f6cd1581a2f69203b3ec45eedd196878c8d",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "es": {
-        "model": "gpt-6",
-        "updated_at": 1792054801,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "76a9c1851f399a09978c78a8237b4af112ef0c905555114f8b0c33f21e458cf8"
+        "model": "codex",
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "e253267c58411f374566f34d60206bb1a27f8467064745393b463625cf9f0ee2",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "fr": {
         "model": "codex",
-        "updated_at": 1792142549,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "da03846f48df17ce03e22e552d74c5b6f408145e8971331d231830ef335d75b7"
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "936ce0f832794828ca51f81fe7690c82f418a25b9e5e50434f2e01d50e4b9f29",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "it": {
         "model": "codex",
-        "updated_at": 1792144005,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "a5350ad332a7025678a7b23d2b5ff7ff37e67c49f3e8bd8da6db1b509d654481"
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "80817da89e53f800f27e30d7d95dd611e4c2fe8e033ac6a25afded203600ae8f",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "pl": {
         "model": "codex",
-        "updated_at": 1792145213,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "60d487153a74eeca200575bfd93028d442cfd75511b4cb098e34dd838d2c16d3"
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "60ea8c8a5b5eb92ad2cdbb426e61d6c89bf21e6cc62cdc0112cb80f02a4a8dca",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "20b15aa61050d84a1ca0e70ee753ca3293be2a95ad78d67142975855f23b4b2a"
+        "model": "codex",
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "cff232cf39447c989d617a3f3c510dcccd7bf3ef23038f9fbdb9105f6d95d59d",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       },
       "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792575694,
-        "source_hash": "ce11e1b2a87811c9398a7585fb80c0062ee34dc3373ae4f54e789aa12e820a10",
-        "source_blob": "b7db3108c82ce38103bd92758f3744ebb051a776",
-        "target_hash": "ac85009bf9682e5242dcb362fe20592e2645c6a0599934d24aa7b6b3a7fc1a13"
+        "model": "codex",
+        "updated_at": 1796946513,
+        "source_hash": "d8239cef3a4e2e172696f9aeec815c21eff554d377246de0dcc4f975b1a4dd42",
+        "target_hash": "235ea9defe21f117afb5592ce74736d3a1c57bc85fde73facbbe53879292a511",
+        "source_blob": "4603cc0d874c12ebce1e3bb8f600c2fcfe387c56"
       }
     }
   },
