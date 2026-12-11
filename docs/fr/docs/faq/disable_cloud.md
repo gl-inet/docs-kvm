@@ -1,16 +1,18 @@
 # Désactiver le service cloud {#how-to-disable-cloud-service}
 
-Le service cloud des KVM GL.iNet est activé par défaut. Il permet d’associer les KVM à un compte cloud pour y accéder à distance.
+Le service cloud des KVM GL.iNet vous permet d’associer vos KVM à votre compte cloud pour y accéder à distance.
 
-Si vous ne souhaitez pas l’utiliser, vous pouvez le désactiver manuellement. L’accès à distance via le service cloud et l’application GLKVM devient alors indisponible. Pour le réactiver, connectez-vous au KVM localement avec son nom de domaine ou son adresse IP, ou à distance via Tailscale.
+Si vous ne souhaitez pas utiliser le service cloud, suivez les étapes ci-dessous pour le désactiver.
 
-Suivez les étapes ci-dessous si vous souhaitez désactiver le service cloud.
+**Remarque** : Une fois le service cloud désactivé, l’accès à distance via ce service et l’application GLKVM est indisponible. Pour le réactiver, vous devez vous connecter au KVM localement avec son nom de domaine ou son adresse IP, ou à distance via Tailscale.
 
-1. Connectez-vous au KVM et accédez à **Cloud Service** en haut à droite. Cliquez sur l’icône d’engrenage, puis sur **Disable**.
+1. Connectez-vous localement à votre KVM à l’aide de son nom de domaine ou de son adresse IP, puis accédez à **Cloud Service** en haut à droite. Cliquez sur l’icône d’engrenage et sélectionnez **Disable**.
 
     ![Désactivation du cloud](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_1.png){class="glboxshadow" width="400"}
 
-2. Une fois le service désactivé, la page apparaît comme ci-dessous.
+    **Remarque** : L’icône du cloud est masquée lorsque vous accédez à votre KVM à distance via le cloud. Vous ne pouvez pas désactiver le service cloud à distance via le cloud ou l’application GLKVM.
+
+2. Une fois le service cloud désactivé, la page s’affiche comme ci-dessous.
 
     ![Désactivation du cloud](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_2.png){class="glboxshadow"}
 

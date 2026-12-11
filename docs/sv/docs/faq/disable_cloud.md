@@ -1,16 +1,18 @@
 # Så inaktiverar du molntjänsten {#how-to-disable-cloud-service}
 
-GL.iNet KVM Cloud är aktiverad som standard, så att användare kan koppla KVM-enheter till sitt molnkonto för fjärråtkomst.
+Med molntjänsten för GL.iNet KVM kan du koppla KVM-enheter till ditt molnkonto för fjärråtkomst.
 
-Om du inte vill använda molntjänsten kan du inaktivera den manuellt. När den är inaktiverad går det inte längre att få fjärråtkomst via molntjänsten och GLKVM-appen. För att aktivera den igen måste du logga in på din KVM lokalt via domännamn eller IP-adress, eller på distans via Tailscale.
+Om du inte vill använda molntjänsten följer du stegen nedan för att inaktivera den.
 
-Följ stegen nedan om du behöver inaktivera molntjänsten.
+**Obs!** När molntjänsten har inaktiverats är fjärråtkomst via molntjänsten och GLKVM-appen inte längre tillgänglig. För att aktivera tjänsten igen måste du logga in på KVM-enheten lokalt via dess domännamn eller IP-adress, eller på distans via Tailscale.
 
-1. Logga in på KVM-enheten och gå till **Cloud Service** i det övre högra hörnet. Klicka på kugghjulsikonen och klicka på **Disable**.
+1. Logga in lokalt på KVM-enheten via dess domännamn eller IP-adress och gå till **Cloud Service** i det övre högra hörnet. Klicka på kugghjulsikonen och välj **Disable**.
 
     ![Inaktivera molnet](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_1.png){class="glboxshadow" width="400"}
 
-2. När tjänsten har inaktiverats visas sidan enligt nedan.
+    **Obs!** Molnikonen döljs när du fjärransluter till KVM-enheten via molnet. Du kan inte inaktivera molntjänsten på distans via molnet eller GLKVM-appen.
+
+2. När molntjänsten har inaktiverats ser sidan ut som på bilden nedan.
 
     ![Inaktivera molnet](https://static.gl-inet.com/docs/kvm/faq/disable_cloud/disable_cloud_2.png){class="glboxshadow"}
 
