@@ -58,6 +58,10 @@ Vídeo de desembalaje
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/w8YOsuEnNBY" title="Reproductor de vídeo de YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Vídeo de configuración
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/38NjNZxO4Es" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## Placa ATX (GL-ATXPC) {#atx-board-gl-atxpc}
 
 Vídeo de configuración
