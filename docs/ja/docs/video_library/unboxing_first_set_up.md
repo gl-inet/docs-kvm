@@ -58,6 +58,10 @@
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/w8YOsuEnNBY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+セットアップビデオ
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/38NjNZxO4Es" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## ATX ボード (GL-ATXPC) {#atx-board-gl-atxpc}
 
 セットアップビデオ
