@@ -25,7 +25,7 @@ If you fail to control the mouse and keyboard on the controlled device through K
 
 3. Switch the mouse mode to Relative mode. 
 
-    Log in to your KVM, navigate to Settings -> Mouse Mode, switch it to Relative and check if the problem can be resolved.
+    Log in to your KVM, navigate to **Session** -> **Mouse**, switch it to **Relative** and check if the problem can be resolved.
 
     ![mouse mode](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ If you fail to control the mouse and keyboard on the controlled device through K
 
 5. Change the device identity.
 
-    Log in to your KVM, navigate to Settings -> System -> Device Identity, and change your KVM's identity recognized by the controlled device.
+    Log in to your KVM, navigate to **Settings** -> **USB Devices** -> **Device Identity**, and change your KVM's identity recognized by the controlled device.
 
     ![change device identity](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

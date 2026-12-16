@@ -10,9 +10,9 @@ The EDID settings in GL.iNet KVM aims to automatically match the optimal paramet
 
 ## Preset EDID {#preset-edid}
 
-On the GL.iNet KVM console, navigate to **Settings** -> **Video** -> **EDID**. There are some preset EDID settings. 
+On the GL.iNet KVM console, navigate to **Session** -> **Video** -> **EDID**. There are some preset EDID settings. 
 
-![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **The default EDID of GL.iNet KVM is already suitable for most scenarios and usually does not need to be modified**.
 
@@ -28,14 +28,14 @@ If you can't find a suitable EDID code, you may refer to [this link](https://git
 
 1. Find a suitable EDID [here](https://github.com/linuxhw/EDID){target="_blank"} and copy it.
 
-2. Log in to the GL.iNet KVM console and navigate to **Settings** -> **EDID**. Switch to **Customize** mode, paste the parameters to the input box, and click **Set Custom** to apply the settings.
+2. Log in to the GL.iNet KVM console and navigate to **Session** -> **Video** -> **EDID**. Switch to **Customize** mode, paste the parameters to the input box, and click **Set Custom** to apply the settings.
 
     ![edid customize](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! Note
 
-    1. The resolution shall not exceed 2560×1440@60Hz. For example, a resolution of 2560×1600@60Hz is not supported.
-    2. The maximum supported refresh rate is 60Hz. For resolutions higher than 1920x1080, a frame rate of 60FPS or lower is recommended.
+    1. The resolution shall not exceed 3840×2160@30Hz. 
+    2. The maximum supported refresh rate is 120Hz (1920×1080@120Hz). The application requires you to manually set the refresh rate to 120Hz on the controlled system. For resolutions higher than 1920×1080, a frame rate of 60 FPS or lower is recommended.
     3. Avoid including interlaced resolutions, otherwise it will cause the image to display abnormally.
     4. The input EDID code block shall not exceed two.
     5. Basic audio support is required. Otherwise the sound card may not be selectable in the controlled device, resulting in no sound. 

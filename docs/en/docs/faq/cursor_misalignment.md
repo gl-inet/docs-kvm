@@ -8,9 +8,9 @@ If your local cursor (on the controlling device) does not match the remote curso
 
     In addition, you can hide the local cursor so that only the remote cursor shows on the control screen, preventing cursor misalignment issues.
 
-    On the KVM console, navigate to **Settings** -> **Remote Device Settings** -> **Show Local Cursor** and disable it.
+    On the KVM console, navigate to **Session** -> **Mouse** -> **Show Local Cursor** and disable it.
 
-    ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.jpg){class="glboxshadow"}
+    ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 
 2. If the two cursors don't match even when the mouse is idle, and your KVM is Comet Q (GL-RMQ1), reselect your device type on the KVM console. If the problem persists, proceed to the next step.
     
