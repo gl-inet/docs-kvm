@@ -25,8 +25,8 @@ There is a button on the side panel of the Comet.
 
 | Function                   | Operation                                | LED Status                            |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| Enter U-Boot Flashing Mode | With device powered on, press and hold <br>the button for more than **3s** then release | Pressing the button: Flashing blue <br>Entered U-Boot mode: Solid blue      |
-| Reset                      | With device powered on, press and hold <br>the button for **8–20s** then release        | Pressing for 1-8s: Slowly flashing <br>Pressing for 8-20s: Quickly flashing |
+| Enter U-Boot Flashing Mode | Hold the button while powering on <br>the device. Release it after the blue <br>LED flashes **5 times**. | Pressing the button: Flashing blue <br>Entered U-Boot mode: Solid blue |
+| Reset                      | With device powered on, press and <br>hold the button for **8–20s** then release.        | Pressing for 1-8s: Slowly flashing <br>Pressing for 8-20s: Quickly flashing |
 
 ## Package Contents {#package-contents}
 
