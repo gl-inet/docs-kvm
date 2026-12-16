@@ -1,4 +1,4 @@
-# How can I use camera passthrough for remote meetings {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# How can I use camera forwarding for remote meetings {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Note**: 
 

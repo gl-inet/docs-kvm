@@ -24,7 +24,7 @@ Follow the steps below to use your local device's microphone and speaker for rem
 
     Then, unmute your microphone to speak to other participants. You can hear them through the controlling computer's speakers or headphones.
 
-    If you also want to share video from your local camera with meeting participants, refer to the [camera passthrough guide](../faq/use_camera_passthrough_for_remote_meetings.md).
+    If you also want to share video from your local camera with meeting participants, refer to the [camera forwarding guide](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Troubleshooting {#troubleshooting}
 
