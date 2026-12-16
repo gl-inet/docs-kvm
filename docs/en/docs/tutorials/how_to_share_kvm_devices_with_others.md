@@ -2,8 +2,6 @@
 
 The cloud-based device sharing is a premium feature that lets you grant other users remote access to your KVM devices and manage their access permissions remotely.
 
-**Note:** Please upgrade your KVM firmware to version 1.7 before using this feature. 
-
 Follow the steps below to share a KVM device with others.
 
 1. Bind your KVM device to the Cloud. See [Bind your KVM to the Cloud](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud) for details.
@@ -24,7 +22,7 @@ Follow the steps below to share a KVM device with others.
 
     ![share device 3](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_share_devices/share_devices_3.png){class="glboxshadow"}
 
-5. On the recipient’s cloud platform, the Device Sharing Invitation dialog pops up. Click **Accept**.
+5. On the recipient's cloud platform, the Device Sharing Invitation dialog pops up. Click **Accept**.
 
     ![accept share](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_share_devices/accept_share.png){class="glboxshadow"}
 

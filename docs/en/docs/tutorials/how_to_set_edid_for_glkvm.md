@@ -10,7 +10,7 @@ The EDID settings in GL.iNet KVM aims to automatically match the optimal paramet
 
 ## Preset EDID {#preset-edid}
 
-On the GL.iNet KVM console, navigate to **Session** -> **Video** -> **EDID**. There are some preset EDID settings. 
+On the GL.iNet KVM console, navigate to **Session** -> **Video** -> **EDID** (on Comet Q, **Settings** -> **Video** -> **EDID**). There are some preset EDID settings.
 
 ![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
@@ -35,7 +35,7 @@ If you can't find a suitable EDID code, you may refer to [this link](https://git
 !!! Note
 
     1. The resolution shall not exceed 3840×2160@30Hz. 
-    2. The maximum supported refresh rate is 120Hz (1920×1080@120Hz). The application requires you to manually set the refresh rate to 120Hz on the controlled system. For resolutions higher than 1920×1080, a frame rate of 60 FPS or lower is recommended.
+    2. The maximum supported refresh rate is 120Hz at 1920×1080. To use this mode, manually set the refresh rate to 120Hz on the controlled system. For resolutions higher than 1920×1080, a frame rate of 60 FPS or lower is recommended.
     3. Avoid including interlaced resolutions, otherwise it will cause the image to display abnormally.
     4. The input EDID code block shall not exceed two.
     5. Basic audio support is required. Otherwise the sound card may not be selectable in the controlled device, resulting in no sound. 
