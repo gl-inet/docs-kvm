@@ -43,7 +43,7 @@ Click the error message below for corresponding solutions.
     2. Restart your KVM device, wait for 2 minutes and try to bind it again.
     3. Ensure the Cloud service is enabled. 
 
-        If you have previously disabled the Cloud service, you won't be able to rebind your device through the GLKVM App. To re-enable the Cloud service, access your KVM locally using its domain name or IP address.
+        If you have previously disabled the Cloud service, you won't be able to rebind your device through the GLKVM app. To re-enable the Cloud service, access your KVM locally using its domain name or IP address.
 
     4. Follow the steps below to check the network by **Ping** command.
        
