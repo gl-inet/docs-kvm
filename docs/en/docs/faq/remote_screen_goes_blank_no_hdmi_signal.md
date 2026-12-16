@@ -8,7 +8,7 @@ When accessing the controlled device through KVM, if the remote screen goes blan
 ![black screen](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Black screen)</small>
 
-First, check whether this is related to video transmission. Log in to your KVM, go to **Settings** -> **Video** -> **Transfer** and set the transfer mode to **Direct**. 
+First, check whether this is related to video transmission. Log in to your KVM, go to **Session** -> **Video** (on Comet Q, **Settings** -> **Video**), and set **Transfer** to **Direct**.
 
 ![change transfer](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 
