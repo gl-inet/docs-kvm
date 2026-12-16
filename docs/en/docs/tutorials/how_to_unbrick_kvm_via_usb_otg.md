@@ -41,7 +41,7 @@ Please prepare the following tools for unbricking.
 
 ### Windows {#windows}
 
-1. Download the U-Boot firmware for your GL-RMQ1 to your computer from [here](https://dl.gl-inet.com/kvm/rmq1/stable) (select **DOWNLOAD FOR USB OTG**).
+1. Download the USB OTG firmware for your GL-RMQ1 to your computer from [here](https://dl.gl-inet.com/kvm/rmq1/stable).
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -93,7 +93,7 @@ The official AXDL tool is Windows-only. For macOS and Linux, you can use axdl-rs
 
 1. Install the Rust toolchain via [rustup](https://rustup.rs/)
 
-2. Download the U-Boot firmware for your GL-RMQ1 to your computer from [here](https://dl.gl-inet.com/kvm/rmq1/stable) (select **DOWNLOAD FOR USB OTG**).
+2. Download the USB OTG firmware for your GL-RMQ1 to your computer from [here](https://dl.gl-inet.com/kvm/rmq1/stable).
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
