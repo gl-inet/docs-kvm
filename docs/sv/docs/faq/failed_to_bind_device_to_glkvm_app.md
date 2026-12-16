@@ -43,7 +43,7 @@ Klicka på felmeddelandet nedan för att se motsvarande lösningar.
     2. Starta om KVM-enheten, vänta i 2 minuter och försök koppla den igen.
     3. Kontrollera att molntjänsten är aktiverad.
 
-        Molntjänsten är aktiverad som standard, men om du tidigare har inaktiverat den manuellt misslyckas en ny koppling av enheten till GLKVM-appen. Öppna KVM-enheten lokalt via domännamn eller IP-adress för att aktivera molntjänsten igen.
+        Om du har inaktiverat molntjänsten kan du inte koppla enheten igen via GLKVM-appen. Öppna KVM-enheten lokalt via domännamn eller IP-adress för att aktivera molntjänsten igen.
 
     4. Följ stegen nedan för att kontrollera nätverket med kommandot **Ping**.
 

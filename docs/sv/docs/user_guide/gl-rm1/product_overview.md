@@ -25,8 +25,8 @@ Det finns en knapp på sidan av Comet.
 
 | Funktion                   | Åtgärd                                   | Lysdiodens status                     |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| Gå till U-Boot-flashläge   | Håll knappen intryckt i mer än **3 s** <br>medan enheten är påslagen och släpp den sedan | Medan knappen hålls in: blinkande blått <br>I U-Boot-läge: fast blått      |
-| Återställning              | Håll knappen intryckt i **8–20 s** <br>medan enheten är påslagen och släpp den sedan     | Vid 1–8 s: långsam blinkning <br>Vid 8–20 s: snabb blinkning |
+| Gå till U-Boot-flashläge   | Håll knappen intryckt när du slår på enheten. <br>Släpp den när den blå lysdioden har blinkat **5 gånger**. | Medan knappen hålls in: blinkande blått <br>I U-Boot-läge: fast blått      |
+| Återställning              | Håll knappen intryckt i **8–20 s** <br>medan enheten är påslagen och släpp den sedan. | Vid 1–8 s: långsam blinkning <br>Vid 8–20 s: snabb blinkning |
 
 ## Förpackningens innehåll {#package-contents}
 

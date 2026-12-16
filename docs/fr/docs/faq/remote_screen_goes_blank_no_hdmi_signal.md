@@ -8,7 +8,7 @@ Si l’écran distant devient noir ou n’affiche aucun signal HDMI lors de l’
 ![Écran noir](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Écran noir)</small>
 
-Vérifiez d’abord si le problème est lié à la transmission vidéo. Connectez-vous au KVM, accédez à **Settings** -> **Video** -> **Transfer** et choisissez **Direct** comme mode de transfert.
+Vérifiez d’abord si le problème est lié à la transmission vidéo. Connectez-vous au KVM, accédez à **Session** -> **Video** (sur Comet Q, **Settings** -> **Video**) et réglez **Transfer** sur **Direct**.
 
 ![Modification du mode de transmission](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

@@ -24,7 +24,7 @@ Följ stegen nedan för att använda den lokala enhetens mikrofon och högtalare
 
     Slå sedan på mikrofonljudet för att prata med de andra deltagarna. Du hör dem via den styrande datorns högtalare eller hörlurar.
 
-    Om du även vill visa deltagarna bilden från den lokala kameran läser du [guiden till kameragenomkoppling](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Om du även vill visa deltagarna bilden från den lokala kameran läser du [guiden till vidarebefordran av kamerabilden](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Felsökning {#troubleshooting}
 

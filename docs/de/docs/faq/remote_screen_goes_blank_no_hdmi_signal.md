@@ -8,7 +8,7 @@ Wenn beim Zugriff auf das gesteuerte Gerät über KVM der Remote-Bildschirm leer
 ![black screen](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Schwarzer Bildschirm)</small>
 
-Prüfen Sie zuerst, ob das Problem mit der Videoübertragung zusammenhängt. Melden Sie sich an Ihrem KVM an, gehen Sie zu **Settings** -> **Video** -> **Transfer** und stellen Sie den Übertragungsmodus auf **Direct**.
+Prüfen Sie zuerst, ob das Problem mit der Videoübertragung zusammenhängt. Melden Sie sich an Ihrem KVM an, gehen Sie zu **Session** -> **Video** (bei Comet Q, **Settings** -> **Video**) und stellen Sie **Transfer** auf **Direct**.
 
 ![change transfer](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

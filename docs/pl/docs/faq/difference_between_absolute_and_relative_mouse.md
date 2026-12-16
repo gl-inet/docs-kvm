@@ -2,7 +2,7 @@
 
 W konsoli GL.iNet KVM ustawienie **Mouse Mode** oferuje dwie opcje: **Absolute** i **Relative**. Tryby te znacznie różnią się sposobem sterowania myszą, zastosowaniem i wygodą obsługi. Poniższy opis pomoże dobrać tryb do swoich potrzeb.
 
-![Tryb myszy](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.jpg){class="glboxshadow"}
+![Tryb myszy](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.png){class="glboxshadow"}
 
 ## Mysz w trybie Absolute {#absolute-mouse}
 
@@ -22,7 +22,7 @@ W tym trybie zdalny kursor pozostaje „zamknięty” w oknie zdalnym i nie moż
 
 W trybie Relative możesz zmienić ustawienie **Relative Sensitivity** w zakresie od 0.1 do 2.0.
 
-![Czułość w trybie Relative](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.jpg){class="glboxshadow"}
+![Czułość w trybie Relative](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.png){class="glboxshadow"}
 
 ## Najważniejsze różnice {#key-differences}
 

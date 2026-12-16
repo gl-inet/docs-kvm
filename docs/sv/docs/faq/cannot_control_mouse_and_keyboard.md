@@ -25,7 +25,7 @@ Om du inte kan styra musen och tangentbordet på den styrda enheten via KVM-enhe
 
 3. Växla musläget till relativt läge.
 
-    Logga in på din KVM, gå till Settings -> Mouse Mode, växla till Relative och kontrollera om problemet är löst.
+    Logga in på din KVM, gå till **Session** -> **Mouse** (på Comet Q, **Settings** -> **Audio&Keyboard&Mouse**), ställ in **Mouse Mode** på **Relative** och kontrollera om problemet är löst.
 
     ![Musläge](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ Om du inte kan styra musen och tangentbordet på den styrda enheten via KVM-enhe
 
 5. Ändra enhetsidentiteten.
 
-    Logga in på din KVM, gå till Settings -> System -> Device Identity och ändra den KVM-identitet som den styrda enheten identifierar.
+    Logga in på din KVM, gå till **Settings** -> **USB Devices** -> **Device Identity** (på Comet Q, **Settings** -> **System** -> **Device Identity**) och ändra den KVM-identitet som den styrda enheten identifierar.
 
     ![Ändra enhetsidentitet](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

@@ -1,4 +1,4 @@
-# Hoe stuurt u camerabeelden van uw lokale camera door tijdens vergaderingen op afstand? {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# Hoe stuurt u camerabeelden van uw lokale camera door tijdens vergaderingen op afstand? {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Opmerking**:
 

@@ -2,8 +2,6 @@
 
 Udostępnianie urządzeń przez chmurę to funkcja premium, która pozwala przyznawać innym użytkownikom zdalny dostęp do urządzeń KVM i zdalnie zarządzać ich uprawnieniami.
 
-**Uwaga:** Przed użyciem tej funkcji zaktualizuj firmware KVM do wersji 1.7.
-
 Aby udostępnić urządzenie KVM innym osobom, wykonaj poniższe kroki.
 
 1. Powiąż urządzenie KVM z chmurą. Szczegóły znajdziesz w sekcji [Powiązanie KVM z chmurą](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).

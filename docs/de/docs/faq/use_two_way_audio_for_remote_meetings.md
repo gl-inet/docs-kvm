@@ -24,7 +24,7 @@ Die folgenden Schritte zeigen am Beispiel eines Zoom-Meetings, wie Sie Mikrofon 
 
     Heben Sie anschließend die Stummschaltung Ihres Mikrofons auf, um mit anderen Teilnehmern zu sprechen. Sie hören sie über die Lautsprecher oder Kopfhörer des steuernden Computers.
 
-    Wenn Sie den Teilnehmern auch das Bild Ihrer lokalen Kamera zeigen möchten, lesen Sie die [Anleitung zur Kameradurchleitung](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Wenn Sie den Teilnehmern auch das Bild Ihrer lokalen Kamera zeigen möchten, lesen Sie die [Anleitung zur Kameraweiterleitung](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Fehlerbehebung {#troubleshooting}
 

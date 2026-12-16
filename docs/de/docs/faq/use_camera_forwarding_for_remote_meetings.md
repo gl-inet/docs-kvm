@@ -1,4 +1,4 @@
-# Wie kann ich die Kamera für Remote-Meetings durchschleifen? {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# Wie kann ich die Kamera für Remote-Meetings weiterleiten? {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Hinweis**:
 

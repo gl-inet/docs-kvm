@@ -2,8 +2,6 @@
 
 クラウドベースのスクリーンウォールは、複数のデバイスの画面を 1 つのページに表示し、状態を確認できるプレミアム機能です。
 
-**注:** この機能を使用する前に、KVM ファームウェアをバージョン 1.7 にアップグレードしてください。
-
 次の手順でクラウドベースのスクリーンウォールを使用します。
 
 1. KVM デバイスを Cloud にバインドします。詳しくは、[KVM を Cloud にバインドする](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud)をご覧ください。
@@ -14,27 +12,55 @@
 
     ![device list](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/device_list.png){class="glboxshadow"}
 
-3. 左側のメニューで「**Screen Wall**」をクリックし、「**Setup Screen Wall**」をクリックします。
+3. 左側のサイドバーで **Screen Wall** をクリックし、一覧からデバイスを選択するか、デバイスのカードをスクリーンウォールにドラッグします。
+
+    クラウドプラットフォームが選択したデバイスに自動的に接続します。
 
     ![screen wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/setup_screen_wall.png){class="glboxshadow"}
 
-4. 画面の壁に表示したい KVM デバイスを選択し、右上隅の **Save Screen Wall** をクリックします。
+4. 接続後、各 KVM デバイスの管理者パスワードを入力すると、そのデバイスのコンソールにアクセスできます。
 
-    ![select device](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/select_device.png){class="glboxshadow"}
+    ![enter admin password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/enter-admin-password.png){class="glboxshadow"}
 
-    **注:** ファームウェアがバージョン 1.7 より前のデバイスはグレー表示され、選択できません。先にファームウェアをアップグレードしてください。
+    選択したデバイスの画面が同じページに表示されます。
 
-5. 設定を保存すると、選択したデバイスへのクラウド経由の接続が開始されます。
+    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-display.png){class="glboxshadow"}
 
-    ![connecting](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/connecting.png){class="glboxshadow"}
+    **Save Device Password** を有効にすると、次回からそのデバイスにすばやくアクセスできます。
 
-6. 接続したら、各 KVM デバイスの管理者パスワードを入力します。
+    ![save device password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/save-device-password.png){class="glboxshadow"}
 
-    ![admin login](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/admin_login.png){class="glboxshadow"}
+5. スクリーンウォールのレイアウトを変更するには、左上の **Display** ドロップダウンメニューから希望のレイアウトを選択します。
 
-7. これにより、複数のデバイスの画面を 1 つのページで表示できるようになります。
+    ![screen wall layout](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-layout.png){class="glboxshadow"}
 
-    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen_wall_display.png){class="glboxshadow"}
+6. 個々のデバイスの画面またはスクリーンウォール全体を全画面表示できます。
+
+    - **1台のデバイスを表示する**
+
+        デバイスの画面にマウスポインターを合わせ、ツールバーの全画面表示アイコンをクリックします。
+
+        ![single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-1.png){class="glboxshadow"}
+
+        全画面表示を終了するには、画面上部の終了ボタンをクリックするか、**Esc** キーを押します。
+
+        ![exit single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-2.png){class="glboxshadow"}
+
+    - **複数のデバイスを表示する**
+
+        右上の **Fullscreen** をクリックすると、スクリーンウォール全体が表示されます。
+
+        ![screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-3.png){class="glboxshadow"}
+
+        全画面表示を終了するには、右上の **Exit Fullscreen** をクリックするか、**Esc** キーを押します。
+
+        ![exit screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-4.png){class="glboxshadow"}
+
+7. スクリーンウォールからデバイスを削除するには、一覧でそのデバイスの選択を解除するか、デバイスのカードをスクリーンウォール上部の削除領域にドラッグします。
+
+    ![remove device 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_1.png){class="glboxshadow"}
+
+    ![remove device 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_2.png){class="glboxshadow"}
 
 ---
 

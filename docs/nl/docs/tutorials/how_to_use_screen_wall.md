@@ -2,8 +2,6 @@
 
 De cloudgebaseerde Screen Wall is een premiumfunctie waarmee u de schermen van meerdere apparaten op één pagina kunt bekijken en eenvoudig hun status kunt volgen.
 
-**Opmerking:** Voer een upgrade uit van de firmware van uw KVM naar versie 1.7 voordat u deze functie gebruikt.
-
 Volg de onderstaande stappen om de cloudgebaseerde Screen Wall te gebruiken.
 
 1. Koppel uw KVM-apparaat aan de cloud. Zie [Uw KVM aan de cloud koppelen](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud) voor meer informatie.
@@ -14,27 +12,55 @@ Volg de onderstaande stappen om de cloudgebaseerde Screen Wall te gebruiken.
 
     ![Apparatenlijst](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/device_list.png){class="glboxshadow"}
 
-3. Klik in het menu links op **Screen Wall** en klik op **Setup Screen Wall**.
+3. Klik in de linkerzijbalk op **Screen Wall**. Selecteer apparaten in de lijst of sleep de bijbehorende kaarten naar de Screen Wall.
+
+    Het cloudplatform maakt automatisch verbinding met de geselecteerde apparaten.
 
     ![Screen Wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/setup_screen_wall.png){class="glboxshadow"}
 
-4. Selecteer de KVM-apparaten die u op de Screen Wall wilt bekijken en klik rechtsboven op **Save Screen Wall**.
+4. Voer na het verbinden voor elke KVM het beheerderswachtwoord in om de console te openen.
 
-    ![Apparaat selecteren](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/select_device.png){class="glboxshadow"}
+    ![enter admin password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/enter-admin-password.png){class="glboxshadow"}
 
-    **Opmerking:** Als op uw apparaat firmware ouder dan versie 1.7 draait, wordt het apparaat grijs weergegeven en kan het niet worden geselecteerd. Voer eerst een upgrade van de firmware uit voordat u deze functie gebruikt.
+    De schermen van de geselecteerde apparaten verschijnen op dezelfde pagina.
 
-5. Nadat de instellingen zijn opgeslagen, wordt via de cloud verbinding gemaakt met het geselecteerde apparaat.
+    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-display.png){class="glboxshadow"}
 
-    ![Verbinding maken](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/connecting.png){class="glboxshadow"}
+    U kunt ook **Save Device Password** inschakelen om voortaan sneller toegang tot het apparaat te krijgen.
 
-6. Voer na het verbinden voor elk van uw KVM-apparaten het beheerderswachtwoord in.
+    ![save device password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/save-device-password.png){class="glboxshadow"}
 
-    ![Aanmelden als beheerder](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/admin_login.png){class="glboxshadow"}
+5. Open linksboven het vervolgkeuzemenu **Display** en kies de gewenste indeling voor de Screen Wall.
 
-7. Daarna kunt u de schermen van meerdere apparaten op één pagina bekijken.
+    ![screen wall layout](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-layout.png){class="glboxshadow"}
 
-    ![Weergave van de Screen Wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen_wall_display.png){class="glboxshadow"}
+6. U kunt het scherm van één apparaat of de hele Screen Wall op volledig scherm weergeven.
+
+    - **Eén apparaat bekijken**
+
+        Plaats de muisaanwijzer op het scherm van het apparaat en klik op het pictogram voor volledig scherm in de werkbalk.
+
+        ![single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-1.png){class="glboxshadow"}
+
+        Klik boven aan het scherm op de knop om de volledige schermweergave te verlaten of druk op **Esc**.
+
+        ![exit single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-2.png){class="glboxshadow"}
+
+    - **Meerdere apparaten bekijken**
+
+        Klik rechtsboven op **Fullscreen** om de hele Screen Wall te bekijken.
+
+        ![screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-3.png){class="glboxshadow"}
+
+        Klik rechtsboven op **Exit Fullscreen** of druk op **Esc** om de volledige schermweergave te verlaten.
+
+        ![exit screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-4.png){class="glboxshadow"}
+
+7. Als u een apparaat van de Screen Wall wilt verwijderen, deselecteert u het in de lijst of sleept u de kaart naar het verwijdergebied boven aan de Screen Wall.
+
+    ![remove device 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_1.png){class="glboxshadow"}
+
+    ![remove device 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_2.png){class="glboxshadow"}
 
 ---
 

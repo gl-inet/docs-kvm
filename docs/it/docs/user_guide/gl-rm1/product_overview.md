@@ -25,8 +25,8 @@ Sul pannello laterale di Comet è presente un pulsante.
 
 | Funzione | Operazione | Stato del LED |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| Accesso alla modalità di scrittura U-Boot | Con il dispositivo acceso, tenere premuto <br>il pulsante per più di **3s**, quindi rilasciarlo | Durante la pressione: blu lampeggiante <br>Modalità U-Boot attiva: blu fisso |
-| Ripristino | Con il dispositivo acceso, tenere premuto <br>il pulsante per **8–20s**, quindi rilasciarlo | Pressione di 1-8s: lampeggio lento <br>Pressione di 8-20s: lampeggio rapido |
+| Accesso alla modalità di scrittura U-Boot | Tieni premuto il pulsante mentre accendi il dispositivo. <br>Rilascialo dopo che il LED blu ha lampeggiato **5 volte**. | Durante la pressione: blu lampeggiante <br>Modalità U-Boot attiva: blu fisso |
+| Ripristino | Con il dispositivo acceso, tenere premuto <br>il pulsante per **8–20s**, quindi rilasciarlo. | Pressione di 1-8s: lampeggio lento <br>Pressione di 8-20s: lampeggio rapido |
 
 ## Contenuto della confezione { #package-contents }
 

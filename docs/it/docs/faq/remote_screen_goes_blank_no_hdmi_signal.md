@@ -8,7 +8,7 @@ Se, durante l'accesso al dispositivo controllato tramite KVM, lo schermo remoto 
 ![black screen](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Schermo nero)</small>
 
-Per prima cosa, verifica se il problema riguarda la trasmissione video. Accedi al KVM, vai su **Settings** -> **Video** -> **Transfer** e imposta la modalità di trasferimento su **Direct**.
+Per prima cosa, verifica se il problema riguarda la trasmissione video. Accedi al KVM, vai su **Session** -> **Video** (su Comet Q, **Settings** -> **Video**) e imposta **Transfer** su **Direct**.
 
 ![change transfer](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

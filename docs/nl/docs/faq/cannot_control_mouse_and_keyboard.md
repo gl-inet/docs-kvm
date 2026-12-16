@@ -25,7 +25,7 @@ Als u de muis en het toetsenbord van het bestuurde apparaat niet via de KVM kunt
 
 3. Zet de muismodus op de relatieve muismodus.
 
-    Meld u aan bij uw KVM, ga naar Settings -> Mouse Mode, zet de modus op Relative en controleer of het probleem daarmee is opgelost.
+    Meld u aan bij uw KVM, ga naar **Session** -> **Mouse** (op Comet Q, **Settings** -> **Audio&Keyboard&Mouse**), stel **Mouse Mode** in op **Relative** en controleer of het probleem daarmee is opgelost.
 
     ![Muismodus](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ Als u de muis en het toetsenbord van het bestuurde apparaat niet via de KVM kunt
 
 5. Wijzig de apparaatidentiteit.
 
-    Meld u aan bij uw KVM, ga naar Settings -> System -> Device Identity en wijzig de identiteit waarmee uw KVM door het bestuurde apparaat wordt herkend.
+    Meld u aan bij uw KVM, ga naar **Settings** -> **USB Devices** -> **Device Identity** (op Comet Q, **Settings** -> **System** -> **Device Identity**) en wijzig de identiteit waarmee uw KVM door het bestuurde apparaat wordt herkend.
 
     ![Apparaatidentiteit wijzigen](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

@@ -2,8 +2,6 @@
 
 Molnbaserad enhetsdelning är en premiumfunktion som låter dig ge andra användare fjärråtkomst till dina KVM-enheter och hantera deras behörigheter på distans.
 
-**Obs!** Uppgradera KVM-enhetens firmware till version 1.7 innan du använder den här funktionen.
-
 Följ stegen nedan för att dela en KVM-enhet med andra.
 
 1. Koppla din KVM-enhet till molnet. Mer information finns i [Koppla din KVM till molnet](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).

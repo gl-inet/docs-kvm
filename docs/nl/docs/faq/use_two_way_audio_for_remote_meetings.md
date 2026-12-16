@@ -24,7 +24,7 @@ Volg de onderstaande stappen om de microfoon en luidspreker van uw lokale appara
 
     Hef vervolgens de demping van uw microfoon op om met de andere deelnemers te praten. U hoort hen via de luidsprekers of hoofdtelefoon van de besturende computer.
 
-    Wilt u ook beelden van uw lokale camera met de deelnemers delen? Raadpleeg dan de [handleiding voor het doorsturen van camerabeelden](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Wilt u ook beelden van uw lokale camera met de deelnemers delen? Raadpleeg dan de [handleiding voor het doorsturen van camerabeelden](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Probleemoplossing {#troubleshooting}
 

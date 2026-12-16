@@ -18,7 +18,7 @@ Segui i passaggi indicati di seguito per accedere da remoto al KVM e al disposit
 
 ## Associare il KVM {#bind-your-kvm}
 
-Dopo l'accesso, la pagina apparirà come mostrato di seguito. Fai clic su **Add Device**.
+Dopo l'accesso, la pagina apparirà come mostrato di seguito. Seleziona **Remote Access** e fai clic su **Add Device**.
 
 Puoi associare il KVM in tre modi: Auto Discover, S/N Code e Dynamic Binding Code.
 

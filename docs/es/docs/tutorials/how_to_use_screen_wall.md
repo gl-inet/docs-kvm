@@ -2,8 +2,6 @@
 
 Screen Wall es una función de pago de la nube que permite ver las pantallas de varios dispositivos en una sola página y comprobar fácilmente su estado.
 
-**Nota:** actualice el firmware del KVM a la versión 1.7 antes de utilizar esta función.
-
 Siga estos pasos para utilizar Screen Wall en la nube.
 
 1. Vincule el KVM a la nube. Consulte [Vincular el KVM a la nube](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).
@@ -14,27 +12,55 @@ Siga estos pasos para utilizar Screen Wall en la nube.
 
     ![Lista de dispositivos](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/device_list.png){class="glboxshadow"}
 
-3. Haga clic en **Screen Wall** en el menú izquierdo y después en **Setup Screen Wall**.
+3. Haga clic en **Screen Wall** en la barra lateral izquierda. Seleccione los dispositivos de la lista o arrastre sus tarjetas a Screen Wall.
+
+    La plataforma en la nube se conectará automáticamente a los dispositivos seleccionados.
 
     ![Configurar Screen Wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/setup_screen_wall.png){class="glboxshadow"}
 
-4. Seleccione los KVM que desea ver y haga clic en **Save Screen Wall**, en la esquina superior derecha.
+4. Una vez establecida la conexión, introduzca la contraseña de administrador de cada KVM para acceder a su consola.
 
-    ![Seleccionar dispositivos](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/select_device.png){class="glboxshadow"}
+    ![enter admin password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/enter-admin-password.png){class="glboxshadow"}
 
-    **Nota:** si un dispositivo tiene un firmware anterior a 1.7, aparecerá atenuado y no podrá seleccionarlo. Actualice primero su firmware para utilizar esta función.
+    Las pantallas de los dispositivos seleccionados aparecerán en la misma página.
 
-5. Después de guardar los ajustes, comenzará la conexión con los dispositivos seleccionados mediante la nube.
+    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-display.png){class="glboxshadow"}
 
-    ![Conectando](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/connecting.png){class="glboxshadow"}
+    También puede activar **Save Device Password** para acceder más rápido al dispositivo en el futuro.
 
-6. Una vez conectados, introduzca la contraseña de administrador de cada KVM.
+    ![save device password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/save-device-password.png){class="glboxshadow"}
 
-    ![Contraseñas de administrador](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/admin_login.png){class="glboxshadow"}
+5. Abra el menú desplegable **Display** en la esquina superior izquierda y elija la distribución que prefiera.
 
-7. Ya puede ver las pantallas de varios dispositivos en una sola página.
+    ![screen wall layout](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-layout.png){class="glboxshadow"}
 
-    ![Vista de Screen Wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen_wall_display.png){class="glboxshadow"}
+6. Puede ver la pantalla de un dispositivo o todo el panel de Screen Wall a pantalla completa.
+
+    - **Ver un solo dispositivo**
+
+        Sitúe el puntero sobre la pantalla del dispositivo y haga clic en el icono de pantalla completa de la barra de herramientas.
+
+        ![single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-1.png){class="glboxshadow"}
+
+        Para salir del modo de pantalla completa, haga clic en el botón de salida en la parte superior de la pantalla o pulse **Esc**.
+
+        ![exit single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-2.png){class="glboxshadow"}
+
+    - **Ver varios dispositivos**
+
+        Haga clic en **Fullscreen** en la esquina superior derecha para ver todo el panel de Screen Wall.
+
+        ![screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-3.png){class="glboxshadow"}
+
+        Para salir del modo de pantalla completa, haga clic en **Exit Fullscreen** en la esquina superior derecha o pulse **Esc**.
+
+        ![exit screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-4.png){class="glboxshadow"}
+
+7. Para quitar un dispositivo de Screen Wall, desmárquelo en la lista o arrastre su tarjeta al área de eliminación situada en la parte superior del panel.
+
+    ![remove device 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_1.png){class="glboxshadow"}
+
+    ![remove device 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_2.png){class="glboxshadow"}
 
 ---
 

@@ -8,9 +8,9 @@ Si el cursor local (en el dispositivo de control) no coincide con el cursor remo
 
     También puede ocultar el cursor local para que en la pantalla de control solo aparezca el remoto y evitar la desalineación visual.
 
-    En la consola KVM, vaya a **Settings** -> **Remote Device Settings** -> **Show Local Cursor** y desactive la opción.
+    En la consola KVM, vaya a **Session** -> **Mouse** (en Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) y desactive **Show Local Cursor**.
 
-    ![Ocultar el cursor local](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.jpg){class="glboxshadow"}
+    ![Ocultar el cursor local](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 
 2. Si los cursores tampoco coinciden cuando el ratón está quieto y su KVM es un Comet Q (GL-RMQ1), vuelva a seleccionar el tipo de dispositivo en la consola KVM. Si el problema persiste, continúe con el siguiente paso.
 

@@ -10,9 +10,9 @@ Les paramètres EDID des KVM GL.iNet visent à adapter automatiquement les param
 
 ## EDID prédéfini {#preset-edid}
 
-Dans la console du KVM GL.iNet, accédez à **Settings** -> **Video** -> **EDID**. Plusieurs réglages EDID prédéfinis sont disponibles.
+Dans la console du KVM GL.iNet, accédez à **Session** -> **Video** -> **EDID** (sur Comet Q, **Settings** -> **Video** -> **EDID**). Plusieurs réglages EDID prédéfinis sont disponibles.
 
-![EDID prédéfini](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![EDID prédéfini](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **L’EDID par défaut des KVM GL.iNet convient à la plupart des situations et ne nécessite généralement aucune modification**.
 
@@ -28,14 +28,14 @@ Si vous ne trouvez pas de code EDID adapté, consultez [ce lien](https://github.
 
 1. Trouvez un EDID adapté [ici](https://github.com/linuxhw/EDID){target="_blank"} et copiez-le.
 
-2. Connectez-vous à la console du KVM GL.iNet et accédez à **Settings** -> **EDID**. Passez en mode **Customize**, collez les paramètres dans le champ de saisie, puis cliquez sur **Set Custom** pour les appliquer.
+2. Connectez-vous à la console du KVM GL.iNet et accédez à **Session** -> **Video** -> **EDID** (sur Comet Q, **Settings** -> **Video** -> **EDID**). Passez en mode **Customize**, collez les paramètres dans le champ de saisie, puis cliquez sur **Set Custom** pour les appliquer.
 
     ![Personnalisation de l’EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! note "Remarque"
 
-    1. La résolution ne doit pas dépasser 2560×1440@60Hz. Par exemple, 2560×1600@60Hz n’est pas pris en charge.
-    2. La fréquence de rafraîchissement maximale prise en charge est de 60Hz. Pour les résolutions supérieures à 1920x1080, une cadence de 60FPS ou moins est recommandée.
+    1. La résolution ne doit pas dépasser 3840×2160@30Hz.
+    2. La fréquence de rafraîchissement maximale prise en charge est de 120Hz à 1920×1080. Pour utiliser ce mode, réglez manuellement la fréquence de rafraîchissement du système contrôlé sur 120Hz. Pour les résolutions supérieures à 1920×1080, une cadence de 60 FPS ou moins est recommandée.
     3. Évitez d’inclure des résolutions entrelacées, qui provoquent un affichage anormal.
     4. Le nombre de blocs de code EDID saisis ne doit pas dépasser deux.
     5. La prise en charge audio de base est nécessaire. Sinon, la carte son peut ne pas être sélectionnable sur l’appareil contrôlé, entraînant une absence de son.

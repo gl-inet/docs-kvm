@@ -1,4 +1,4 @@
-# Så använder du kameragenomkoppling i fjärrmöten {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# Så använder du vidarebefordran av kamerabilden i fjärrmöten {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Obs!**
 

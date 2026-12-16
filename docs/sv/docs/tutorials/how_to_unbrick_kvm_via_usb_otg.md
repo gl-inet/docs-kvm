@@ -41,7 +41,7 @@ Förbered följande för återställningen.
 
 ### Windows {#windows}
 
-1. Ladda ned U-Boot-firmwaren för din GL-RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable) (välj **DOWNLOAD FOR USB OTG**).
+1. Ladda ned USB OTG-firmwaren för din GL-RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -93,7 +93,7 @@ Det officiella verktyget AXDL finns bara för Windows. För macOS och Linux kan 
 
 1. Installera Rust-verktygskedjan via [rustup](https://rustup.rs/)
 
-2. Ladda ned U-Boot-firmwaren för din GL-RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable) (välj **DOWNLOAD FOR USB OTG**).
+2. Ladda ned USB OTG-firmwaren för din GL-RMQ1-enhet till datorn [här](https://dl.gl-inet.com/kvm/rmq1/stable).
 
       ![RMQ1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 

@@ -25,6 +25,7 @@ plugins:
   - git-revision-date-localized
   - redirects:
       redirect_maps:
+        "faq/use_camera_passthrough_for_remote_meetings.md": "faq/use_camera_forwarding_for_remote_meetings.md"
         "faq/debrick.md": "faq/how_to_unbrick_kvm_via_u-boot.md"
         "tutorials/how_to_debrick_kvm_via_rkdevtool.md": "tutorials/how_to_unbrick_kvm_via_rkdevtool.md"
         "faq/what_devices_can_glinet_kvm_control.md": "faq/quick_faqs_about_glinet_kvm.md"
@@ -233,7 +234,7 @@ nav:
       - Audio- und Kameraprobleme:
           - Kein Ton vom gesteuerten Gerät: faq/no_audio_from_the_controlled_device.md
           - Lautsprecher- und Mikrofoneinstellungen bleiben nicht erhalten: faq/speaker_microphone_settings_cannot_be_retained.md
-          - "Kamera für Remote-Meetings durchschleifen": faq/use_camera_passthrough_for_remote_meetings.md
+          - "Kamera für Remote-Meetings weiterleiten": faq/use_camera_forwarding_for_remote_meetings.md
           - "Bidirektionales Audio für Remote-Meetings nutzen": faq/use_two_way_audio_for_remote_meetings.md
       - Sonstige Probleme:
           - "Was soll ich tun, wenn bei der Verwendung von Fingerbot „Press Failed“ angezeigt wird?": faq/fingerbot_fails_to_press.md

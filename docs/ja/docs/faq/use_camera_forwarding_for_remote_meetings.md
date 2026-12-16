@@ -1,4 +1,4 @@
-# リモート会議でカメラパススルーを使うにはどうすればよいですか？ {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# リモート会議でカメラ映像の転送を使うにはどうすればよいですか？ {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **注**
 

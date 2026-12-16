@@ -43,7 +43,7 @@ Fai clic sul messaggio di errore corrispondente per visualizzare le soluzioni.
     2. Riavvia il dispositivo KVM, attendi 2 minuti e prova ad associarlo di nuovo.
     3. Assicurati che il servizio cloud sia attivo.
 
-        Il servizio cloud è attivo per impostazione predefinita, ma se lo hai disattivato manualmente, non potrai associare nuovamente il dispositivo all'app GLKVM. Accedi localmente al dispositivo KVM tramite nome di dominio o indirizzo IP per riattivare il servizio cloud.
+        Se hai disattivato il servizio cloud, non puoi associare di nuovo il dispositivo tramite l'app GLKVM. Accedi localmente al dispositivo KVM tramite nome di dominio o indirizzo IP per riattivare il servizio cloud.
 
     4. Segui i passaggi indicati di seguito per controllare la rete tramite il comando **Ping**.
 

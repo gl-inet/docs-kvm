@@ -25,8 +25,8 @@ Na bocznym panelu Comet znajduje się przycisk.
 
 | Funkcja | Obsługa | Stan diody LED |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| Uruchomienie trybu wgrywania oprogramowania U-Boot | Przy włączonym urządzeniu naciśnij i przytrzymaj <br>przycisk przez ponad **3s**, a następnie go zwolnij | Podczas naciskania: miga na niebiesko <br>Po wejściu w tryb U-Boot: świeci na niebiesko |
-| Resetowanie | Przy włączonym urządzeniu naciśnij i przytrzymaj <br>przycisk przez **8–20s**, a następnie go zwolnij | Naciskanie przez 1-8s: wolne miganie <br>Naciskanie przez 8-20s: szybkie miganie |
+| Uruchomienie trybu wgrywania oprogramowania U-Boot | Przytrzymaj przycisk podczas włączania urządzenia. <br>Zwolnij go, gdy niebieska dioda LED mignie **5 razy**. | Podczas naciskania: miga na niebiesko <br>Po wejściu w tryb U-Boot: świeci na niebiesko |
+| Resetowanie | Przy włączonym urządzeniu naciśnij i przytrzymaj <br>przycisk przez **8–20s**, a następnie go zwolnij. | Naciskanie przez 1-8s: wolne miganie <br>Naciskanie przez 8-20s: szybkie miganie |
 
 ## Zawartość opakowania {#package-contents}
 

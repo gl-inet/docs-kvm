@@ -1,4 +1,4 @@
-# Come trasmettere il video della videocamera locale nelle riunioni a distanza? {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# Come trasmettere il video della videocamera locale nelle riunioni a distanza? {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Nota**:
 

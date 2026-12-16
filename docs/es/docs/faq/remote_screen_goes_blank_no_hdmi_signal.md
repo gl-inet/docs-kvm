@@ -8,7 +8,7 @@ Si al acceder al dispositivo controlado mediante KVM la pantalla remota queda en
 ![Pantalla negra](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Pantalla negra)</small>
 
-Primero compruebe si el problema está relacionado con la transmisión de vídeo. Inicie sesión en el KVM, vaya a **Settings** -> **Video** -> **Transfer** y seleccione **Direct**.
+Primero compruebe si el problema está relacionado con la transmisión de vídeo. Inicie sesión en el KVM, vaya a **Session** -> **Video** (en Comet Q, **Settings** -> **Video**) y establezca **Transfer** en **Direct**.
 
 ![Cambiar el modo de transmisión](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

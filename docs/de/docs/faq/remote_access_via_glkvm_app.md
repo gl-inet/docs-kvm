@@ -18,7 +18,7 @@ Führen Sie die folgenden Schritte aus, um über die GLKVM App remote auf Ihr KV
 
 ## KVM binden {#bind-your-kvm}
 
-Nach der Anmeldung wird die Seite wie folgt angezeigt. Klicken Sie auf **Add Device**.
+Nach der Anmeldung wird die Seite wie folgt angezeigt. Wählen Sie **Remote Access** und klicken Sie auf **Add Device**.
 
 Es gibt drei Möglichkeiten, Ihr KVM zu binden: Auto Discover, S/N Code und Dynamic Binding Code.
 

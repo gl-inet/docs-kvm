@@ -10,9 +10,9 @@ De EDID-instellingen van de GL.iNet KVM zijn bedoeld om automatisch de optimale 
 
 ## Vooraf ingestelde EDID {#preset-edid}
 
-Ga in de console van de GL.iNet KVM naar **Settings** -> **Video** -> **EDID**. Hier vindt u enkele vooraf ingestelde EDID-instellingen.
+Ga in de console van de GL.iNet KVM naar **Session** -> **Video** -> **EDID** (op Comet Q, **Settings** -> **Video** -> **EDID**). Hier vindt u enkele vooraf ingestelde EDID-instellingen.
 
-![Vooraf ingestelde EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![Vooraf ingestelde EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **De standaard-EDID van de GL.iNet KVM is al geschikt voor de meeste situaties en hoeft doorgaans niet te worden gewijzigd**.
 
@@ -28,14 +28,14 @@ Als u geen geschikte EDID-code kunt vinden, kunt u [deze link](https://github.co
 
 1. Zoek [hier](https://github.com/linuxhw/EDID){target="_blank"} een geschikte EDID en kopieer deze.
 
-2. Meld u aan bij de console van de GL.iNet KVM en ga naar **Settings** -> **EDID**. Schakel over naar de modus **Customize**, plak de parameters in het invoervak en klik op **Set Custom** om de instellingen toe te passen.
+2. Meld u aan bij de console van de GL.iNet KVM en ga naar **Session** -> **Video** -> **EDID** (op Comet Q, **Settings** -> **Video** -> **EDID**). Schakel over naar de modus **Customize**, plak de parameters in het invoervak en klik op **Set Custom** om de instellingen toe te passen.
 
     ![Aangepaste EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! Note "Opmerking"
 
-    1. De resolutie mag niet hoger zijn dan 2560×1440@60Hz. Een resolutie van 2560×1600@60Hz wordt bijvoorbeeld niet ondersteund.
-    2. De maximaal ondersteunde verversingsfrequentie is 60Hz. Voor resoluties hoger dan 1920x1080 wordt een framesnelheid van 60FPS of lager aanbevolen.
+    1. De resolutie mag niet hoger zijn dan 3840×2160@30Hz.
+    2. De maximaal ondersteunde verversingsfrequentie is 120Hz bij 1920×1080. Stel hiervoor de verversingsfrequentie op het bestuurde systeem handmatig in op 120Hz. Voor resoluties hoger dan 1920×1080 wordt een framesnelheid van 60 FPS of lager aanbevolen.
     3. Neem geen interlaced resoluties op, omdat het beeld dan niet correct wordt weergegeven.
     4. De ingevoerde EDID-code mag uit niet meer dan twee blokken bestaan.
     5. Basale audio-ondersteuning is vereist. Anders kan de geluidskaart op het bestuurde apparaat mogelijk niet worden geselecteerd en is er geen geluid.

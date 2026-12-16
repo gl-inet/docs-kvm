@@ -8,9 +8,9 @@ Jeśli kursor lokalny (na urządzeniu sterującym) nie pokrywa się z kursorem z
 
     Możesz też ukryć kursor lokalny, tak aby na ekranie sterowania widoczny był tylko kursor zdalny. Pozwoli to uniknąć problemu rozbieżnych kursorów.
 
-    W konsoli KVM przejdź do **Settings** -> **Remote Device Settings** -> **Show Local Cursor** i wyłącz tę opcję.
+    W konsoli KVM przejdź do **Session** -> **Mouse** (na Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) i wyłącz **Show Local Cursor**.
 
-    ![Ukrywanie kursora lokalnego](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.jpg){class="glboxshadow"}
+    ![Ukrywanie kursora lokalnego](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 
 2. Jeśli kursory nie pokrywają się nawet wtedy, gdy mysz jest nieruchoma, a Twoje urządzenie KVM to Comet Q (GL-RMQ1), ponownie wybierz typ urządzenia w konsoli KVM. Jeśli problem nadal występuje, przejdź do następnego kroku.
 

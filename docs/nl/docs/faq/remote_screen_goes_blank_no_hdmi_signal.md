@@ -8,7 +8,7 @@ Als het externe scherm bij toegang tot het bestuurde apparaat via de KVM leeg bl
 ![Zwart scherm](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Zwart scherm)</small>
 
-Controleer eerst of het probleem met de videoverzending te maken heeft. Meld u aan bij uw KVM, ga naar **Settings** -> **Video** -> **Transfer** en stel de verzendmodus in op **Direct**.
+Controleer eerst of het probleem met de videoverzending te maken heeft. Meld u aan bij uw KVM, ga naar **Session** -> **Video** (op Comet Q, **Settings** -> **Video**) en stel **Transfer** in op **Direct**.
 
 ![Verzendmodus wijzigen](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

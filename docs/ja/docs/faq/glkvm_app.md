@@ -2,7 +2,7 @@
 
 ![GLKVM app icon](https://static.gl-inet.com/docs/kvm/faq/glkvm_app/icon_glinet_rm.jpg){class="glboxshadow" width="128" style="border-radius:15px"}
 
-GLKVM アプリは、GL.iNet の KVM に接続されているデバイスのリモート アクセスと制御用に設計された Windows および macOS アプリケーションであり、離れたマシンに直接アクセスする必要がある IT プロフェッショナル、リモート ワーカー、およびパワー ユーザーに最適です。
+GLKVM アプリは、GL.iNet の KVM に接続されているデバイスのリモート アクセスと制御用に設計されたアプリであり、離れたマシンに直接アクセスする必要がある IT プロフェッショナル、リモート ワーカー、およびパワー ユーザーに最適です。Windows、macOS、Android、iOS に対応しています。
 
 macOS ユーザーの場合は、[こちら ](https://apps.apple.com/us/app/glkvm/id6740846845?mt=12){target="_blank"} からダウンロードしてください。
 

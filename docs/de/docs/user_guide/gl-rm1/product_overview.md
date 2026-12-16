@@ -25,8 +25,8 @@ An der Seite des Comet befindet sich eine Taste.
 
 | Funktion                  | Bedienung                                | LED Status                            |
 | :------------------------ | :--------------------------------------- | :------------------------------------ |
-| U-Boot Flashing Mode aufrufen | Bei eingeschaltetem Gerät die Taste länger als **3 s** gedrückt halten und dann loslassen | Beim Drücken der Taste: blau blinkend <br>U-Boot-Modus aufgerufen: dauerhaft blau |
-| Reset                     | Bei eingeschaltetem Gerät die Taste **8-20 s** gedrückt halten und dann loslassen | Drücken für 1-8 s: langsam blinkend <br>Drücken für 8-20 s: schnell blinkend |
+| U-Boot Flashing Mode aufrufen | Halten Sie die Taste beim Einschalten des Geräts gedrückt. <br>Lassen Sie sie los, nachdem die blaue LED **5-mal** geblinkt hat. | Beim Drücken der Taste: blau blinkend <br>U-Boot-Modus aufgerufen: dauerhaft blau |
+| Reset                     | Bei eingeschaltetem Gerät die Taste **8–20 s** gedrückt halten und dann loslassen. | Drücken für 1-8 s: langsam blinkend <br>Drücken für 8-20 s: schnell blinkend |
 
 ## Lieferumfang {#package-contents}
 

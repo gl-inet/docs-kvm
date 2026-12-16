@@ -2,8 +2,6 @@
 
 Den molnbaserade funktionen Screen Wall är en premiumfunktion som låter dig visa skärmarna från flera enheter på en och samma sida och enkelt hålla koll på deras status.
 
-**Obs!** Uppgradera KVM-enhetens firmware till version 1.7 innan du använder den här funktionen.
-
 Följ stegen nedan för att använda den molnbaserade funktionen Screen Wall.
 
 1. Koppla din KVM-enhet till molnet. Mer information finns i [Koppla din KVM till molnet](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).
@@ -14,27 +12,55 @@ Följ stegen nedan för att använda den molnbaserade funktionen Screen Wall.
 
     ![Enhetslista](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/device_list.png){class="glboxshadow"}
 
-3. Klicka på **Screen Wall** i menyn till vänster och klicka på **Setup Screen Wall**.
+3. Klicka på **Screen Wall** i det vänstra sidofältet. Välj enheter i listan eller dra deras kort till Screen Wall.
+
+    Molnplattformen ansluter automatiskt till de valda enheterna.
 
     ![Screen Wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/setup_screen_wall.png){class="glboxshadow"}
 
-4. Välj de KVM-enheter som du vill visa på Screen Wall och klicka på **Save Screen Wall** i det övre högra hörnet.
+4. När anslutningen har upprättats anger du administratörslösenordet för varje KVM-enhet för att öppna dess konsol.
 
-    ![Välj enhet](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/select_device.png){class="glboxshadow"}
+    ![enter admin password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/enter-admin-password.png){class="glboxshadow"}
 
-    **Obs!** Om enheten kör firmware som är äldre än version 1.7 är den nedtonad och kan inte väljas. Uppgradera först firmwaren innan du använder den här funktionen.
+    De valda enheternas skärmar visas på samma sida.
 
-5. När inställningarna har sparats börjar anslutningen till de valda enheterna via molnet.
+    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-display.png){class="glboxshadow"}
 
-    ![Ansluter](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/connecting.png){class="glboxshadow"}
+    Du kan också aktivera **Save Device Password** för att få snabbare åtkomst till enheten nästa gång.
 
-6. När anslutningen är upprättad anger du administratörslösenordet för var och en av dina KVM-enheter.
+    ![save device password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/save-device-password.png){class="glboxshadow"}
 
-    ![Administratörsinloggning](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/admin_login.png){class="glboxshadow"}
+5. Öppna rullgardinsmenyn **Display** uppe till vänster och välj önskad layout för Screen Wall.
 
-7. Därefter kan du se skärmarna från flera enheter på en och samma sida.
+    ![screen wall layout](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-layout.png){class="glboxshadow"}
 
-    ![Visning på Screen Wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen_wall_display.png){class="glboxshadow"}
+6. Du kan visa en enskild enhets skärm eller hela Screen Wall i helskärmsläge.
+
+    - **Visa en enhet**
+
+        Håll muspekaren över enhetens skärm och klicka på helskärmsikonen i verktygsfältet.
+
+        ![single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-1.png){class="glboxshadow"}
+
+        Avsluta helskärmsläget genom att klicka på avslutningsknappen högst upp på skärmen eller trycka på **Esc**.
+
+        ![exit single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-2.png){class="glboxshadow"}
+
+    - **Visa flera enheter**
+
+        Klicka på **Fullscreen** uppe till höger för att visa hela Screen Wall.
+
+        ![screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-3.png){class="glboxshadow"}
+
+        Avsluta helskärmsläget genom att klicka på **Exit Fullscreen** uppe till höger eller trycka på **Esc**.
+
+        ![exit screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-4.png){class="glboxshadow"}
+
+7. Ta bort en enhet från Screen Wall genom att avmarkera den i listan eller dra dess kort till borttagningsområdet högst upp i Screen Wall.
+
+    ![remove device 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_1.png){class="glboxshadow"}
+
+    ![remove device 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_2.png){class="glboxshadow"}
 
 ---
 

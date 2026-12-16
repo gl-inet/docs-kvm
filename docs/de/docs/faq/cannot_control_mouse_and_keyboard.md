@@ -25,7 +25,7 @@ Wenn Sie Maus und Tastatur auf dem gesteuerten Ger채t 체ber KVM nicht steuern k�
 
 3. Wechseln Sie den Mausmodus in den relativen Modus.
 
-    Melden Sie sich an Ihrem KVM an, navigieren Sie zu Settings -> Mouse Mode, stellen Sie den Modus auf Relative um und pr체fen Sie, ob das Problem dadurch behoben wird.
+    Melden Sie sich an Ihrem KVM an, navigieren Sie zu **Session** -> **Mouse** (bei Comet Q, **Settings** -> **Audio&Keyboard&Mouse**), stellen Sie **Mouse Mode** auf **Relative** und pr체fen Sie, ob das Problem dadurch behoben wird.
 
     ![mouse mode](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ Wenn Sie Maus und Tastatur auf dem gesteuerten Ger채t 체ber KVM nicht steuern k�
 
 5. 횆ndern Sie die Ger채teidentit채t.
 
-    Melden Sie sich an Ihrem KVM an, navigieren Sie zu Settings -> System -> Device Identity und 채ndern Sie die Identit채t, unter der Ihr KVM vom gesteuerten Ger채t erkannt wird.
+    Melden Sie sich an Ihrem KVM an, navigieren Sie zu **Settings** -> **USB Devices** -> **Device Identity** (bei Comet Q, **Settings** -> **System** -> **Device Identity**) und 채ndern Sie die Identit채t, unter der Ihr KVM vom gesteuerten Ger채t erkannt wird.
 
     ![change device identity](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

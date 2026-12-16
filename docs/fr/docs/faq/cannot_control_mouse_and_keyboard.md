@@ -25,7 +25,7 @@ Si vous ne pouvez pas contrôler la souris et le clavier de l’appareil contrô
 
 3. Passez la souris en mode relatif.
 
-    Connectez-vous au KVM, accédez à Settings -> Mouse Mode, sélectionnez Relative et vérifiez si le problème est résolu.
+    Connectez-vous au KVM, accédez à **Session** -> **Mouse** (sur Comet Q, **Settings** -> **Audio&Keyboard&Mouse**), réglez **Mouse Mode** sur **Relative** et vérifiez si le problème est résolu.
 
     ![Mode de souris](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ Si vous ne pouvez pas contrôler la souris et le clavier de l’appareil contrô
 
 5. Modifiez l’identité du périphérique.
 
-    Connectez-vous au KVM, accédez à Settings -> System -> Device Identity et modifiez l’identité sous laquelle l’appareil contrôlé reconnaît le KVM.
+    Connectez-vous au KVM, accédez à **Settings** -> **USB Devices** -> **Device Identity** (sur Comet Q, **Settings** -> **System** -> **Device Identity**) et modifiez l’identité sous laquelle l’appareil contrôlé reconnaît le KVM.
 
     ![Modification de l’identité de l’appareil](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

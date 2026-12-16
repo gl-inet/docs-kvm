@@ -24,7 +24,7 @@ Siga estos pasos para usar el micrófono y el altavoz del dispositivo local en r
 
     A continuación, desactive el silencio del micrófono para hablar con los demás participantes. Podrá oírlos por los altavoces o auriculares del ordenador de control.
 
-    Si también quiere compartir la imagen de su cámara local con los participantes, consulte la [guía para usar la cámara local](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Si también quiere compartir la imagen de su cámara local con los participantes, consulte la [guía para reenviar la imagen de la cámara local](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Solución de problemas {#troubleshooting}
 

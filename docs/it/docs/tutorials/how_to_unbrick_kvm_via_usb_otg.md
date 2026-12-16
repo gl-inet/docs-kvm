@@ -41,7 +41,7 @@ Prepara quanto segue per il ripristino.
 
 ### Windows {#windows}
 
-1. Scarica sul computer il firmware U-Boot per GL-RMQ1 da [questa pagina](https://dl.gl-inet.com/kvm/rmq1/stable) (seleziona **DOWNLOAD FOR USB OTG**).
+1. Scarica sul computer il firmware USB OTG per GL-RMQ1 da [questa pagina](https://dl.gl-inet.com/kvm/rmq1/stable).
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -93,7 +93,7 @@ Lo strumento AXDL ufficiale è disponibile solo per Windows. Su macOS e Linux pu
 
 1. Installa la toolchain Rust tramite [rustup](https://rustup.rs/)
 
-2. Scarica sul computer il firmware U-Boot per GL-RMQ1 da [questa pagina](https://dl.gl-inet.com/kvm/rmq1/stable) (seleziona **DOWNLOAD FOR USB OTG**).
+2. Scarica sul computer il firmware USB OTG per GL-RMQ1 da [questa pagina](https://dl.gl-inet.com/kvm/rmq1/stable).
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 

@@ -25,8 +25,8 @@ Comet tiene un botón en el panel lateral.
 
 | Función | Operación | Estado del LED |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| Entrar en el modo de flasheo U-Boot | Con el dispositivo encendido, mantenga pulsado <br>el botón durante más de **3s** y suéltelo | Al pulsar el botón: azul intermitente <br>En el modo U-Boot: azul fijo |
-| Restablecer | Con el dispositivo encendido, mantenga pulsado <br>el botón durante **8–20s** y suéltelo | Pulsación de 1-8s: parpadeo lento <br>Pulsación de 8-20s: parpadeo rápido |
+| Entrar en el modo de flasheo U-Boot | Mantenga pulsado el botón al encender el dispositivo. <br>Suéltelo cuando el LED azul haya parpadeado **5 veces**. | Al pulsar el botón: azul intermitente <br>En el modo U-Boot: azul fijo |
+| Restablecer | Con el dispositivo encendido, mantenga pulsado <br>el botón durante **8–20s** y suéltelo. | Pulsación de 1-8s: parpadeo lento <br>Pulsación de 8-20s: parpadeo rápido |
 
 ## Contenido del paquete {#package-contents}
 

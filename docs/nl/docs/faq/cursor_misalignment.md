@@ -8,9 +8,9 @@ Als de lokale muisaanwijzer (op het besturende apparaat) niet samenvalt met de e
 
     Daarnaast kunt u de lokale aanwijzer verbergen, zodat alleen de externe aanwijzer op het bedieningsscherm wordt weergegeven en de aanwijzers niet meer verschoven lijken.
 
-    Ga in de KVM-console naar **Settings** -> **Remote Device Settings** -> **Show Local Cursor** en schakel deze optie uit.
+    Ga in de KVM-console naar **Session** -> **Mouse** (op Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) en schakel **Show Local Cursor** uit.
 
-    ![Lokale aanwijzer verbergen](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.jpg){class="glboxshadow"}
+    ![Lokale aanwijzer verbergen](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 
 2. Als de aanwijzers ook niet samenvallen wanneer de muis stilstaat en u een Comet Q (GL-RMQ1) gebruikt, selecteert u het apparaattype opnieuw in de KVM-console. Als het probleem aanhoudt, gaat u verder met de volgende stap.
 

@@ -1,6 +1,6 @@
 # Waarom blijven mijn luidspreker- en microfooninstellingen niet bewaard? {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-Mogelijk merkt u dat als u Speaker of Microphone inschakelt in de KVM-console (via Settings -> Remote Device Settings), deze instellingen niet bewaard blijven wanneer u de KVM opnieuw opstart, u opnieuw aanmeldt bij de KVM of de webpagina vernieuwt (bij lokale toegang).
+Mogelijk merkt u dat als u Speaker of Microphone inschakelt in de KVM-console, deze instellingen niet bewaard blijven wanneer u de KVM opnieuw opstart, u opnieuw aanmeldt bij de KVM of de webpagina vernieuwt (bij lokale toegang).
 
 In plaats daarvan wordt Speaker automatisch uitgeschakeld en wordt Microphone gedempt, ook al wordt de microfoon na het herstarten van het apparaat of het vernieuwen van de webpagina nog als ingeschakeld weergegeven.
 
@@ -10,7 +10,7 @@ Dit komt doordat Speaker en Microphone vanwege het beveiligingsbeleid van browse
 
 Wanneer u Microphone voor het eerst inschakelt, moet u toestemming geven, zoals hieronder weergegeven.
 
-![Browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![Browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

@@ -43,7 +43,7 @@ Haga clic en el mensaje de error correspondiente para consultar las soluciones.
     2. Reinicie el KVM, espere 2 minutos y vuelva a intentar vincularlo.
     3. Asegúrese de que el servicio de nube esté activado.
 
-        Este servicio está activado de forma predeterminada. Si lo desactivó manualmente, no podrá volver a vincular el dispositivo a la aplicación GLKVM. Acceda al KVM de forma local mediante su dominio o dirección IP para volver a activar el servicio.
+        Si desactivó el servicio en la nube, no podrá volver a vincular el dispositivo mediante la aplicación GLKVM. Acceda al KVM de forma local mediante su dominio o dirección IP para volver a activar el servicio.
 
     4. Siga estos pasos para comprobar la red mediante el comando **ping**.
 

@@ -8,7 +8,7 @@ Om fjärrskärmen blir tom eller inte visar någon HDMI-signal när du kommer å
 ![Svart skärm](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Svart skärm)</small>
 
-Kontrollera först om problemet har med videoöverföringen att göra. Logga in på din KVM, gå till **Settings** -> **Video** -> **Transfer** och ställ in överföringsläget på **Direct**.
+Kontrollera först om problemet har med videoöverföringen att göra. Logga in på din KVM, gå till **Session** -> **Video** (på Comet Q, **Settings** -> **Video**) och ställ in **Transfer** på **Direct**.
 
 ![Ändra överföringsläge](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

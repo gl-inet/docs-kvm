@@ -2,8 +2,6 @@
 
 Compartir dispositivos mediante la nube es una función de pago que permite conceder a otros usuarios acceso remoto a sus KVM y gestionar sus permisos de forma remota.
 
-**Nota:** actualice el firmware del KVM a la versión 1.7 antes de utilizar esta función.
-
 Siga estos pasos para compartir un KVM con otras personas.
 
 1. Vincule el KVM a la nube. Consulte [Vincular el KVM a la nube](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).

@@ -10,9 +10,9 @@ Die EDID-Einstellungen in GL.iNet KVM dienen dazu, automatisch die optimalen Par
 
 ## Voreingestellte EDID {#preset-edid}
 
-Navigieren Sie in der GL.iNet KVM-Konsole zu **Settings** -> **Video** -> **EDID**. Dort gibt es einige voreingestellte EDID-Einstellungen.
+Navigieren Sie in der GL.iNet KVM-Konsole zu **Session** -> **Video** -> **EDID** (bei Comet Q, **Settings** -> **Video** -> **EDID**). Dort gibt es einige voreingestellte EDID-Einstellungen.
 
-![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **Die Standard-EDID von GL.iNet KVM ist bereits für die meisten Szenarien geeignet und muss normalerweise nicht geändert werden**.
 
@@ -28,14 +28,14 @@ Wenn Sie keinen passenden EDID-Code finden, können Sie [diesen Link](https://gi
 
 1. Suchen Sie [hier](https://github.com/linuxhw/EDID){target="_blank"} eine passende EDID und kopieren Sie sie.
 
-2. Melden Sie sich an der GL.iNet KVM-Konsole an und navigieren Sie zu **Settings** -> **EDID**. Wechseln Sie in den Modus **Customize**, fügen Sie die Parameter in das Eingabefeld ein und klicken Sie auf **Set Custom**, um die Einstellungen anzuwenden.
+2. Melden Sie sich an der GL.iNet KVM-Konsole an und navigieren Sie zu **Session** -> **Video** -> **EDID** (bei Comet Q, **Settings** -> **Video** -> **EDID**). Wechseln Sie in den Modus **Customize**, fügen Sie die Parameter in das Eingabefeld ein und klicken Sie auf **Set Custom**, um die Einstellungen anzuwenden.
 
     ![edid customize](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! Note
 
-    1. Die Auflösung darf 2560×1440@60Hz nicht überschreiten. Eine Auflösung von 2560×1600@60Hz wird beispielsweise nicht unterstützt.
-    2. Die maximal unterstützte Bildwiederholrate beträgt 60Hz. Für Auflösungen über 1920x1080 wird eine Bildrate von 60FPS oder niedriger empfohlen.
+    1. Die Auflösung darf 3840×2160@30Hz nicht überschreiten.
+    2. Die maximal unterstützte Bildwiederholrate beträgt 120Hz bei 1920×1080. Stellen Sie dafür die Bildwiederholrate auf dem gesteuerten System manuell auf 120Hz ein. Für Auflösungen über 1920×1080 wird eine Bildrate von 60 FPS oder niedriger empfohlen.
     3. Vermeiden Sie interlaced Auflösungen, da dies zu einer fehlerhaften Bildanzeige führen kann.
     4. Der eingegebene EDID-Codeblock darf höchstens zwei Blöcke umfassen.
     5. Grundlegende Audiounterstützung ist erforderlich. Andernfalls ist die Soundkarte auf dem gesteuerten Gerät möglicherweise nicht auswählbar, was zu fehlendem Ton führt.

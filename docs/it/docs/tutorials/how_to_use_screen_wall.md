@@ -2,8 +2,6 @@
 
 Il mosaico degli schermi nel cloud è una funzionalità premium che permette di visualizzare gli schermi di più dispositivi in un'unica pagina e di monitorarne facilmente lo stato.
 
-**Nota:** aggiorna il firmware del KVM alla versione 1.7 prima di utilizzare questa funzionalità.
-
 Segui i passaggi riportati di seguito per utilizzare il mosaico degli schermi nel cloud.
 
 1. Associa il dispositivo KVM al cloud. Consulta [Associazione del KVM al cloud](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud) per i dettagli.
@@ -14,27 +12,55 @@ Segui i passaggi riportati di seguito per utilizzare il mosaico degli schermi ne
 
     ![Elenco dei dispositivi](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/device_list.png){class="glboxshadow"}
 
-3. Fai clic su **Screen Wall** nel menu a sinistra, quindi su **Setup Screen Wall**.
+3. Fai clic su **Screen Wall** nella barra laterale sinistra. Seleziona i dispositivi dall'elenco o trascina le relative schede sul mosaico degli schermi.
+
+    La piattaforma cloud si connette automaticamente ai dispositivi selezionati.
 
     ![Configurazione del mosaico](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/setup_screen_wall.png){class="glboxshadow"}
 
-4. Seleziona i dispositivi KVM da visualizzare nel mosaico e fai clic su **Save Screen Wall** nell'angolo in alto a destra.
+4. Una volta stabilita la connessione, inserisci la password di amministratore di ciascun KVM per accedere alla sua console.
 
-    ![Selezione dei dispositivi](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/select_device.png){class="glboxshadow"}
+    ![enter admin password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/enter-admin-password.png){class="glboxshadow"}
 
-    **Nota:** se il dispositivo utilizza una versione del firmware precedente alla 1.7, sarà disattivato nell'elenco e non selezionabile. Aggiorna prima il firmware per utilizzare questa funzionalità.
+    Gli schermi dei dispositivi selezionati appaiono nella stessa pagina.
 
-5. Dopo il salvataggio delle impostazioni, verrà avviata la connessione al dispositivo selezionato tramite cloud.
+    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-display.png){class="glboxshadow"}
 
-    ![Connessione in corso](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/connecting.png){class="glboxshadow"}
+    Puoi anche attivare **Save Device Password** per accedere più rapidamente al dispositivo in futuro.
 
-6. Una volta stabilita la connessione, inserisci la password di amministratore di ciascun dispositivo KVM.
+    ![save device password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/save-device-password.png){class="glboxshadow"}
 
-    ![Accesso come amministratore](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/admin_login.png){class="glboxshadow"}
+5. Apri il menu a discesa **Display** in alto a sinistra e scegli la disposizione che preferisci per il mosaico degli schermi.
 
-7. Ora puoi visualizzare gli schermi di più dispositivi in un'unica pagina.
+    ![screen wall layout](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-layout.png){class="glboxshadow"}
 
-    ![Visualizzazione del mosaico](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen_wall_display.png){class="glboxshadow"}
+6. Puoi visualizzare a schermo intero un singolo dispositivo o l'intero mosaico.
+
+    - **Visualizzare un solo dispositivo**
+
+        Passa il puntatore sullo schermo del dispositivo e fai clic sull'icona dello schermo intero nella barra degli strumenti.
+
+        ![single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-1.png){class="glboxshadow"}
+
+        Per uscire dalla modalità a schermo intero, fai clic sul pulsante di uscita nella parte superiore dello schermo o premi **Esc**.
+
+        ![exit single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-2.png){class="glboxshadow"}
+
+    - **Visualizzare più dispositivi**
+
+        Fai clic su **Fullscreen** in alto a destra per visualizzare l'intero mosaico degli schermi.
+
+        ![screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-3.png){class="glboxshadow"}
+
+        Per uscire dalla modalità a schermo intero, fai clic su **Exit Fullscreen** in alto a destra o premi **Esc**.
+
+        ![exit screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-4.png){class="glboxshadow"}
+
+7. Per rimuovere un dispositivo dal mosaico, deselezionalo nell'elenco o trascina la relativa scheda nell'area di rimozione in cima al mosaico.
+
+    ![remove device 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_1.png){class="glboxshadow"}
+
+    ![remove device 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_2.png){class="glboxshadow"}
 
 ---
 

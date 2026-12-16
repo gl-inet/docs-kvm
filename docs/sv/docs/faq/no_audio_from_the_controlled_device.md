@@ -4,7 +4,7 @@ Om du inte hör något ljud från den styrda enheten efter att du har anslutit K
 
 1. Kontrollera att högtalaren är aktiverad i KVM-konsolen.
 
-    Gå till **Settings** -> **Remote Device Settings** -> **Speaker** i KVM-konsolen och kontrollera att högtalaren är aktiverad. Kontrollera samtidigt att ikonen i det nedre högra hörnet lyser (vilket anger att den är aktiv).
+    Gå till **Session** -> **Audio & Camera** (på Comet, **Session** -> **Audio**, på Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) i KVM-konsolen och aktivera **Speaker**. Kontrollera att högtalarikonen längst ned till höger tänds.
 
     ![Högtalare](https://static.gl-inet.com/docs/kvm/faq/cannot_hear_audio/speaker.png){class="glboxshadow"}
 

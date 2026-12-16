@@ -2,7 +2,7 @@
 
 ![Ikon för GLKVM-appen](https://static.gl-inet.com/docs/kvm/faq/glkvm_app/icon_glinet_rm.jpg){class="glboxshadow" width="128" style="border-radius:15px"}
 
-GLKVM-appen är ett program för Windows och macOS som är utformat för fjärråtkomst till och fjärrstyrning av enheter som är anslutna till en GL.iNet KVM. Den passar utmärkt för IT-proffs, distansarbetare och avancerade användare som behöver direkt åtkomst till datorer på annan plats.
+GLKVM-appen är ett program som är utformat för fjärråtkomst till och fjärrstyrning av enheter som är anslutna till en GL.iNet KVM. Den passar utmärkt för IT-proffs, distansarbetare och avancerade användare som behöver direkt åtkomst till datorer på annan plats. Appen finns för Windows, macOS, Android och iOS.
 
 Användare av macOS kan ladda ned den [här](https://apps.apple.com/us/app/glkvm/id6740846845?mt=12){target="_blank"}.
 

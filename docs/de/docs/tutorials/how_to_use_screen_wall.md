@@ -2,8 +2,6 @@
 
 Die cloudbasierte Screen Wall ist eine Premiumfunktion. Damit können Sie die Bildschirme mehrerer Geräte auf einer einzigen Seite anzeigen und deren Status einfach überwachen.
 
-**Hinweis:** Aktualisieren Sie Ihre KVM-Firmware auf Version 1.7, bevor Sie diese Funktion verwenden.
-
 Gehen Sie wie folgt vor, um die cloudbasierte Screen Wall zu verwenden.
 
 1. Binden Sie Ihr KVM-Gerät an die Cloud. Einzelheiten finden Sie unter [KVM an die Cloud binden](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).
@@ -14,27 +12,55 @@ Gehen Sie wie folgt vor, um die cloudbasierte Screen Wall zu verwenden.
 
     ![device list](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/device_list.png){class="glboxshadow"}
 
-3. Klicken Sie im linken Seitenmenü auf **Screen Wall** und dann auf **Setup Screen Wall**.
+3. Klicken Sie links auf **Screen Wall**. Wählen Sie Geräte aus der Liste aus oder ziehen Sie ihre Karten auf die Screen Wall.
+
+    Die Cloud-Plattform verbindet sich automatisch mit den ausgewählten Geräten.
 
     ![screen wall](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/setup_screen_wall.png){class="glboxshadow"}
 
-4. Wählen Sie die KVM-Geräte aus, die Sie in der Screen Wall anzeigen möchten, und klicken Sie oben rechts auf **Save Screen Wall**.
+4. Geben Sie nach dem Verbindungsaufbau für jedes KVM-Gerät das Administratorpasswort ein, um dessen Konsole zu öffnen.
 
-    ![select device](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/select_device.png){class="glboxshadow"}
+    ![enter admin password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/enter-admin-password.png){class="glboxshadow"}
 
-    **Hinweis:** Wenn auf Ihrem Gerät eine Firmware-Version niedriger als 1.7 läuft, wird es ausgegraut und kann nicht ausgewählt werden. Aktualisieren Sie zuerst die Firmware.
+    Die Bildschirme der ausgewählten Geräte erscheinen auf derselben Seite.
 
-5. Nach dem Speichern der Einstellungen wird die Verbindung zum ausgewählten Gerät über die Cloud gestartet.
+    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-display.png){class="glboxshadow"}
 
-    ![connecting](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/connecting.png){class="glboxshadow"}
+    Aktivieren Sie bei Bedarf **Save Device Password**, um künftig schneller auf das Gerät zuzugreifen.
 
-6. Geben Sie nach dem Verbindungsaufbau das Admin-Passwort für jedes Ihrer KVM-Geräte ein.
+    ![save device password](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/save-device-password.png){class="glboxshadow"}
 
-    ![admin login](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/admin_login.png){class="glboxshadow"}
+5. Wählen Sie oben links im Dropdown-Menü **Display** das gewünschte Layout aus.
 
-7. Anschließend können Sie die Bildschirme mehrerer Geräte auf einer einzigen Seite anzeigen.
+    ![screen wall layout](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen-layout.png){class="glboxshadow"}
 
-    ![screen wall display](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/screen_wall_display.png){class="glboxshadow"}
+6. Sie können einen einzelnen Bildschirm oder die gesamte Screen Wall im Vollbildmodus anzeigen.
+
+    - **Ein einzelnes Gerät anzeigen**
+
+        Bewegen Sie den Mauszeiger über den Bildschirm des Geräts und klicken Sie in der Symbolleiste auf das Vollbildsymbol.
+
+        ![single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-1.png){class="glboxshadow"}
+
+        Klicken Sie zum Beenden oben auf dem Bildschirm auf die Schaltfläche zum Verlassen des Vollbildmodus oder drücken Sie **Esc**.
+
+        ![exit single device fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-2.png){class="glboxshadow"}
+
+    - **Mehrere Geräte anzeigen**
+
+        Klicken Sie oben rechts auf **Fullscreen**, um die gesamte Screen Wall anzuzeigen.
+
+        ![screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-3.png){class="glboxshadow"}
+
+        Klicken Sie oben rechts auf **Exit Fullscreen** oder drücken Sie **Esc**, um den Vollbildmodus zu beenden.
+
+        ![exit screen wall fullscreen](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/fullscreen-4.png){class="glboxshadow"}
+
+7. Um ein Gerät von der Screen Wall zu entfernen, wählen Sie es in der Geräteliste ab oder ziehen Sie seine Karte in den Bereich zum Entfernen am oberen Rand der Screen Wall.
+
+    ![remove device 1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_1.png){class="glboxshadow"}
+
+    ![remove device 2](https://static.gl-inet.com/docs/kvm/tutorials/how_to_use_screen_wall/delete_screen_wall_2.png){class="glboxshadow"}
 
 ---
 

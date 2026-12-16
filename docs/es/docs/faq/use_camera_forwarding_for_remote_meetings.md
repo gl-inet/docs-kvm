@@ -1,4 +1,4 @@
-# ¿Cómo puedo reenviar la imagen de la cámara local en reuniones remotas? {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# ¿Cómo puedo reenviar la imagen de la cámara local en reuniones remotas? {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Nota**:
 

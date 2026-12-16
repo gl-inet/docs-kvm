@@ -2,8 +2,6 @@
 
 Le partage d’appareils via le cloud est une fonction premium qui permet d’accorder à d’autres utilisateurs un accès à distance à vos KVM et de gérer leurs autorisations à distance.
 
-**Remarque :** Mettez le micrologiciel de votre KVM à jour vers la version 1.7 avant d’utiliser cette fonction.
-
 Suivez les étapes ci-dessous pour partager un KVM avec d’autres utilisateurs.
 
 1. Associez votre KVM au cloud. Consultez [Associer votre KVM au cloud](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud) pour en savoir plus.
