@@ -13,6 +13,7 @@ It is structured as a multilingual documentation repository. The current languag
 - Polish: `docs/pl/`
 - Dutch: `docs/nl/`
 - Swedish: `docs/sv/`
+- Korean: `docs/ko/` (site configuration and content available; deployment pending)
 
 Each language has its own `mkdocs.yml`, `docs/`, and `overrides/` directory.
 
@@ -57,6 +58,7 @@ docs/
   pl/
   nl/
   sv/
+  ko/
 ```
 
 Each language directory contains `mkdocs.yml`, `mkdocs.fast.yml`, `docs/`, and `overrides/`.
@@ -85,6 +87,7 @@ To preview the Italian site, use `mkdocs serve -f docs/it/mkdocs.fast.yml --dirt
 To preview the Polish site, use `mkdocs serve -f docs/pl/mkdocs.fast.yml --dirty`.
 To preview the Dutch site, use `mkdocs serve -f docs/nl/mkdocs.fast.yml --dirty`.
 To preview the Swedish site, use `mkdocs serve -f docs/sv/mkdocs.fast.yml --dirty`.
+To preview the Korean site, use `mkdocs serve -f docs/ko/mkdocs.fast.yml --dirty`.
 
 ## Checks Before Committing
 
@@ -171,6 +174,7 @@ Use `--no-target-change` with explicitly named languages only after reviewing an
 - Polish: [https://docs.gl-inet.com/kvm/pl/](https://docs.gl-inet.com/kvm/pl/)
 - Dutch: [https://docs.gl-inet.com/kvm/nl/](https://docs.gl-inet.com/kvm/nl/)
 - Swedish: [https://docs.gl-inet.com/kvm/sv/](https://docs.gl-inet.com/kvm/sv/)
+- Korean (deployment pending): `https://docs.gl-inet.com/kvm/ko/`
 
 ## Guide
 

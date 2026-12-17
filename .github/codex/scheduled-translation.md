@@ -12,8 +12,8 @@ there is no delta. A source revision is pinned across all jobs. Codex edits
 localized files and the cache with a read-only repository token, not a
 publishing token. A separate clean job applies the patch and checks scope,
 approved legal wording/placement, i18n structure, anchors, zero cache delta and
-strict MkDocs builds for all eight languages: `de`, `es`, `fr`, `it`, `ja`,
-`nl`, `pl`, `sv`. The `regulatory_statement.md` pages and redirects from legacy
+strict MkDocs builds for all nine languages: `de`, `es`, `fr`, `it`, `ja`,
+`ko`, `nl`, `pl`, `sv`. The `regulatory_statement.md` pages and redirects from legacy
 `fcc_ic_compliance_statements.md` paths remain in English docs only. The legacy
 paths are redirects, not current Markdown files; their pages, navigation,
 redirects and index links are not copied into localized docs.
