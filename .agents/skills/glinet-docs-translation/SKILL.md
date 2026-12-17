@@ -1,6 +1,6 @@
 ---
 name: glinet-docs-translation
-description: Translate, sync, or review GL.iNet KVM documentation between English source files and localized docs. Use when asked to translate English KVM docs into German, Japanese, Spanish, French, Italian, Polish, Dutch, or Swedish; update localized docs after changes under docs/en/**; fix differences reported by scripts/i18n_check.py; improve machine-translated localized pages; or check localized terminology, UI labels, Markdown structure, links, and technical accuracy.
+description: Translate, sync, or review GL.iNet KVM documentation between English source files and localized docs. Use when asked to translate English KVM docs into German, Japanese, Spanish, French, Italian, Polish, Dutch, Swedish, or Korean; update localized docs after changes under docs/en/**; fix differences reported by scripts/i18n_check.py; improve machine-translated localized pages; or check localized terminology, UI labels, Markdown structure, links, and technical accuracy.
 ---
 
 # GL.iNet KVM Docs Translation
@@ -19,6 +19,7 @@ Read the target-language reference before editing that language:
 - Polish: `references/polish.md`
 - Dutch: `references/dutch.md`
 - Swedish: `references/swedish.md`
+- Korean: `references/korean.md`
 
 If a task touches several languages, read each of their references before editing.
 
@@ -145,7 +146,7 @@ Use this workflow when syncing English changes into localized docs, especially a
 ## Path Conventions
 
 - English source docs live under `docs/en/`.
-- Localized docs live under `docs/de/`, `docs/ja/`, `docs/es/`, `docs/fr/`, `docs/it/`, `docs/pl/`, `docs/nl/`, and `docs/sv/`.
+- Localized docs live under `docs/de/`, `docs/ja/`, `docs/es/`, `docs/fr/`, `docs/it/`, `docs/pl/`, `docs/nl/`, `docs/sv/`, and `docs/ko/`.
 - Page content lives under each language root's `docs/` subdirectory, for example `docs/en/docs/faq/index.md` -> `docs/de/docs/faq/index.md`.
 - Language-level files such as `mkdocs.yml` and `overrides/` belong directly under each language root.
 
