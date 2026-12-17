@@ -571,6 +571,13 @@
         "source_hash": "0379385c88ed4e3c9ca0b3e1c74ae8d84bdb94453e7fd86372ae96a896e9bf9d",
         "target_hash": "bab2b92914c71e03c3a52ba05ba799793aba108c4f8753cbd3d06d624a7fe061",
         "source_blob": "da4e4a6f1f110e7c8c756d2dbde898ba8315d62a"
+      },
+      "ko": {
+        "source_hash": "0379385c88ed4e3c9ca0b3e1c74ae8d84bdb94453e7fd86372ae96a896e9bf9d",
+        "target_hash": "debe6166619029bb9ef76f613242e00e2cf8d674f4d815ab4817bf792b18c9e8",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797487549,
+        "source_blob": "da4e4a6f1f110e7c8c756d2dbde898ba8315d62a"
       }
     }
   },
@@ -631,6 +638,13 @@
         "source_hash": "61ff02c3b050f0496c84e86ef5be7e89fe9d8689dc086f07351eebe11603757f",
         "source_blob": "e8e40236ce91eed9e0c15b6284896fe9c7fef96f",
         "target_hash": "6271fa4b6854ca4490ecb9bbefed0f0a1f3806ba0b9c7f9468bef20a0d317ffe"
+      },
+      "ko": {
+        "source_hash": "61ff02c3b050f0496c84e86ef5be7e89fe9d8689dc086f07351eebe11603757f",
+        "target_hash": "75a77a6c5c664d17c3c184fd6e4f79e4c0bc0c7258410ed336677f6cac982f86",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797486590,
+        "source_blob": "e8e40236ce91eed9e0c15b6284896fe9c7fef96f"
       }
     }
   },
@@ -691,6 +705,13 @@
         "source_hash": "3a9d8f96a4ee703c55a810fb7d940da56d560b5e7ae788e60e7cec8c9f77334e",
         "source_blob": "57059d5e49255d8d2dfd07a2a62091fa02240cf4",
         "target_hash": "e666a7b80f21f0f90dbf04154c0ccc2aecadb2e41afb1818e0b0ebb134ac42f1"
+      },
+      "ko": {
+        "source_hash": "3a9d8f96a4ee703c55a810fb7d940da56d560b5e7ae788e60e7cec8c9f77334e",
+        "target_hash": "fe2b9911db5f3a14b02b9f01be49c18acaacdfc0ab23638c816c45147edb2ab6",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797486591,
+        "source_blob": "57059d5e49255d8d2dfd07a2a62091fa02240cf4"
       }
     }
   },
@@ -6122,6 +6143,13 @@
         "target_hash": "a2657d3c4e01ab93719ab08a14976760844938e982bf9225fce199fef2806404",
         "model": "codex",
         "updated_at": 1794220126,
+        "source_blob": "62926fac1f0118cc89bdd9ebd5d45d622c92164a"
+      },
+      "ko": {
+        "source_hash": "0b8c07a70bf8795de23c77be0b0328bcd277a309bdcc153cb4aa44013a5ca401",
+        "target_hash": "b5c89c5dfe1235fb716209ae706a8ea1936bc8722be0d10a85d652d0fc9d4075",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797486591,
         "source_blob": "62926fac1f0118cc89bdd9ebd5d45d622c92164a"
       }
     }
