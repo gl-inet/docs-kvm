@@ -85,7 +85,7 @@
 
     1. KVM 관리 콘솔에 로컬로 로그인하고 오른쪽 상단에 있는 **Cloud Service**로 이동한 후 **Bind with Code**를 클릭하여 동적 바인딩 코드를 받으세요.
 
-    2. GL-RM10(Comet Pro) 모델의 경우 터치스크린에서도 코드를 얻을 수 있습니다. **Cloud Service** 화면으로 슬라이드하여 **Generate Binding Code**를 클릭하면 터치스크린에 동적 바인딩 코드가 표시됩니다. 바인딩을 완료하려면 GLKVM 앱에 이 바인딩 코드를 입력하세요.
+    2. GL-RM10 (Comet Pro) 모델의 경우 터치스크린에서도 코드를 얻을 수 있습니다. **Cloud Service** 화면으로 슬라이드하여 **Generate Binding Code**를 클릭하면 터치스크린에 동적 바인딩 코드가 표시됩니다. 바인딩을 완료하려면 GLKVM 앱에 이 바인딩 코드를 입력하세요.
 
         ![generate binding code](https://static.gl-inet.com/docs/kvm/faq/failed_to_bind_device_to_glkvm_app/binding_code_screen.png){class="glboxshadow"}
 
