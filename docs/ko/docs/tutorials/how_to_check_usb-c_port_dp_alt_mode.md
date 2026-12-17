@@ -142,20 +142,20 @@ USB-C 포트 중에는 데이터 전송과 전원 공급만 지원하는 포트�
     - Galaxy Note
         - Galaxy Note 8
         - Galaxy Note 9
-        - Galaxy Note 10 range
-        - Galaxy Note20 range
+        - Galaxy Note 10 시리즈
+        - Galaxy Note20 시리즈
     - Galaxy S
         - Galaxy Tab S7 / 7+
         - Galaxy Tab S8 / 8+ / S8 Ultra
-        - Galaxy S8 and S8+
-        - Galaxy S9 and S9+
-        - Galaxy S10 range
-        - Galaxy S20 range
-        - Galaxy S21 range
-        - Galaxy S22 range
-        - Galaxy S23 range
-        - Galaxy S24 range
-        - Galaxy S25 range
+        - Galaxy S8 및 S8+
+        - Galaxy S9 및 S9+
+        - Galaxy S10 시리즈
+        - Galaxy S20 시리즈
+        - Galaxy S21 시리즈
+        - Galaxy S22 시리즈
+        - Galaxy S23 시리즈
+        - Galaxy S24 시리즈
+        - Galaxy S25 시리즈
     - Galaxy Tab
         - Galaxy Tab S4
         - Galaxy Tab S5e
