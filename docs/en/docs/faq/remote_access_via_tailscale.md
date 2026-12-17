@@ -93,7 +93,7 @@ Take the virtual IPv4 as an example.
 
     ![remote access success](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/remote_access_via_tailscale.png){class="glboxshadow"}
 
-## Set up KVM as an Exit Node
+## Set up KVM as an Exit Node {#set-up-kvm-as-an-exit-node}
 
 When accessing your KVM remotely via Tailscale, you can also configure the KVM as an **Exit Node** to route your controlling device's Internet traffic through the KVM's network. Note that this setup is not required if you only need to access the KVM console remotely via Tailscale.
 
@@ -163,7 +163,7 @@ For more information, you can refer to [Exit Nodes (route all traffic)](https://
 
     Try opening a website again. Disabling **Tailscale DNS** does not disable the exit node.
 
-## Set up Subnet Routes
+## Set up Subnet Routes {#set-up-subnet-routes}
 
 When accessing your KVM remotely via Tailscale, you can also enable **Subnet Routes** to access other devices on the KVM's local network, even if they do not have Tailscale installed. Note that this setup is not required if you only need to access the KVM console remotely via Tailscale.
 
