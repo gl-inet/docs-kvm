@@ -93,6 +93,112 @@ Jako przykład posłuży wirtualny adres IPv4.
 
     ![Dostęp zdalny został nawiązany](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/remote_access_via_tailscale.png){class="glboxshadow"}
 
+## Konfiguracja KVM jako węzła wyjściowego {#set-up-kvm-as-an-exit-node}
+
+Podczas uzyskiwania dostępu zdalnego do urządzenia KVM przez Tailscale możesz również skonfigurować je jako **Exit Node** (węzeł wyjściowy), aby kierować ruch internetowy urządzenia sterującego przez sieć urządzenia KVM. Ta konfiguracja nie jest wymagana, jeśli potrzebujesz jedynie dostępu zdalnego do konsoli KVM przez Tailscale.
+
+Wykonaj poniższe czynności, aby skonfigurować **glkvm** jako węzeł wyjściowy Tailscale. W tym przykładzie urządzeniem sterującym jest laptop.
+
+Przed rozpoczęciem upewnij się, że urządzenie KVM i laptop są połączone z tą samą siecią Tailscale, a urządzenie KVM ma połączenie z Internetem.
+
+1. Zaloguj się do konsoli KVM i przejdź do **Apps Center** -> **Tailscale**. Zaznacz pole wyboru **Run** obok **Exit Node**.
+
+    ![Włączanie węzła wyjściowego](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-1.png){class="glboxshadow"}
+
+2. Otwórz [konsolę administracyjną Tailscale](https://login.tailscale.com/admin/machines) i znajdź urządzenie KVM na liście urządzeń. Pod jego nazwą powinna pojawić się etykieta **Exit Node**.
+
+    ![Węzeł wyjściowy na liście urządzeń](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-2.png){class="glboxshadow"}
+
+    Kliknij ikonę z trzema kropkami po prawej stronie i wybierz **Edit exit node**.
+
+    ![Edycja węzła wyjściowego](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-3.png){class="glboxshadow"}
+
+    Zaznacz **Allow exit node routing for glkvm**, a następnie kliknij **Save**.
+
+    ![Zezwalanie na routing przez węzeł wyjściowy](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-4.png){class="glboxshadow"}
+
+    Po zastosowaniu zmian etykieta **Exit Node** pod nazwą urządzenia **glkvm** zmieni kolor na niebieski.
+
+    ![Zatwierdzony węzeł wyjściowy](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-5.png){class="glboxshadow"}
+
+3. Wybierz glkvm jako węzeł wyjściowy dla laptopa.
+
+    Uruchom Tailscale na laptopie. Ikona Tailscale pojawi się w zasobniku systemowym w prawym dolnym rogu ekranu.
+
+    Kliknij tę ikonę prawym przyciskiem myszy, kliknij **Exit nodes** i wybierz glkvm.
+
+    ![Wybór węzła wyjściowego](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+
+    Od tej chwili cały ruch internetowy z laptopa będzie przechodzić przez glkvm.
+
+4. Sprawdź łączność.
+
+    1. Na laptopie otwórz przeglądarkę i przejdź do strony [ipcheck.ing](https://ipcheck.ing/) lub innej witryny do sprawdzania adresu IP. Strona wyświetli publiczny adres IP węzła wyjściowego Tailscale, co potwierdzi, że laptop uzyskuje dostęp do Internetu przez ten węzeł (w tym przykładzie glkvm znajduje się w Hongkongu).
+
+        ![Sprawdzanie adresu IP węzła wyjściowego](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+
+    2. Naciśnij `Win+R`, wpisz `cmd` i naciśnij Enter, aby otworzyć wiersz polecenia. Następnie uruchom polecenie `tracert google.com`, aby prześledzić trasę do Google. W tym przykładzie pierwszym przeskokiem jest glkvm, co wskazuje, że ruch testowy przechodzi przez węzeł wyjściowy KVM.
+
+        ![Sprawdzanie trasy połączenia](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+
+    3. Odłącz węzeł wyjściowy, aby przeprowadzić test porównawczy.
+
+        Kliknij prawym przyciskiem myszy ikonę Tailscale w zasobniku systemowym w prawym dolnym rogu ekranu, kliknij **Exit nodes** i wybierz **None**, aby przestać korzystać z węzła wyjściowego.
+
+        ![Odłączanie węzła wyjściowego](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+
+        Otwórz nową kartę przeglądarki i przejdź do strony [ipcheck.ing](https://ipcheck.ing/) lub innej usługi do sprawdzania adresu IP. Strona wyświetli teraz publiczny adres IP Twojego lokalnego połączenia, co potwierdzi, że laptop uzyskuje dostęp do Internetu przez to połączenie zamiast przez węzeł wyjściowy (w tym przykładzie w Bogocie).
+
+        ![Sprawdzanie lokalnego publicznego adresu IP](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+
+Więcej informacji znajdziesz w dokumentacji [Węzły wyjściowe (kierowanie całego ruchu)](https://tailscale.com/docs/features/exit-nodes).
+
+??? note "Co zrobić, jeśli po wybraniu KVM jako węzła wyjściowego nie mam dostępu do Internetu?"
+
+    Jeśli po wybraniu urządzenia KVM jako węzła wyjściowego strony internetowe się nie wczytują, przyczyną może być problem z rozwiązywaniem nazw DNS.
+
+    Otwórz aplikację Tailscale na laptopie, przejdź do **Settings** i wyłącz **Tailscale DNS**.
+
+    ![Ustawienia Tailscale DNS](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+
+    Spróbuj ponownie otworzyć stronę internetową. Wyłączenie **Tailscale DNS** nie wyłącza węzła wyjściowego.
+
+## Konfiguracja tras podsieci {#set-up-subnet-routes}
+
+Podczas uzyskiwania dostępu zdalnego do urządzenia KVM przez Tailscale możesz również włączyć **Subnet Routes** (trasy podsieci), aby uzyskać dostęp do innych urządzeń w sieci lokalnej urządzenia KVM, nawet jeśli nie mają zainstalowanego Tailscale. Ta konfiguracja nie jest wymagana, jeśli potrzebujesz jedynie dostępu zdalnego do konsoli KVM przez Tailscale.
+
+W tym przykładzie urządzenie KVM jest podłączone do routera Flint 3 (GL-BE9300) w podsieci `192.168.8.0/24`, a urządzeniem sterującym jest laptop.
+
+Przed rozpoczęciem upewnij się, że urządzenie KVM i laptop są połączone z tą samą siecią Tailscale.
+
+1. Zaloguj się do konsoli KVM i przejdź do **Apps Center** -> **Tailscale**. Zaznacz pole wyboru **Run** obok **Subnet Routes**.
+
+    ![Włączanie tras podsieci](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-1.png){class="glboxshadow"}
+
+    Sprawdź, czy wyświetlana podsieć odpowiada sieci lokalnej, do której chcesz uzyskać dostęp (w tym przykładzie `192.168.8.0/24`).
+
+2. Otwórz [konsolę administracyjną Tailscale](https://login.tailscale.com/admin/machines) i znajdź urządzenie KVM na liście urządzeń.
+
+    ![Urządzenie KVM na liście urządzeń](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-2.png){class="glboxshadow"}
+
+    Kliknij ikonę z trzema kropkami po prawej stronie i wybierz **Edit subnet routes**.
+
+    ![Edycja tras podsieci](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-3.png){class="glboxshadow"}
+
+    Zaznacz podsieć, do której chcesz uzyskać dostęp, a następnie kliknij **Save**, aby ją zatwierdzić.
+
+    ![Zatwierdzanie trasy podsieci](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-4.png){class="glboxshadow"}
+
+    Po zastosowaniu zmian etykieta **Subnets** pod nazwą urządzenia **glkvm** zmieni kolor na niebieski.
+
+    ![Zatwierdzona trasa podsieci](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-5.png){class="glboxshadow"}
+
+3. Na laptopie otwórz przeglądarkę i przejdź pod adres `http://192.168.8.1`. Jeśli wczyta się internetowy panel administracyjny routera Flint 3, oznacza to, że dostęp do routera przez trasę podsieci urządzenia KVM został nawiązany.
+
+    Aby uzyskać dostęp do innych urządzeń w rozgłaszanej podsieci, użyj ich lokalnych adresów IP i odpowiednich portów usług. Urządzenia docelowe muszą zezwalać na dostęp do tych usług.
+
+    ![Dostęp do routera przez trasę podsieci](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-6.png){class="glboxshadow"}
+
 ---
 
 Masz jeszcze pytania? Odwiedź nasze [forum społeczności](https://forum.gl-inet.com){target="_blank"} lub [skontaktuj się z nami](https://www.gl-inet.com/contacts/){target="_blank"}.
