@@ -93,6 +93,112 @@ Tailscale コンソールで、glkvm の **Address** （この例では `100.104
 
     ![remote access success](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/remote_access_via_tailscale.png){class="glboxshadow"}
 
+## KVM を出口ノードとして設定する {#set-up-kvm-as-an-exit-node}
+
+Tailscale 経由で KVM にリモートアクセスする際に、KVM を**出口ノード**として設定すると、制御側デバイスのインターネットトラフィックを KVM のネットワーク経由で転送することもできます。Tailscale 経由で KVM コンソールにリモートアクセスするだけの場合、この設定は不要です。
+
+以下の手順で、**glkvm** を Tailscale の出口ノードとして設定します。この例では、制御側デバイスとしてラップトップを使用します。
+
+始める前に、KVM とラップトップが同じ Tailscale ネットワークに接続されており、KVM がインターネットに接続されていることを確認してください。
+
+1. KVM コンソールにログインし、**Apps Center** -> **Tailscale** に進みます。**Exit Node** の横にある **Run** チェックボックスをオンにします。
+
+    ![exit node 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-1.png){class="glboxshadow"}
+
+2. [Tailscale 管理コンソール](https://login.tailscale.com/admin/machines)を開き、マシン一覧で KVM デバイスを見つけます。デバイス名の下に **Exit Node** ラベルが表示されます。
+
+    ![exit node 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-2.png){class="glboxshadow"}
+
+    右側の3点アイコンをクリックし、**Edit exit node** を選択します。
+
+    ![exit node 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-3.png){class="glboxshadow"}
+
+    **Allow exit node routing for glkvm** を選択し、**Save** をクリックします。
+
+    ![exit node 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-4.png){class="glboxshadow"}
+
+    変更が適用されると、**glkvm** デバイス名の下にある **Exit Node** ラベルが青色になります。
+
+    ![exit node 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-5.png){class="glboxshadow"}
+
+3. ラップトップの出口ノードとして glkvm を選択します。
+
+    ラップトップで Tailscale を起動します。画面右下のシステムトレイに Tailscale アイコンが表示されます。
+
+    アイコンを右クリックし、**Exit nodes** をクリックして glkvm を選択します。
+
+    ![exit node 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+
+    これで、ラップトップからのすべてのインターネットトラフィックが glkvm を経由します。
+
+4. 接続をテストします。
+
+    1. ラップトップで Web ブラウザを開き、[ipcheck.ing](https://ipcheck.ing/) または他の IP アドレス確認サイトにアクセスします。Tailscale の出口ノードのパブリック IP アドレスが表示され、ラップトップが出口ノード経由でインターネットにアクセスしていることを確認できます。この例では、香港にある glkvm を使用しています。
+
+        ![test connectivity 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+
+    2. `Win+R` を押し、`cmd` と入力して Enter キーを押し、コマンドプロンプトを開きます。次に、`tracert google.com` を実行して Google への経路を確認します。この例では、最初のホップが glkvm であり、テスト用のトラフィックが KVM の出口ノードを経由していることがわかります。
+
+        ![test connectivity 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+
+    3. 比較テストのために出口ノードの接続を解除します。
+
+        画面右下のシステムトレイにある Tailscale アイコンを右クリックし、**Exit nodes** をクリックして **None** を選択すると、出口ノードの使用を停止できます。
+
+        ![test connectivity 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+
+        ブラウザで新しいタブを開き、[ipcheck.ing](https://ipcheck.ing/) または他の IP アドレス確認サービスにアクセスします。今度はローカル接続のパブリック IP アドレスが表示され、ラップトップが出口ノードではなくローカル接続経由でインターネットにアクセスしていることを確認できます。この例では、ボゴタの IP アドレスが表示されます。
+
+        ![test connectivity 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+
+詳細については、[出口ノード（すべてのトラフィックをルーティング）](https://tailscale.com/docs/features/exit-nodes)を参照してください。
+
+??? note "KVM を出口ノードとして選択した後、インターネットにアクセスできない場合はどうすればよいですか？"
+
+    KVM を出口ノードとして選択した後に Web サイトが読み込まれない場合は、DNS 名前解決に問題がある可能性があります。
+
+    ラップトップで Tailscale アプリを開き、**Settings** に進んで **Tailscale DNS** を無効にします。
+
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+
+    Web サイトをもう一度開いてみてください。**Tailscale DNS** を無効にしても、出口ノードは無効になりません。
+
+## サブネットルートを設定する {#set-up-subnet-routes}
+
+Tailscale 経由で KVM にリモートアクセスする際に、**サブネットルート**を有効にすると、KVM のローカルネットワーク上にある他のデバイスにもアクセスできます。アクセス先のデバイスに Tailscale がインストールされている必要はありません。Tailscale 経由で KVM コンソールにリモートアクセスするだけの場合、この設定は不要です。
+
+この例では、KVM は `192.168.8.0/24` サブネット上の Flint 3（GL-BE9300）ルーターに接続されており、制御側デバイスとしてラップトップを使用します。
+
+始める前に、KVM とラップトップが同じ Tailscale ネットワークに接続されていることを確認してください。
+
+1. KVM コンソールにログインし、**Apps Center** -> **Tailscale** に進みます。**Subnet Routes** の横にある **Run** チェックボックスをオンにします。
+
+    ![subnet 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-1.png){class="glboxshadow"}
+
+    表示されているサブネットが、アクセスするローカルネットワークと一致していることを確認します（この例では `192.168.8.0/24`）。
+
+2. [Tailscale 管理コンソール](https://login.tailscale.com/admin/machines)を開き、マシン一覧で KVM を見つけます。
+
+    ![subnet 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-2.png){class="glboxshadow"}
+
+    右側の3点アイコンをクリックし、**Edit subnet routes** を選択します。
+
+    ![subnet 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-3.png){class="glboxshadow"}
+
+    アクセスするサブネットを選択し、**Save** をクリックして承認します。
+
+    ![subnet 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-4.png){class="glboxshadow"}
+
+    変更が適用されると、**glkvm** デバイス名の下にある **Subnets** ラベルが青色になります。
+
+    ![subnet 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-5.png){class="glboxshadow"}
+
+3. ラップトップで Web ブラウザを開き、`http://192.168.8.1` にアクセスします。Flint 3 の Web 管理画面が読み込まれれば、KVM のサブネットルート経由でルーターにアクセスできています。
+
+    広告されたサブネット上の他のデバイスにアクセスするには、各デバイスのローカル IP アドレスと適切なサービスポートを使用します。アクセス先のデバイスで、それらのサービスへのアクセスが許可されている必要があります。
+
+    ![subnet 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-6.png){class="glboxshadow"}
+
 ---
 
 まだ質問がありますか？ [コミュニティ フォーラム](https://forum.gl-inet.com){target="_blank"} または [お問い合わせ](https://www.gl-inet.com/contacts/){target="_blank"} にアクセスしてください。

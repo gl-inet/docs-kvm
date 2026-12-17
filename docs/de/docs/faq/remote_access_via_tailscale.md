@@ -93,6 +93,112 @@ Beispiel mit der virtuellen IPv4-Adresse:
 
     ![remote access success](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/remote_access_via_tailscale.png){class="glboxshadow"}
 
+## KVM als Exit Node einrichten {#set-up-kvm-as-an-exit-node}
+
+Wenn Sie über Tailscale remote auf Ihr KVM zugreifen, können Sie das KVM zusätzlich als **Exit Node** konfigurieren, um den Internetverkehr Ihres steuernden Geräts über das Netzwerk des KVM zu leiten. Diese Einrichtung ist nicht erforderlich, wenn Sie lediglich über Tailscale remote auf die KVM-Konsole zugreifen möchten.
+
+Führen Sie die folgenden Schritte aus, um **glkvm** als Tailscale-Exit-Node einzurichten. In diesem Beispiel verwenden wir einen Laptop als steuerndes Gerät.
+
+Stellen Sie vor Beginn sicher, dass Ihr KVM und Ihr Laptop mit demselben Tailscale-Netzwerk verbunden sind und das KVM über eine Internetverbindung verfügt.
+
+1. Melden Sie sich bei Ihrer KVM-Konsole an und gehen Sie zu **Apps Center** -> **Tailscale**. Aktivieren Sie das Kontrollkästchen **Run** neben **Exit Node**.
+
+    ![exit node 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-1.png){class="glboxshadow"}
+
+2. Öffnen Sie die [Tailscale-Administrationskonsole](https://login.tailscale.com/admin/machines) und suchen Sie Ihr KVM-Gerät in der Geräteliste. Unter seinem Namen sollte die Kennzeichnung **Exit Node** erscheinen.
+
+    ![exit node 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-2.png){class="glboxshadow"}
+
+    Klicken Sie rechts auf das Drei-Punkte-Symbol und wählen Sie **Edit exit node**.
+
+    ![exit node 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-3.png){class="glboxshadow"}
+
+    Aktivieren Sie **Allow exit node routing for glkvm** und klicken Sie anschließend auf **Save**.
+
+    ![exit node 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-4.png){class="glboxshadow"}
+
+    Sobald die Änderungen übernommen wurden, wird die Kennzeichnung **Exit Node** unter dem Gerätenamen **glkvm** blau angezeigt.
+
+    ![exit node 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-5.png){class="glboxshadow"}
+
+3. Wählen Sie glkvm als Exit Node für Ihren Laptop aus.
+
+    Starten Sie Tailscale auf Ihrem Laptop. Das Tailscale-Symbol erscheint unten rechts im Infobereich der Taskleiste.
+
+    Klicken Sie mit der rechten Maustaste auf das Symbol, klicken Sie auf **Exit nodes** und wählen Sie glkvm aus.
+
+    ![exit node 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+
+    Der gesamte Internetverkehr Ihres Laptops wird nun über glkvm geleitet.
+
+4. Testen Sie die Verbindung.
+
+    1. Öffnen Sie auf Ihrem Laptop einen Webbrowser und rufen Sie [ipcheck.ing](https://ipcheck.ing/) oder eine andere Website zur IP-Abfrage auf. Die Seite zeigt die öffentliche IP-Adresse Ihres Tailscale-Exit-Nodes an. Damit wird bestätigt, dass der Laptop über den Exit Node auf das Internet zugreift (in diesem Beispiel glkvm in Hongkong).
+
+        ![test connectivity 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+
+    2. Drücken Sie `Win+R`, geben Sie `cmd` ein und drücken Sie die Eingabetaste, um die Eingabeaufforderung zu öffnen. Führen Sie anschließend `tracert google.com` aus, um die Route zu Google nachzuverfolgen. In diesem Beispiel ist glkvm der erste Hop. Dies zeigt, dass der Testverkehr über das KVM als Exit Node geleitet wird.
+
+        ![test connectivity 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+
+    3. Deaktivieren Sie die Verwendung des Exit Nodes für einen Vergleichstest.
+
+        Klicken Sie mit der rechten Maustaste auf das Tailscale-Symbol unten rechts im Infobereich der Taskleiste, klicken Sie auf **Exit nodes** und wählen Sie **None**, um den Exit Node nicht mehr zu verwenden.
+
+        ![test connectivity 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+
+        Öffnen Sie einen neuen Browser-Tab und rufen Sie [ipcheck.ing](https://ipcheck.ing/) oder einen anderen Dienst zur IP-Abfrage auf. Die Seite zeigt nun Ihre lokale öffentliche IP-Adresse an. Damit wird bestätigt, dass Ihr Laptop stattdessen über Ihre lokale Verbindung auf das Internet zugreift (in diesem Beispiel in Bogotá).
+
+        ![test connectivity 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+
+Weitere Informationen finden Sie unter [Exit Nodes (gesamten Datenverkehr weiterleiten)](https://tailscale.com/docs/features/exit-nodes).
+
+??? note "Was kann ich tun, wenn ich nach der Auswahl des KVM als Exit Node nicht auf das Internet zugreifen kann?"
+
+    Wenn Websites nicht geladen werden, nachdem Sie Ihr KVM als Exit Node ausgewählt haben, liegt möglicherweise ein Problem mit der DNS-Auflösung vor.
+
+    Öffnen Sie auf dem Laptop die Tailscale-App, gehen Sie zu **Settings** und deaktivieren Sie **Tailscale DNS**.
+
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+
+    Versuchen Sie erneut, eine Website zu öffnen. Durch das Deaktivieren von **Tailscale DNS** wird der Exit Node nicht deaktiviert.
+
+## Subnetzrouten einrichten {#set-up-subnet-routes}
+
+Wenn Sie über Tailscale remote auf Ihr KVM zugreifen, können Sie zusätzlich **Subnet Routes** aktivieren, um auf andere Geräte im lokalen Netzwerk des KVM zuzugreifen, auch wenn Tailscale auf diesen Geräten nicht installiert ist. Diese Einrichtung ist nicht erforderlich, wenn Sie lediglich über Tailscale remote auf die KVM-Konsole zugreifen möchten.
+
+In diesem Beispiel ist das KVM mit einem Flint 3 (GL-BE9300)-Router im Subnetz `192.168.8.0/24` verbunden. Als steuerndes Gerät verwenden wir einen Laptop.
+
+Stellen Sie vor Beginn sicher, dass Ihr KVM und Ihr Laptop mit demselben Tailscale-Netzwerk verbunden sind.
+
+1. Melden Sie sich bei Ihrer KVM-Konsole an und gehen Sie zu **Apps Center** -> **Tailscale**. Aktivieren Sie das Kontrollkästchen **Run** neben **Subnet Routes**.
+
+    ![subnet 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-1.png){class="glboxshadow"}
+
+    Prüfen Sie, ob das angezeigte Subnetz dem lokalen Netzwerk entspricht, auf das Sie zugreifen möchten (in diesem Beispiel `192.168.8.0/24`).
+
+2. Öffnen Sie die [Tailscale-Administrationskonsole](https://login.tailscale.com/admin/machines) und suchen Sie Ihr KVM in der Geräteliste.
+
+    ![subnet 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-2.png){class="glboxshadow"}
+
+    Klicken Sie rechts auf das Drei-Punkte-Symbol und wählen Sie **Edit subnet routes**.
+
+    ![subnet 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-3.png){class="glboxshadow"}
+
+    Wählen Sie das Subnetz aus, auf das Sie zugreifen möchten, und klicken Sie anschließend auf **Save**, um es freizugeben.
+
+    ![subnet 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-4.png){class="glboxshadow"}
+
+    Sobald die Änderungen übernommen wurden, wird die Kennzeichnung **Subnets** unter dem Gerätenamen **glkvm** blau angezeigt.
+
+    ![subnet 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-5.png){class="glboxshadow"}
+
+3. Öffnen Sie auf Ihrem Laptop einen Webbrowser und rufen Sie `http://192.168.8.1` auf. Wenn die Web-Administrationsoberfläche des Flint 3 geladen wird, haben Sie erfolgreich über die Subnetzroute des KVM auf den Router zugegriffen.
+
+    Um auf andere Geräte im angekündigten Subnetz zuzugreifen, verwenden Sie deren lokale IP-Adressen und die entsprechenden Dienstports. Die Zielgeräte müssen den Zugriff auf diese Dienste zulassen.
+
+    ![subnet 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-6.png){class="glboxshadow"}
+
 ---
 
 Noch Fragen? Besuchen Sie unser [Community Forum](https://forum.gl-inet.com){target="_blank"} oder [kontaktieren Sie uns](https://www.gl-inet.com/contacts/){target="_blank"}.

@@ -1677,60 +1677,60 @@
   "docs/en/docs/faq/remote_access_via_tailscale.md": {
     "targets": {
       "de": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "37e1b977d5891e778cd6fa9a8577978fec994306296ce9f2e4cc6464fb9f1a76"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "2c60ba15dc8381567adf046ea1638ba66cde5487a58dd3fb61547bd3f9fe47dd",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "ja": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "1f24ca8f323e672d8989cfeff747d5747662a29b7ac81f21cebc0bd94eb3768a"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "b8d2a4081b088a8515993c0e130d04ffc7edbee5716f59d58b8c59ef0bd6a3ca",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "es": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "4a30dafe3de5c3fcc28239f6be1a295d718c0fee5cf866c842a2c1374644ceea"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "f577cc27a063a1a513c572b6d5062265010e21fca92c8382c29148f4fccba965",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "fr": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "b896fca13b1ce5beda8d79136f8a69c68c12130bb9d2b0433bc3e8c9d8b72d70"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "819831bee49c7dd59f1d41ae84c8d16b53b850f6cf095c4f54c1aff166af728f",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "it": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "022d45f3ef8396edce9851f7ce85d8e9f425b40831c676fe1391cfae8c264b27"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "11f57733a1323fc30d6bbab8ae9707193c4632d180d1483bd0e5335441d7f771",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "pl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "177a7a4632d53bde665c6854339bc3dd05705c6f4cfff0aefaf421b78242f0b4"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "7e369eeb76491d5069d97c8121928f79ae63d52f0ec1d2791b31d81906289231",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "nl": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "cb4e5ecfd6dbdc3a477202a23b6d6b6a0da8f6093b5e3aef34b7b0a37d08c38f"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "e6af989ab40df1d540d56b1081683307bf5379dc305eae64b0808cc6bf219e2f",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "sv": {
-        "model": "claude-opus-5-5",
-        "updated_at": 1792576342,
-        "source_hash": "c0341b064f64e61d22f9ba78c2f58ed66d1ab75322ed71f42059c5fae57c0f9e",
-        "source_blob": "01a1c59259d0266f2418ee2282e04231019a882e",
-        "target_hash": "1237e92158f2393e3b843e8ed8d261a202ceed482fe00467e8564ec54eef4b6e"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797516614,
+        "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
+        "target_hash": "b612b9bd7ab5c4f77c501194bb085df20f65b0b282ae0ce56834c01816516156",
+        "source_blob": "2cce1e2955109465666774019884c2ed02541cc0"
       },
       "ko": {
         "source_hash": "9469f6fd7cd3e51cb684adab14a668c0dc5c811c8d56f88983a470d1d10b4846",
