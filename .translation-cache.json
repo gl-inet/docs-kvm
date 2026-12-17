@@ -3893,6 +3893,13 @@
         "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
         "target_hash": "3886985fb8894a1c034491d0f1edcd24da723118d4c38558bcbd689f70fb3a70",
         "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
+      },
+      "ko": {
+        "source_hash": "0c726ed97e917d3ce8f883d6b5fe68c9cbe3965b931b15b1456a1a7bc67c6040",
+        "target_hash": "1338382403d1b0204a3c6890f5eea7cabd06ab84d918ad357abfa5705f208288",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797507951,
+        "source_blob": "5914791912a27ca25d587cb04838971c6c18b959"
       }
     }
   },
