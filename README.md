@@ -13,7 +13,7 @@ It is structured as a multilingual documentation repository. The current languag
 - Polish: `docs/pl/`
 - Dutch: `docs/nl/`
 - Swedish: `docs/sv/`
-- Korean: `docs/ko/` (site configuration and content available; deployment pending)
+- Korean: `docs/ko/`
 
 Each language has its own `mkdocs.yml`, `docs/`, and `overrides/` directory.
 
@@ -174,7 +174,9 @@ Use `--no-target-change` with explicitly named languages only after reviewing an
 - Polish: [https://docs.gl-inet.com/kvm/pl/](https://docs.gl-inet.com/kvm/pl/)
 - Dutch: [https://docs.gl-inet.com/kvm/nl/](https://docs.gl-inet.com/kvm/nl/)
 - Swedish: [https://docs.gl-inet.com/kvm/sv/](https://docs.gl-inet.com/kvm/sv/)
-- Korean (deployment pending): `https://docs.gl-inet.com/kvm/ko/`
+- Korean: [https://docs.gl-inet.com/kvm/ko/](https://docs.gl-inet.com/kvm/ko/)
+
+The existing **Deploy Docs** workflow publishes all configured languages, including Korean, after a push to `master`. The Korean URL becomes available after the deployment containing its initial configuration completes. Language-selector entries on the other sites are maintained separately.
 
 ## Guide
 
