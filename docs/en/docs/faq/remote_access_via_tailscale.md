@@ -93,6 +93,112 @@ Take the virtual IPv4 as an example.
 
     ![remote access success](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/remote_access_via_tailscale.png){class="glboxshadow"}
 
+## Set up KVM as an Exit Node {#set-up-kvm-as-an-exit-node}
+
+When accessing your KVM remotely via Tailscale, you can also configure the KVM as an **Exit Node** to route your controlling device's Internet traffic through the KVM's network. Note that this setup is not required if you only need to access the KVM console remotely via Tailscale.
+
+Follow the steps below to set up **glkvm** as a Tailscale exit node. In this example, we use a laptop as the controlling device.
+
+Before you begin, ensure your KVM and laptop are connected to the same Tailscale network, and the KVM is connected to the Internet.
+
+1. Log in to your KVM console and go to **Apps Center** -> **Tailscale**. Select the **Run** checkbox next to **Exit Node**.
+
+    ![exit node 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-1.png){class="glboxshadow"}
+
+2. Open the [Tailscale admin console](https://login.tailscale.com/admin/machines) and locate your KVM device in the machine list. An **Exit Node** label should appear below its name.
+
+    ![exit node 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-2.png){class="glboxshadow"}
+
+    Click the three-dot icon on the right and select **Edit exit node**. 
+
+    ![exit node 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-3.png){class="glboxshadow"}
+
+    Select **Allow exit node routing for glkvm**, then click **Save**.
+
+    ![exit node 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-4.png){class="glboxshadow"}
+
+    Once the changes are applied, the **Exit Node** label below the **glkvm** device name will turn blue.
+
+    ![exit node 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-5.png){class="glboxshadow"}
+
+3. Select glkvm as the exit node for your laptop.
+
+    Run Tailscale on your laptop. The Tailscale icon will appear in the system tray at the bottom right corner.
+
+    Right-click the icon, click **Exit nodes** and select glkvm.
+
+    ![exit node 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+
+    Now, all Internet traffic from your laptop will pass through glkvm.
+
+4. Test connectivity.
+
+    1. On your laptop, open a web browser and visit [ipcheck.ing](https://ipcheck.ing/) or any other IP lookup website. The page will display the public IP address belonging to your Tailscale exit node, confirming the laptop is accessing the internet via the exit node (glkvm located in Hong Kong, in this example).
+
+        ![test connectivity 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+    
+    2. Press `Win+R`, type `cmd`, and press Enter to open Command Prompt. Then run `tracert google.com` to trace the route to Google. In this example, the first hop is glkvm, indicating that the test traffic passes through the KVM exit node.
+
+        ![test connectivity 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+
+    3. Disconnect the exit node for a comparative test.
+
+        Right-click the Tailscale icon in the system tray at the bottom-right corner, click **Exit nodes** and select **None** to stop using the exit node.
+
+        ![test connectivity 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+
+        Open a new browser tab and visit [ipcheck.ing](https://ipcheck.ing/) or any IP lookup service. The page will now show your local public IP address, confirming that your laptop is accessing the Internet through your local connection instead (Bogotá, in this example).
+
+        ![test connectivity 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+
+For more information, you can refer to [Exit Nodes (route all traffic)](https://tailscale.com/docs/features/exit-nodes).
+
+??? note "What should I do if I cannot access the Internet after selecting KVM as the exit node?"
+
+    If websites fail to load after you select your KVM as the exit node, there may be a DNS resolution issue. 
+    
+    You can open the Tailscale App on the laptop, go to **Settings**, and disable **Tailscale DNS**.
+
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+
+    Try opening a website again. Disabling **Tailscale DNS** does not disable the exit node.
+
+## Set up Subnet Routes {#set-up-subnet-routes}
+
+When accessing your KVM remotely via Tailscale, you can also enable **Subnet Routes** to access other devices on the KVM's local network, even if they do not have Tailscale installed. Note that this setup is not required if you only need to access the KVM console remotely via Tailscale.
+
+In this example, the KVM is connected to a Flint 3 (GL-BE9300) router on the `192.168.8.0/24` subnet, and we use a laptop as the controlling device.
+
+Before you begin, ensure your KVM and laptop are connected to the same Tailscale network.
+
+1. Log in to your KVM console and go to **Apps Center** -> **Tailscale**. Select the **Run** checkbox next to **Subnet Routes**.
+
+    ![subnet 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-1.png){class="glboxshadow"}
+
+    Check that the displayed subnet matches the local network you want to access (`192.168.8.0/24` in this example).
+
+2. Open the [Tailscale admin console](https://login.tailscale.com/admin/machines) and locate your KVM in the machine list. 
+
+    ![subnet 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-2.png){class="glboxshadow"}
+
+    Click the three-dot icon on the right and select **Edit subnet routes**.
+
+    ![subnet 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-3.png){class="glboxshadow"}
+
+    Select the subnet you want to access, then click **Save** to approve it.
+
+    ![subnet 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-4.png){class="glboxshadow"}
+
+    Once the changes are applied, the **Subnets** label below the **glkvm** device name will turn blue.
+
+    ![subnet 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-5.png){class="glboxshadow"}
+
+3. On your laptop, open a web browser and visit `http://192.168.8.1`. If the Flint 3 web Admin Panel loads, you have successfully accessed the router through the KVM's subnet route.
+
+    To access other devices on the advertised subnet, use their local IP addresses and the appropriate service ports. The target devices must allow access to those services.
+
+    ![subnet 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-6.png){class="glboxshadow"}
+
 ---
 
 Still have questions? Visit our [Community Forum](https://forum.gl-inet.com){target="_blank"} or [Contact us](https://www.gl-inet.com/contacts/){target="_blank"}.
