@@ -153,7 +153,7 @@ Wake-on-LAN(WOL)은 제어 대상 장치의 전원을 원격으로 켜거나 저
 
 Comet Pro의 터미널에 액세스하여 고급 설정을 수행할 수 있습니다. **Access**를 클릭하세요.
 
-![toolbox-terminal1](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/toolbox_terminal.png){class="glboxshadow"}
+![도구 상자의 터미널 액세스 버튼](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/toolbox_terminal.png){class="glboxshadow"}
 
 GLKVM 터미널로 이동합니다.
 
