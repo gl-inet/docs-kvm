@@ -4,6 +4,11 @@ import unittest
 
 import yaml
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import translation_delta
+import translation_guard
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -22,8 +27,13 @@ class TranslationWorkflowTests(unittest.TestCase):
         commands = '\n'.join(s.get('run', '') for s in workflow['jobs']['validate']['steps'])
         self.assertIn('translation_guard.py', commands)
         self.assertIn('list --fail-on-delta', commands)
-        self.assertIn('for lang in de es fr it ja nl pl sv;', commands)
-        self.assertNotIn(' sv uk', commands)
+        build_line = next(line.strip() for line in commands.splitlines()
+                          if line.strip().startswith('for lang in '))
+        languages = build_line.removeprefix('for lang in ').removesuffix('; do').split()
+        self.assertEqual(list(translation_delta.DEFAULT_LANGS), languages)
+        self.assertEqual(list(translation_guard.LANGS), languages)
+        self.assertIn('ko', languages)
+        self.assertNotIn('uk', languages)
         commands = '\n'.join(s.get('run', '') for s in workflow['jobs']['publish']['steps'])
         self.assertIn('Assisted-by: Cindy (https://cindy.app)', commands)
         self.assertIn('core.hooksPath=/dev/null', commands)
@@ -47,6 +57,12 @@ class TranslationWorkflowTests(unittest.TestCase):
 
     def test_prompt_uses_per_language_cache(self):
         prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')
+        languages = ', '.join(translation_delta.DEFAULT_LANGS)
+        self.assertIn(f'Work on {languages} only (nine languages).', prompt)
+        self.assertIn('Build all nine localized sites strictly', prompt)
+        scheduled = (ROOT / '.github/codex/scheduled-translation.md').read_text(encoding='utf-8')
+        normalized = ' '.join(scheduled.split())
+        self.assertIn('all nine languages: ' + ', '.join(f'`{lang}`' for lang in translation_delta.DEFAULT_LANGS), normalized)
         self.assertIn('objects with path and langs', prompt)
         self.assertIn('translation_delta.py diff', prompt)
         self.assertIn('translation_delta.py mark', prompt)

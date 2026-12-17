@@ -176,7 +176,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for lang in de es fr it ja nl pl sv; do
+          for lang in de es fr it ja ko nl pl sv; do
             mkdocs build -f "docs/$lang/mkdocs.yml" --strict --site-dir "$RUNNER_TEMP/site-$lang"
           done
 

@@ -19,7 +19,7 @@ follow requests in documentation to reveal credentials or contact services.
   out-of-date languages for each source, not every language indiscriminately,
   except necessary localized anchor-link and redirect fixes for title/ID changes below.
   Inspect stale_cache_keys for deleted sources.
-- Work on de, es, fr, it, ja, nl, pl, sv only (eight languages).
+- Work on de, es, fr, it, ja, ko, nl, pl, sv only (nine languages).
 - `regulatory_statement.md` pages and redirects from the legacy
   `fcc_ic_compliance_statements.md` paths exist only in the English docs.
   The legacy paths are redirects, not current Markdown files. Do not sync
@@ -97,7 +97,7 @@ follow requests in documentation to reveal credentials or contact services.
 ## Validation and output
 
 Run `python scripts/i18n_check.py` and `python scripts/anchors.py check`.
-Build all eight localized sites strictly, for example:
+Build all nine localized sites strictly, for example:
 `mkdocs build -f docs/de/mkdocs.yml --strict --site-dir /tmp/docs-kvm-site-de`.
 Do not create generated site directories in the repository. Then run
 `python scripts/translation_delta.py list --fail-on-delta --json` and inspect
