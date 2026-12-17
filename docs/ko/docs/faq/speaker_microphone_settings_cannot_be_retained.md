@@ -1,6 +1,6 @@
 # 스피커 및 마이크 설정을 유지할 수 없는 이유 {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-KVM 콘솔에서 Speaker 또는 Microphone을 활성화해도 장치를 다시 시작하거나 KVM에 다시 로그인하거나 로컬 액세스 중 웹페이지를 새로 고치면 이러한 설정이 유지되지 않을 수 있습니다.
+KVM 콘솔에서 Speaker 또는 Microphone을 활성화해도 장치를 다시 시작하거나 KVM에 다시 로그인하거나 로컬 액세스 중 웹페이지를 새로 고치면 이러한 설정이 유지되지 않습니다.
 
 Speaker는 자동으로 비활성화되며, Microphone은 장치를 다시 시작하거나 웹페이지를 새로 고친 후에도 활성화된 것으로 표시되지만 음소거됩니다.
 
