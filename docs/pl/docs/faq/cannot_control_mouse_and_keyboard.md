@@ -25,7 +25,7 @@ Jeśli mimo prawidłowego podłączenia wszystkich przewodów nie możesz sterow
 
 3. Zmień tryb myszy na Relative.
 
-    Zaloguj się do KVM, przejdź do Settings -> Mouse Mode, wybierz Relative i sprawdź, czy problem ustąpił.
+    Zaloguj się do KVM, przejdź do **Session** -> **Mouse** (na Comet Q, **Settings** -> **Audio&Keyboard&Mouse**), ustaw **Mouse Mode** na **Relative** i sprawdź, czy problem ustąpił.
 
     ![Tryb myszy](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ Jeśli mimo prawidłowego podłączenia wszystkich przewodów nie możesz sterow
 
 5. Zmień tożsamość urządzenia.
 
-    Zaloguj się do KVM, przejdź do Settings -> System -> Device Identity i zmień tożsamość, pod jaką urządzenie docelowe rozpoznaje KVM.
+    Zaloguj się do KVM, przejdź do **Settings** -> **USB Devices** -> **Device Identity** (na Comet Q, **Settings** -> **System** -> **Device Identity**) i zmień tożsamość, pod jaką urządzenie docelowe rozpoznaje KVM.
 
     ![Zmiana tożsamości urządzenia](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

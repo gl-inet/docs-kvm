@@ -2,8 +2,6 @@
 
 Die cloudbasierte Gerätefreigabe ist eine Premiumfunktion. Damit können Sie anderen Benutzern Fernzugriff auf Ihre KVM-Geräte gewähren und deren Berechtigungen aus der Ferne verwalten.
 
-**Hinweis:** Aktualisieren Sie die KVM-Firmware auf Version 1.7, bevor Sie diese Funktion verwenden.
-
 Gehen Sie wie folgt vor, um ein KVM-Gerät freizugeben.
 
 1. Binden Sie Ihr KVM-Gerät an die Cloud. Einzelheiten finden Sie unter [KVM an die Cloud binden](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud).

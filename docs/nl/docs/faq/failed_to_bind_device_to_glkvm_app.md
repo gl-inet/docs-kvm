@@ -43,7 +43,7 @@ Klik hieronder op de foutmelding voor de bijbehorende oplossingen.
     2. Start uw KVM-apparaat opnieuw op, wacht 2 minuten en probeer het apparaat opnieuw te koppelen.
     3. Controleer of de cloudservice is ingeschakeld.
 
-        De cloudservice is standaard ingeschakeld. Als u deze eerder handmatig hebt uitgeschakeld, mislukt het opnieuw koppelen van het apparaat aan de GLKVM-app. Open uw KVM-apparaat lokaal via de domeinnaam of het IP-adres om de cloudservice weer in te schakelen.
+        Als u de cloudservice hebt uitgeschakeld, kunt u het apparaat niet opnieuw koppelen via de GLKVM-app. Open uw KVM-apparaat lokaal via de domeinnaam of het IP-adres om de cloudservice weer in te schakelen.
 
     4. Volg de onderstaande stappen om het netwerk te controleren met de opdracht **Ping**.
        

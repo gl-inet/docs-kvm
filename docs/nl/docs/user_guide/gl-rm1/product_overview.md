@@ -25,8 +25,8 @@ Op het zijpaneel van de Comet bevindt zich een knop.
 
 | Functie                    | Bediening                                | Ledstatus                             |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| U-Boot-flashmodus starten  | Houd de knop bij ingeschakeld apparaat <br>langer dan **3s** ingedrukt en laat deze dan los | Tijdens het indrukken: blauw knipperend <br>U-Boot-modus gestart: blauw, brandt continu |
-| Reset                      | Houd de knop bij ingeschakeld apparaat <br>**8–20s** ingedrukt en laat deze dan los        | 1-8s ingedrukt: knippert langzaam <br>8-20s ingedrukt: knippert snel |
+| U-Boot-flashmodus starten  | Houd de knop ingedrukt terwijl u het apparaat inschakelt. <br>Laat de knop los nadat de blauwe led **5 keer** heeft geknipperd. | Tijdens het indrukken: blauw knipperend <br>U-Boot-modus gestart: blauw, brandt continu |
+| Reset                      | Houd de knop bij ingeschakeld apparaat <br>**8–20s** ingedrukt en laat deze dan los. | 1-8s ingedrukt: knippert langzaam <br>8-20s ingedrukt: knippert snel |
 
 ## Inhoud van de verpakking {#package-contents}
 

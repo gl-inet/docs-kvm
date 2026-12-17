@@ -41,7 +41,7 @@
 
 ### Windows {#windows}
 
-1. GL-RMQ1 デバイスの U-Boot ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします（**DOWNLOAD FOR USB OTG** を選択してください）。
+1. GL-RMQ1 デバイスの USB OTG ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします。
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 
@@ -93,7 +93,7 @@
 
 1. [rustup](https://rustup.rs/) 経由で Rust ツールチェーンをインストールします
 
-2. GL-RMQ1 デバイスの U-Boot ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします（**DOWNLOAD FOR USB OTG** を選択してください）。
+2. GL-RMQ1 デバイスの USB OTG ファームウェアを[こちら](https://dl.gl-inet.com/kvm/rmq1/stable)からコンピューターにダウンロードします。
 
       ![rmq1](https://static.gl-inet.com/docs/kvm/tutorials/how_to_unbrick_kvm_via_usb_otg/rmq1-usbotg.png){class="glboxshadow"}
 

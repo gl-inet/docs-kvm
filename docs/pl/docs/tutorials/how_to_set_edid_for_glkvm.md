@@ -10,9 +10,9 @@ Ustawienia EDID w GL.iNet KVM służą do automatycznego dopasowania optymalnych
 
 ## Gotowe ustawienia EDID {#preset-edid}
 
-W konsoli GL.iNet KVM przejdź do **Settings** -> **Video** -> **EDID**. Dostępne są tam gotowe ustawienia EDID.
+W konsoli GL.iNet KVM przejdź do **Session** -> **Video** -> **EDID** (na Comet Q, **Settings** -> **Video** -> **EDID**). Dostępne są tam gotowe ustawienia EDID.
 
-![Gotowe ustawienia EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![Gotowe ustawienia EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **Domyślne EDID w GL.iNet KVM jest odpowiednie w większości zastosowań i zwykle nie wymaga zmiany**.
 
@@ -28,14 +28,14 @@ Jeśli nie możesz znaleźć odpowiedniego kodu EDID, skorzystaj z [tego repozyt
 
 1. Znajdź odpowiednie EDID [tutaj](https://github.com/linuxhw/EDID){target="_blank"} i skopiuj je.
 
-2. Zaloguj się do konsoli GL.iNet KVM i przejdź do **Settings** -> **EDID**. Przełącz na tryb **Customize**, wklej parametry do pola i kliknij **Set Custom**, aby zastosować ustawienia.
+2. Zaloguj się do konsoli GL.iNet KVM i przejdź do **Session** -> **Video** -> **EDID** (na Comet Q, **Settings** -> **Video** -> **EDID**). Przełącz na tryb **Customize**, wklej parametry do pola i kliknij **Set Custom**, aby zastosować ustawienia.
 
     ![Własne EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! Note "Uwaga"
 
-    1. Rozdzielczość nie może przekraczać 2560×1440@60Hz. Na przykład rozdzielczość 2560×1600@60Hz nie jest obsługiwana.
-    2. Maksymalna obsługiwana częstotliwość odświeżania wynosi 60Hz. Dla rozdzielczości powyżej 1920x1080 zalecana jest liczba klatek 60FPS lub niższa.
+    1. Rozdzielczość nie może przekraczać 3840×2160@30Hz.
+    2. Maksymalna obsługiwana częstotliwość odświeżania wynosi 120Hz przy rozdzielczości 1920×1080. Aby użyć tego trybu, ręcznie ustaw częstotliwość odświeżania na 120Hz w sterowanym systemie. Dla rozdzielczości powyżej 1920×1080 zalecana jest liczba klatek 60 FPS lub niższa.
     3. Unikaj rozdzielczości z przeplotem, ponieważ mogą powodować nieprawidłowe wyświetlanie obrazu.
     4. Wprowadzone EDID nie może zawierać więcej niż dwóch bloków danych.
     5. Wymagana jest podstawowa obsługa dźwięku. W przeciwnym razie na sterowanym urządzeniu może nie być możliwości wyboru karty dźwiękowej, co spowoduje brak dźwięku.

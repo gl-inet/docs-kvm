@@ -4,7 +4,7 @@ Als u na het aansluiten van de KVM en het bestuurde apparaat geen geluid van het
 
 1. Controleer of Speaker is ingeschakeld in de KVM-console.
 
-    Ga in de KVM-console naar **Settings** -> **Remote Device Settings** -> **Speaker** en controleer of de luidspreker is ingeschakeld. Controleer ook of het pictogram rechtsonder oplicht (wat aangeeft dat de luidspreker actief is).
+    Ga in de KVM-console naar **Session** -> **Audio & Camera** (op Comet, **Session** -> **Audio**, op Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) en schakel **Speaker** in. Controleer of het luidsprekerpictogram rechtsonder oplicht.
 
     ![Luidspreker](https://static.gl-inet.com/docs/kvm/faq/cannot_hear_audio/speaker.png){class="glboxshadow"}
 

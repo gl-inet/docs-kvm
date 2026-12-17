@@ -1,6 +1,6 @@
 # Dlaczego ustawienia głośnika i mikrofonu nie są zachowywane {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-Po włączeniu Speaker lub Microphone w konsoli KVM (w Settings -> Remote Device Settings) możesz zauważyć, że ustawienia te nie są zachowywane po ponownym uruchomieniu, ponownym zalogowaniu do KVM lub odświeżeniu strony podczas dostępu lokalnego.
+Po włączeniu Speaker lub Microphone w konsoli KVM możesz zauważyć, że ustawienia te nie są zachowywane po ponownym uruchomieniu, ponownym zalogowaniu do KVM lub odświeżeniu strony podczas dostępu lokalnego.
 
 Speaker zostanie automatycznie wyłączony, a Microphone, choć po restarcie lub odświeżeniu strony nadal może być oznaczony jako włączony, będzie wyciszony.
 
@@ -10,7 +10,7 @@ Wynika to z zasad bezpieczeństwa przeglądarki: Speaker i Microphone są domyś
 
 Przy pierwszym włączeniu Microphone wymagane jest udzielenie uprawnienia, jak pokazano poniżej.
 
-![Uprawnienia w przeglądarce](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![Uprawnienia w przeglądarce](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

@@ -25,7 +25,7 @@
 
 3. マウス モードを相対モードに切り替えます。
 
-    KVM にログインし、[設定] -> [マウス モード] に移動し、[相対] に切り替えて、問題が解決できるかどうかを確認します。
+    KVM にログインし、**Session** -> **Mouse**（Comet Q では **Settings** -> **Audio&Keyboard&Mouse**）に移動し、**Mouse Mode** を **Relative** に切り替えて、問題が解決できるかどうかを確認します。
 
     ![mouse mode](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@
 
 5. デバイス ID を変更します。
 
-    KVM にログインし、[設定] -> [システム] -> [デバイス ID] に移動し、被制御デバイスによって認識される KVM の ID を変更します。
+    KVM にログインし、**Settings** -> **USB Devices** -> **Device Identity**（Comet Q では **Settings** -> **System** -> **Device Identity**）に移動し、被制御デバイスによって認識される KVM の ID を変更します。
 
     ![change device identity](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

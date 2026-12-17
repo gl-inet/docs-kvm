@@ -43,7 +43,7 @@ Kliknij poniższy komunikat o błędzie, aby wyświetlić odpowiednie rozwiązan
     2. Uruchom ponownie urządzenie KVM, poczekaj 2 minuty i spróbuj powiązać je ponownie.
     3. Upewnij się, że usługa chmurowa jest włączona.
 
-        Usługa chmurowa jest domyślnie włączona, ale jeśli wcześniej wyłączono ją ręcznie, ponowne powiązanie urządzenia z aplikacją GLKVM nie powiedzie się. Uzyskaj lokalny dostęp do urządzenia KVM za pomocą nazwy domeny lub adresu IP, aby ponownie włączyć usługę chmurową.
+        Jeśli wcześniej wyłączono usługę chmurową, nie możesz ponownie powiązać urządzenia za pomocą aplikacji GLKVM. Uzyskaj lokalny dostęp do urządzenia KVM za pomocą nazwy domeny lub adresu IP, aby ponownie włączyć usługę chmurową.
 
     4. Wykonaj poniższe czynności, aby sprawdzić połączenie sieciowe poleceniem **Ping**.
 

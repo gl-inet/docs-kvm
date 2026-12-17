@@ -8,9 +8,9 @@ Si le pointeur local (sur l’appareil de contrôle) et le pointeur distant (sur
 
     Vous pouvez également masquer le pointeur local pour afficher uniquement le pointeur distant sur l’écran de contrôle et éviter les problèmes d’alignement.
 
-    Dans la console du KVM, accédez à **Settings** -> **Remote Device Settings** -> **Show Local Cursor** et désactivez cette option.
+    Dans la console du KVM, accédez à **Session** -> **Mouse** (sur Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) et désactivez **Show Local Cursor**.
 
-    ![Masquage du curseur local](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.jpg){class="glboxshadow"}
+    ![Masquage du curseur local](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 
 2. Si les pointeurs ne se superposent pas même lorsque la souris est immobile et que votre KVM est un Comet Q (GL-RMQ1), sélectionnez de nouveau le type d’appareil dans la console du KVM. Si le problème persiste, passez à l’étape suivante.
 

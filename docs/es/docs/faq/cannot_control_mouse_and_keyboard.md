@@ -25,7 +25,7 @@ Si no puede controlar el ratón y el teclado del dispositivo controlado mediante
 
 3. Cambie el modo de ratón a Relative.
 
-    Inicie sesión en el KVM, vaya a Settings -> Mouse Mode, seleccione Relative y compruebe si se resuelve el problema.
+    Inicie sesión en el KVM, vaya a **Session** -> **Mouse** (en Comet Q, **Settings** -> **Audio&Keyboard&Mouse**), seleccione **Relative** en **Mouse Mode** y compruebe si se resuelve el problema.
 
     ![Modo de ratón](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@ Si no puede controlar el ratón y el teclado del dispositivo controlado mediante
 
 5. Cambie la identidad del dispositivo.
 
-    Inicie sesión en el KVM, vaya a Settings -> System -> Device Identity y cambie la identidad con la que el dispositivo controlado reconoce al KVM.
+    Inicie sesión en el KVM, vaya a **Settings** -> **USB Devices** -> **Device Identity** (en Comet Q, **Settings** -> **System** -> **Device Identity**) y cambie la identidad con la que el dispositivo controlado reconoce al KVM.
 
     ![Cambiar la identidad del dispositivo](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

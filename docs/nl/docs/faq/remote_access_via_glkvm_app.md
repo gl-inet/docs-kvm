@@ -18,7 +18,7 @@ Volg de onderstaande stappen om uw KVM en het bestuurde apparaat op afstand te o
 
 ## Uw KVM koppelen {#bind-your-kvm}
 
-Na het aanmelden wordt de volgende pagina weergegeven. Klik op **Add Device**.
+Na het aanmelden wordt de volgende pagina weergegeven. Selecteer **Remote Access** en klik op **Add Device**.
 
 U kunt uw KVM op drie manieren koppelen: Auto Discover, S/N Code en Dynamic Binding Code.
 

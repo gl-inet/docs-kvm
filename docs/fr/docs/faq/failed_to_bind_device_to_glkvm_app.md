@@ -43,7 +43,7 @@ Cliquez sur le message d’erreur ci-dessous pour consulter les solutions corres
     2. Redémarrez le KVM, patientez 2 minutes, puis réessayez l’association.
     3. Vérifiez que le service cloud est activé.
 
-        Le service cloud est activé par défaut. Si vous l’avez désactivé manuellement, la nouvelle association à GLKVM échoue. Accédez localement au KVM avec son nom de domaine ou son adresse IP pour réactiver le service.
+        Si vous avez désactivé le service cloud, vous ne pourrez pas réassocier votre appareil via l’application GLKVM. Accédez localement au KVM avec son nom de domaine ou son adresse IP pour réactiver le service.
 
     4. Suivez les étapes ci-dessous pour vérifier le réseau avec la commande **Ping**.
 

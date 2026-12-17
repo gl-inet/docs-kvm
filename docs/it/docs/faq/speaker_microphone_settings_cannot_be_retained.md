@@ -1,6 +1,6 @@
 # Perché le impostazioni di altoparlante e microfono non vengono mantenute {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-Se attivi Speaker o Microphone nella console del KVM, da Settings -> Remote Device Settings, potresti notare che queste impostazioni non vengono mantenute dopo un riavvio, un nuovo accesso al KVM o un aggiornamento della pagina web durante l'accesso locale.
+Se attivi Speaker o Microphone nella console del KVM, potresti notare che queste impostazioni non vengono mantenute dopo un riavvio, un nuovo accesso al KVM o un aggiornamento della pagina web durante l'accesso locale.
 
 Speaker viene disattivato automaticamente. Microphone, pur risultando ancora attivo dopo il riavvio del dispositivo o l'aggiornamento della pagina, viene silenziato.
 
@@ -10,7 +10,7 @@ Questo comportamento dipende dai criteri di sicurezza del browser: Speaker e Mic
 
 La prima volta che attivi Microphone, è richiesta un'autorizzazione, come mostrato di seguito.
 
-![browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

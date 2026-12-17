@@ -1,6 +1,6 @@
 # Warum bleiben meine Lautsprecher- und Mikrofoneinstellungen nicht erhalten {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-Wenn Sie Speaker oder Microphone in der KVM-Konsole aktivieren (unter Settings -> Remote Device Settings), stellen Sie möglicherweise fest, dass diese Einstellungen nach einem Neustart, einer erneuten Anmeldung am KVM oder dem Aktualisieren der Webseite (bei lokalem Zugriff) nicht erhalten bleiben.
+Wenn Sie Speaker oder Microphone in der KVM-Konsole aktivieren, stellen Sie möglicherweise fest, dass diese Einstellungen nach einem Neustart, einer erneuten Anmeldung am KVM oder dem Aktualisieren der Webseite (bei lokalem Zugriff) nicht erhalten bleiben.
 
 Stattdessen wird Speaker automatisch deaktiviert. Microphone wird nach einem Neustart des Geräts oder dem Aktualisieren der Webseite zwar weiterhin als aktiviert angezeigt, ist jedoch stummgeschaltet.
 
@@ -10,7 +10,7 @@ Der Grund sind Sicherheitsrichtlinien des Browsers: Speaker und Microphone werde
 
 Beim erstmaligen Aktivieren von Microphone ist eine Berechtigung erforderlich, wie unten gezeigt.
 
-![browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

@@ -2,7 +2,7 @@
 
 För GL.iNet KVM har **Mouse Mode** i konsolen två alternativ: **Absolute** och **Relative**. De två lägena skiljer sig avsevärt när det gäller musstyrningens beteende, användningsområden och användarupplevelse. Skillnaderna beskrivs nedan för att hjälpa dig att välja rätt läge utifrån dina behov.
 
-![Musläge](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.jpg){class="glboxshadow"}
+![Musläge](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.png){class="glboxshadow"}
 
 ## Absolut musläge {#absolute-mouse}
 
@@ -22,7 +22,7 @@ I det här läget är fjärrpekaren "instängd" i fjärrfönstret och kan inte r
 
 I relativt läge kan du justera **Relative Sensitivity**, som kan ställas in mellan 0,1 och 2,0.
 
-![Relativ känslighet](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.jpg){class="glboxshadow"}
+![Relativ känslighet](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.png){class="glboxshadow"}
 
 ## Viktiga skillnader {#key-differences}
 

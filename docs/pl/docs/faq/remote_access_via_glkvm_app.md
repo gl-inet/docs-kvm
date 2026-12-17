@@ -18,7 +18,7 @@ Wykonaj poniższe czynności, aby uzyskać zdalny dostęp do KVM i urządzenia d
 
 ## Powiązanie KVM {#bind-your-kvm}
 
-Po zalogowaniu strona będzie wyglądać jak poniżej. Kliknij **Add Device**.
+Po zalogowaniu strona będzie wyglądać jak poniżej. Wybierz **Remote Access** i kliknij **Add Device**.
 
 KVM można powiązać na trzy sposoby: Auto Discover, S/N Code i Dynamic Binding Code.
 

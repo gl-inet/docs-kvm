@@ -1,4 +1,4 @@
-# Jak przesyłać obraz z lokalnej kamery podczas spotkań zdalnych? {#how-can-i-use-camera-passthrough-for-remote-meetings}
+# Jak przesyłać obraz z lokalnej kamery podczas spotkań zdalnych? {#how-can-i-use-camera-forwarding-for-remote-meetings}
 
 **Uwaga**:
 

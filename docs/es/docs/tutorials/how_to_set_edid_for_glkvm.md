@@ -10,9 +10,9 @@ Los ajustes EDID del KVM GL.iNet permiten seleccionar automáticamente los pará
 
 ## EDID predefinidos {#preset-edid}
 
-En la consola KVM GL.iNet, vaya a **Settings** -> **Video** -> **EDID**. Encontrará varios EDID predefinidos.
+En la consola KVM GL.iNet, vaya a **Session** -> **Video** -> **EDID** (en Comet Q, **Settings** -> **Video** -> **EDID**). Encontrará varios EDID predefinidos.
 
-![EDID predefinidos](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![EDID predefinidos](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **El EDID predeterminado del KVM GL.iNet es adecuado para la mayoría de los casos y normalmente no necesita modificarse**.
 
@@ -28,14 +28,14 @@ Si no encuentra un código EDID adecuado, consulte [este enlace](https://github.
 
 1. Busque un EDID adecuado [aquí](https://github.com/linuxhw/EDID){target="_blank"} y cópielo.
 
-2. Inicie sesión en la consola KVM GL.iNet y vaya a **Settings** -> **EDID**. Cambie al modo **Customize**, pegue los parámetros en el cuadro de entrada y haga clic en **Set Custom** para aplicar los ajustes.
+2. Inicie sesión en la consola KVM GL.iNet y vaya a **Session** -> **Video** -> **EDID** (en Comet Q, **Settings** -> **Video** -> **EDID**). Cambie al modo **Customize**, pegue los parámetros en el cuadro de entrada y haga clic en **Set Custom** para aplicar los ajustes.
 
     ![Personalizar el EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! Note "Nota"
 
-    1. La resolución no debe superar 2560×1440@60Hz. Por ejemplo, 2560×1600@60Hz no es compatible.
-    2. La frecuencia de actualización máxima es de 60Hz. Para resoluciones superiores a 1920x1080, se recomienda una velocidad de 60FPS o inferior.
+    1. La resolución no debe superar 3840×2160@30Hz.
+    2. La frecuencia de actualización máxima es de 120Hz a 1920×1080. Para usar este modo, ajuste manualmente la frecuencia de actualización a 120Hz en el sistema controlado. Para resoluciones superiores a 1920×1080, se recomienda una velocidad de 60 FPS o inferior.
     3. Evite incluir resoluciones entrelazadas, ya que provocarían una visualización incorrecta.
     4. El EDID introducido no debe contener más de dos bloques de código.
     5. Es necesario admitir audio básico. De lo contrario, puede que no sea posible seleccionar la tarjeta de sonido en el dispositivo controlado y no se escuche audio.

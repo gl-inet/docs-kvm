@@ -25,8 +25,8 @@ Un bouton se trouve sur le côté de Comet.
 
 | Fonction | Manipulation | État du voyant LED |
 | :------------------------- | :--------------------------------------- | :------------------------------------ |
-| Accéder au mode de flashage U-Boot | Lorsque l’appareil est allumé, maintenez <br>le bouton enfoncé pendant plus de **3s**, puis relâchez-le | Pendant l’appui : bleu clignotant <br>Mode U-Boot activé : bleu fixe |
-| Réinitialiser | Lorsque l’appareil est allumé, maintenez <br>le bouton enfoncé pendant **8–20s**, puis relâchez-le | Appui de 1-8s : clignotement lent <br>Appui de 8-20s : clignotement rapide |
+| Accéder au mode de flashage U-Boot | Maintenez le bouton enfoncé à la mise sous tension de l’appareil. <br>Relâchez-le après **5 clignotements** de la LED bleue. | Pendant l’appui : bleu clignotant <br>Mode U-Boot activé : bleu fixe |
+| Réinitialiser | Lorsque l’appareil est allumé, maintenez <br>le bouton enfoncé pendant **8–20s**, puis relâchez-le. | Appui de 1-8s : clignotement lent <br>Appui de 8-20s : clignotement rapide |
 
 ## Contenu du colis {#package-contents}
 

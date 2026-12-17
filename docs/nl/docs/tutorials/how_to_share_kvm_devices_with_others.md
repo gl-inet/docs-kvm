@@ -2,8 +2,6 @@
 
 Apparaten delen via de cloud is een premiumfunctie waarmee u andere gebruikers externe toegang tot uw KVM-apparaten kunt geven en hun toegangsrechten op afstand kunt beheren.
 
-**Opmerking:** Voer een upgrade uit van de firmware van uw KVM naar versie 1.7 voordat u deze functie gebruikt.
-
 Volg de onderstaande stappen om een KVM-apparaat met anderen te delen.
 
 1. Koppel uw KVM-apparaat aan de cloud. Zie [Uw KVM aan de cloud koppelen](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud) voor meer informatie.

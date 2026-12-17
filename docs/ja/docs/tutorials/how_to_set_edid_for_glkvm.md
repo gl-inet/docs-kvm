@@ -10,9 +10,9 @@ GL.iNet KVM の EDID 設定は、ディスプレイの最適なパラメータ�
 
 ## プリセット EDID {#preset-edid}
 
-GL.iNet KVM コンソールで、**Settings** -> **Video** -> **EDID** に移動します。いくつかのプリセット EDID 設定があります。
+GL.iNet KVM コンソールで、**Session** -> **Video** -> **EDID**（Comet Q では **Settings** -> **Video** -> **EDID**）に移動します。いくつかのプリセット EDID 設定があります。
 
-![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **デフォルトの EDID または GL.iNet KVM はすでにほとんどのシナリオに適しており、通常は変更する必要はありません**。
 
@@ -28,14 +28,14 @@ UEFI/BIOS の構成や解像度/リフレッシュ レートのカスタマイ�
 
 1. 適切な EDID [こちら ](https://github.com/linuxhw/EDID){target="_blank"} を見つけてコピーします。
 
-2. GL.iNet KVM コンソールにログインし、**Settings** -> **EDID** に移動します。 **Customize** モードに切り替え、パラメータを入力ボックスに貼り付け、**Set Custom** をクリックして設定を適用します。
+2. GL.iNet KVM コンソールにログインし、**Session** -> **Video** -> **EDID**（Comet Q では **Settings** -> **Video** -> **EDID**）に移動します。 **Customize** モードに切り替え、パラメータを入力ボックスに貼り付け、**Set Custom** をクリックして設定を適用します。
 
     ![edid customize](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! note
 
-    1. 解像度は 2560×1440@60Hz を超えてはなりません。たとえば、2560×1600@60Hz の解像度はサポートされていません。
-    2. サポートされる最大リフレッシュ レートは 60Hz です。 1920x1080 を超える解像度の場合は、60FPS 以下のフレーム レートが推奨されます。
+    1. 解像度は 3840×2160@30Hz を超えてはなりません。
+    2. サポートされる最大リフレッシュ レートは 1920×1080 で 120Hz です。このモードを使用するには、被制御デバイスのリフレッシュレートを手動で 120Hz に設定します。1920×1080 を超える解像度の場合は、60 FPS 以下のフレーム レートが推奨されます。
     3. インターレース解像度を含めないでください。そうしないと、画像が異常に表示されます。
     4. 入力 EDID コード ブロックは 2 を超えてはなりません。
     5. 基本的なオーディオ サポートが必要です。そうしないと、被制御デバイスでサウンド カードが選択できなくなり、音が出なくなる可能性があります。

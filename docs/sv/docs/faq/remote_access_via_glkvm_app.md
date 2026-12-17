@@ -18,7 +18,7 @@ Följ stegen nedan för att komma åt KVM-enheten och den styrda enheten på dis
 
 ## Koppla din KVM {#bind-your-kvm}
 
-När du har loggat in visas sidan nedan. Klicka på **Add Device**.
+När du har loggat in visas sidan nedan. Välj **Remote Access** och klicka på **Add Device**.
 
 Det finns tre sätt att koppla din KVM: Auto Discover, S/N Code och Dynamic Binding Code.
 

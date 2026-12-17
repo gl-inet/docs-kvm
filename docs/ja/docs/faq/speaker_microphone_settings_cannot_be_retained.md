@@ -1,6 +1,6 @@
 # スピーカーとマイクの設定を維持できないのはなぜですか {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-KVM コンソール ([設定] -> [リモート デバイス設定]) でスピーカーまたはマイクを有効にすると、再起動したり、KVM に再ログインしたり、Web ページを更新したり（ローカル アクセスで）したときに、これらの設定が保持されないことに気づくかもしれません。
+KVM コンソールでスピーカーまたはマイクを有効にすると、再起動したり、KVM に再ログインしたり、Web ページを更新したり（ローカル アクセスで）したときに、これらの設定が保持されないことに気づくかもしれません。
 
 代わりに、スピーカーは自動的に無効になり、マイクは、デバイスを再起動するか Web ページを更新した後も有効として表示されますが、ミュートになります。
 
@@ -10,7 +10,7 @@ KVM コンソール ([設定] -> [リモート デバイス設定]) でスピー
 
 以下に示すように、初めてマイクを有効にする場合は認証が必要です。
 
-![browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![browser](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

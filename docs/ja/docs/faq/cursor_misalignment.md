@@ -8,9 +8,9 @@
 
     さらに、ローカル カーソルを非表示にして、コントロール画面にリモート カーソルのみが表示されるようにして、カーソルの位置ずれの問題を防ぐことができます。
 
-    KVM コンソールで、**Settings** -> **Remote Device Settings** -> **Show Local Cursor** に移動して無効にします。
+    KVM コンソールで、**Session** -> **Mouse**（Comet Q では **Settings** -> **Audio&Keyboard&Mouse**）に移動し、**Show Local Cursor** を無効にします。
 
-    ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.jpg){class="glboxshadow"}
+    ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 
 2. マウスを動かしていないときもカーソルの位置が合わず、KVMがComet Q（GL-RMQ1）の場合は、KVMコンソールでデバイスタイプを選び直してください。問題が解決しない場合は、次の手順に進んでください。
 

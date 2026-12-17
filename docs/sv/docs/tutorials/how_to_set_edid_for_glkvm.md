@@ -10,9 +10,9 @@ EDID-inställningarna i GL.iNet KVM är utformade för att automatiskt matcha sk
 
 ## Förinställt EDID {#preset-edid}
 
-Gå till **Settings** -> **Video** -> **EDID** i GL.iNet KVM-konsolen. Där finns några förinställda EDID-inställningar.
+Gå till **Session** -> **Video** -> **EDID** (på Comet Q, **Settings** -> **Video** -> **EDID**) i GL.iNet KVM-konsolen. Där finns några förinställda EDID-inställningar.
 
-![Förinställt EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.jpg){class="glboxshadow"}
+![Förinställt EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
 **Standard-EDID för GL.iNet KVM passar redan de flesta scenarier och behöver normalt inte ändras**.
 
@@ -28,14 +28,14 @@ Om du inte hittar någon lämplig EDID-kod kan du använda [den här länken](ht
 
 1. Leta upp ett lämpligt EDID [här](https://github.com/linuxhw/EDID){target="_blank"} och kopiera det.
 
-2. Logga in på GL.iNet KVM-konsolen och gå till **Settings** -> **EDID**. Växla till läget **Customize**, klistra in parametrarna i inmatningsrutan och klicka på **Set Custom** för att tillämpa inställningarna.
+2. Logga in på GL.iNet KVM-konsolen och gå till **Session** -> **Video** -> **EDID** (på Comet Q, **Settings** -> **Video** -> **EDID**). Växla till läget **Customize**, klistra in parametrarna i inmatningsrutan och klicka på **Set Custom** för att tillämpa inställningarna.
 
     ![Anpassat EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 
 !!! Note "Obs!"
 
-    1. Upplösningen får inte överstiga 2560×1440@60Hz. En upplösning på 2560×1600@60Hz stöds till exempel inte.
-    2. Den högsta uppdateringsfrekvensen som stöds är 60 Hz. För upplösningar högre än 1920x1080 rekommenderas en bildfrekvens på 60FPS eller lägre.
+    1. Upplösningen får inte överstiga 3840×2160@30Hz.
+    2. Den högsta uppdateringsfrekvensen som stöds är 120Hz vid 1920×1080. För att använda det här läget ställer du manuellt in uppdateringsfrekvensen på 120Hz på den styrda enheten. För upplösningar högre än 1920×1080 rekommenderas en bildfrekvens på 60 FPS eller lägre.
     3. Undvik att inkludera sammanflätade (interlaced) upplösningar, eftersom bilden annars visas felaktigt.
     4. Den inmatade EDID-koden får inte innehålla fler än två block.
     5. Grundläggande ljudstöd krävs. Annars kanske ljudkortet inte går att välja på den styrda enheten, vilket leder till att inget ljud hörs.

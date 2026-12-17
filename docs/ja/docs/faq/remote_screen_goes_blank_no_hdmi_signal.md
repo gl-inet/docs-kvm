@@ -8,7 +8,7 @@ KVM を通じて被制御デバイスにアクセスするときに、リモー�
 ![black screen](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>（黒い画面）</small>
 
-まず、これがビデオ送信に関連しているかどうかを確認します。 KVM にログインし、**Settings** -> **Video** -> **Transfer** に移動し、転送モードを **Direct** に設定します。
+まず、これがビデオ送信に関連しているかどうかを確認します。 KVM にログインし、**Session** -> **Video**（Comet Q では **Settings** -> **Video**）に移動し、**Transfer** を **Direct** に設定します。
 
 ![change transfer](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

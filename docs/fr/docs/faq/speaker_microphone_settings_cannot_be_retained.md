@@ -1,6 +1,6 @@
 # Pourquoi les réglages du haut-parleur et du microphone ne sont-ils pas conservés ? {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-Lorsque vous activez Speaker ou Microphone dans la console du KVM (Settings -> Remote Device Settings), ces paramètres peuvent ne pas être conservés après un redémarrage, une reconnexion ou une actualisation de la page en accès local.
+Lorsque vous activez Speaker ou Microphone dans la console du KVM, ces paramètres peuvent ne pas être conservés après un redémarrage, une reconnexion ou une actualisation de la page en accès local.
 
 Speaker est désactivé automatiquement. Microphone peut toujours apparaître activé après un redémarrage ou une actualisation, mais son son est coupé.
 
@@ -10,7 +10,7 @@ Les politiques de sécurité du navigateur imposent la désactivation ou la coup
 
 Une autorisation est requise lors de la première activation du microphone, comme illustré ci-dessous.
 
-![Navigateur](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![Navigateur](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

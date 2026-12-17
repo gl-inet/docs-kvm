@@ -43,7 +43,7 @@ Klicken Sie unten auf die jeweilige Fehlermeldung, um die passende Lösung anzuz
     2. Starten Sie Ihr KVM-Gerät neu, warten Sie 2 Minuten und versuchen Sie erneut, es zu binden.
     3. Stellen Sie sicher, dass der Cloud-Dienst aktiviert ist.
 
-        Der Cloud-Dienst ist standardmäßig aktiviert. Wenn Sie ihn jedoch zuvor manuell deaktiviert haben, schlägt das erneute Binden des Geräts an die GLKVM App fehl. Greifen Sie lokal per Domain oder IP-Adresse auf Ihr KVM-Gerät zu, um den Cloud-Dienst wieder zu aktivieren.
+        Wenn Sie den Cloud-Dienst deaktiviert haben, können Sie das Gerät nicht erneut über die GLKVM App binden. Greifen Sie lokal per Domain oder IP-Adresse auf Ihr KVM-Gerät zu, um den Cloud-Dienst wieder zu aktivieren.
 
     4. Führen Sie die folgenden Schritte aus, um das Netzwerk mit dem Befehl **Ping** zu prüfen.
 

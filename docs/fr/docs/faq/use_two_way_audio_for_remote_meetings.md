@@ -24,7 +24,7 @@ Suivez les étapes ci-dessous pour utiliser le microphone et le haut-parleur de 
 
     Réactivez ensuite votre microphone pour parler aux autres participants. Vous les entendez dans les haut-parleurs ou le casque de l’ordinateur de contrôle.
 
-    Si vous souhaitez également montrer l’image de votre caméra locale aux participants, consultez le [guide d’utilisation de la caméra locale](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Si vous souhaitez également montrer l’image de votre caméra locale aux participants, consultez le [guide de transmission de l’image de la caméra locale](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Dépannage {#troubleshooting}
 

@@ -2,8 +2,6 @@
 
 La condivisione dei dispositivi tramite cloud è una funzione premium che consente di concedere ad altri utenti l'accesso remoto ai dispositivi KVM e di gestirne da remoto le autorizzazioni.
 
-**Nota:** aggiorna il firmware del KVM alla versione 1.7 prima di usare questa funzione.
-
 Segui i passaggi indicati di seguito per condividere un dispositivo KVM con altre persone.
 
 1. Associa il dispositivo KVM al cloud. Consulta [Associare il KVM al cloud](../faq/remote_access_via_cloud.md#bind-your-kvm-to-the-cloud) per i dettagli.

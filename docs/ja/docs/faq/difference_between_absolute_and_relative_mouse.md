@@ -2,7 +2,7 @@
 
 GL.iNet KVM の場合、コンソールの **Mouse Mode** には、**Absolute** と **Relative** の 2 つのオプションがあります。これら 2 つのモードは、マウス コントロールの動作、適用可能なシナリオ、およびユーザー エクスペリエンスにおいて大きく異なります。実際のニーズに基づいて適切なモードを選択するのに役立つように、以下で詳しく説明します。
 
-![mouse mode](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.jpg){class="glboxshadow"}
+![mouse mode](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.png){class="glboxshadow"}
 
 ## Absolute マウス {#absolute-mouse}
 
@@ -22,7 +22,7 @@ GL.iNet KVM の場合、コンソールの **Mouse Mode** には、**Absolute** 
 
 相対モードでは、**Relative Sensitivity** を 0.1 ～ 2.0 の範囲で調整できます。
 
-![relative sensitivity](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.jpg){class="glboxshadow"}
+![relative sensitivity](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.png){class="glboxshadow"}
 
 ## 主な違い {#key-differences}
 

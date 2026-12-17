@@ -1,6 +1,6 @@
 # Varför sparas inte mina inställningar för högtalare och mikrofon? {#why-cant-i-keep-my-speaker-and-microphone-settings}
 
-Du kanske märker att om du aktiverar Speaker eller Microphone i KVM-konsolen (under Settings -> Remote Device Settings) behålls inte inställningarna när du startar om, loggar in på KVM-enheten igen eller uppdaterar webbsidan (vid lokal åtkomst).
+Du kanske märker att om du aktiverar Speaker eller Microphone i KVM-konsolen behålls inte inställningarna när du startar om, loggar in på KVM-enheten igen eller uppdaterar webbsidan (vid lokal åtkomst).
 
 I stället inaktiveras högtalaren automatiskt, och mikrofonen stängs av (ljudlös), även om den fortfarande visas som aktiverad efter att du har startat om enheten eller uppdaterat webbsidan.
 
@@ -10,7 +10,7 @@ Det beror på att högtalaren och mikrofonen, på grund av webbläsarens säkerh
 
 Första gången du aktiverar mikrofonen krävs ett godkännande, enligt bilden nedan.
 
-![Webbläsare](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.jpg){class="glboxshadow"}
+![Webbläsare](https://static.gl-inet.com/docs/kvm/faq/speaker_microphone_settings_cannot_be_retained/google-browser.png){class="glboxshadow"}
 
 ---
 

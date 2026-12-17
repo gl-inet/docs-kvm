@@ -2,7 +2,7 @@
 
 En la consola del KVM GL.iNet, **Mouse Mode** ofrece dos opciones: **Absolute** y **Relative**. Estos modos difieren en el comportamiento del ratón, los casos de uso y la experiencia de manejo. A continuación se explican para ayudarle a elegir el que mejor se adapte a sus necesidades.
 
-![Modo de ratón](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.jpg){class="glboxshadow"}
+![Modo de ratón](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/mouse_mode.png){class="glboxshadow"}
 
 ## Ratón absoluto {#absolute-mouse}
 
@@ -22,7 +22,7 @@ En este modo, el cursor remoto queda limitado a la ventana remota y no puede pas
 
 En el modo Relative puede ajustar **Relative Sensitivity**, con valores de 0.1 a 2.0.
 
-![Sensibilidad relativa](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.jpg){class="glboxshadow"}
+![Sensibilidad relativa](https://static.gl-inet.com/docs/kvm/faq/difference_between_absolute_and_relative_mouse/relative_sensitivity.png){class="glboxshadow"}
 
 ## Diferencias principales {#key-differences}
 

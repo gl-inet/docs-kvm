@@ -24,7 +24,7 @@ Segui questi passaggi per usare il microfono e l'altoparlante del dispositivo lo
 
     Riattiva quindi il microfono per parlare con gli altri partecipanti. Puoi ascoltarli tramite gli altoparlanti o le cuffie del computer di controllo.
 
-    Se vuoi condividere con i partecipanti anche il video della videocamera locale, consulta la [guida all'uso della videocamera locale](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Se vuoi condividere con i partecipanti anche il video della videocamera locale, consulta la [guida alla trasmissione del video della videocamera locale](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Risoluzione dei problemi {#troubleshooting}
 

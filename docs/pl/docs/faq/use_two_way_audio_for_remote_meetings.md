@@ -24,7 +24,7 @@ Poniższe kroki pokazują na przykładzie spotkania w Zoom, jak używać mikrofo
 
     Następnie wyłącz wyciszenie mikrofonu, aby rozmawiać z innymi uczestnikami. Usłyszysz ich przez głośniki lub słuchawki komputera sterującego.
 
-    Jeśli chcesz również udostępnić uczestnikom obraz z lokalnej kamery, zapoznaj się z [instrukcją przesyłania obrazu z kamery](../faq/use_camera_passthrough_for_remote_meetings.md).
+    Jeśli chcesz również udostępnić uczestnikom obraz z lokalnej kamery, zapoznaj się z [instrukcją przesyłania obrazu z kamery](../faq/use_camera_forwarding_for_remote_meetings.md).
 
 ## Rozwiązywanie problemów {#troubleshooting}
 

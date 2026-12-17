@@ -8,7 +8,7 @@ Jeśli podczas dostępu do urządzenia docelowego przez KVM ekran zdalny jest pu
 ![Czarny ekran](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(Czarny ekran)</small>
 
-Najpierw sprawdź, czy problem dotyczy transmisji obrazu. Zaloguj się do KVM, przejdź do **Settings** -> **Video** -> **Transfer** i ustaw tryb transmisji na **Direct**.
+Najpierw sprawdź, czy problem dotyczy transmisji obrazu. Zaloguj się do KVM, przejdź do **Session** -> **Video** (na Comet Q, **Settings** -> **Video**) i ustaw **Transfer** na **Direct**.
 
 ![Zmiana trybu transmisji](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 
