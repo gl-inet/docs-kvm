@@ -18,7 +18,7 @@ import time
 from dataclasses import dataclass, field
 from typing import Iterable
 
-DEFAULT_LANGS = ("de", "es", "fr", "it", "ja", "nl", "pl", "sv")
+DEFAULT_LANGS = ("de", "es", "fr", "it", "ja", "ko", "nl", "pl", "sv")
 DEFAULT_TEXT_EXTENSIONS = (".md", ".yml", ".yaml", ".html", ".css", ".js", ".svg", ".txt", ".json")
 DEFAULT_EXCLUDE_DIRS = {".git", "__pycache__", "site"}
 CACHE_FILE = DEFAULT_CACHE_FILE = ".translation-cache.json"

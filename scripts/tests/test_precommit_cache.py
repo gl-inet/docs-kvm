@@ -120,6 +120,19 @@ class PrecommitCacheTests(unittest.TestCase):
                     self.save_cache(self.record(source, target, english, after))
                     self.assertEqual([], self.errors())
 
+    def test_new_korean_translation_requires_its_own_staged_record(self):
+        target = "docs/ko/docs/page.md"
+        korean = "# 안내 {#page}\n\n원격 장치에 연결하세요.\n".encode("utf-8")
+        self.put(target, korean)
+        self.git("add", "--", target)
+        self.assertTrue(any(target in error for error in self.errors()))
+        record = self.record(self.source, target, self.english, korean)
+        self.cache[self.source]["targets"].update(record[self.source]["targets"])
+        self.save_cache(self.cache, stage=False)
+        self.assertTrue(any(target in error for error in self.errors()))
+        self.git("add", "--", self.cache_path)
+        self.assertEqual([], self.errors())
+
     def test_missing_and_invalid_per_language_hashes_block(self):
         self.stage_translation()
         valid = self.record(self.source, self.target, self.english, self.translated)

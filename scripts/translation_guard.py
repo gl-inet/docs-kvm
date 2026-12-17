@@ -13,7 +13,7 @@ import re
 import subprocess
 from pathlib import Path, PurePosixPath
 
-LANGS = ('de', 'es', 'fr', 'it', 'ja', 'nl', 'pl', 'sv')
+LANGS = ('de', 'es', 'fr', 'it', 'ja', 'ko', 'nl', 'pl', 'sv')
 ENGLISH_ONLY = {'regulatory_statement.md', 'fcc_ic_compliance_statements.md'}
 PROTECTED_IDS = {'safety-information', 'declaration-of-conformity'}
 HEADING = re.compile(r'^(#{1,6})\s+.*?\{#([^}]+)\}\s*$')
