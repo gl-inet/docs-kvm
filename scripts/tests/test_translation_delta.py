@@ -76,7 +76,8 @@ class TranslationDeltaTests(unittest.TestCase):
         self.assertIn(Path("docs/en/docs/downloads/index.md"), list(delta.iter_source_files(Path("docs/en"))))
         self.assertNotEqual(delta.hash_bytes(Path("a.png"), b"\r\n"), delta.hash_bytes(Path("a.png"), b"\n"))
         self.assertNotIn("uk", delta.DEFAULT_LANGS)
-        self.assertEqual(8, len(delta.DEFAULT_LANGS))
+        self.assertIn("ko", delta.DEFAULT_LANGS)
+        self.assertEqual(9, len(delta.DEFAULT_LANGS))
 
     def test_missing_languages_remain_missing_and_migration_idempotent(self):
         self.cache()
