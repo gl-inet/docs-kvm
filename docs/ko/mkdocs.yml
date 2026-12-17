@@ -1,0 +1,281 @@
+repo_name: gl-inet/docs-kvm
+repo_url: https://github.com/gl-inet/docs-kvm
+edit_uri: ""
+
+site_name: GL.iNet KVM 문서
+site_description: GL.iNet KVM 제품 문서
+site_author: GL.iNet
+site_url: https://docs.gl-inet.com/kvm/ko/
+site_dir: site
+copyright: Copyright &copy; 2026 GL Technologies & Microuter Technologies
+
+theme:
+  name: material
+  language: ko
+  logo: https://static.gl-inet.com/docs/router/common/logo_white.svg
+  custom_dir: overrides
+  features:
+    - navigation.indexes
+    - navigation.tabs
+    - navigation.top
+  favicon: https://static.gl-inet.com/docs/router/common/favicon.png
+
+plugins:
+  - search:
+      lang: ko
+  - git-revision-date-localized
+  - redirects:
+      redirect_maps:
+        "faq/what_devices_can_glinet_kvm_control.md": "faq/quick_faqs_about_glinet_kvm.md"
+        "faq/frequently_askedquestions_about_glinet_kvm.md": "faq/quick_faqs_about_glinet_kvm.md"
+        "faq/power_on_off_control.md": "faq/quick_faqs_about_glinet_kvm.md"
+        "faq/does_glkvm_application_support_chromeos_or_linux.md": "faq/quick_faqs_about_glinet_kvm.md"
+        "faq/can_comet_connect_to_wireless_network.md": "faq/quick_faqs_about_glinet_kvm.md"
+        "faq/cannot_hear_the_audio_from_the_controlled_device.md": "faq/no_audio_from_the_controlled_device.md"
+        "faq/can_only_see_desktop_wallpaper_when_using_glkvm.md": "faq/remote_screen_only_displays_desktop_wallpaper.md"
+        "faq/only_desktop_wallpaper_displayed_in_glkvm.md": "faq/remote_screen_only_displays_desktop_wallpaper.md"
+        "faq/mouse_cursors_fail_to_overlap_when_using_glkvm.md": "faq/cursor_misalignment.md"
+        "faq/mouse_cursors_fail_to_align.md": "faq/cursor_misalignment.md"
+        "user_guide/gl-rm1/control_panel_guide.md": "user_guide/gl-rm1/console_guide.md"
+        "user_guide/gl-rm1pe/control_panel_guide.md": "user_guide/gl-rm1pe/console_guide.md"
+        "user_guide/gl-rm10/control_panel_guide.md": "user_guide/gl-rm10/console_guide.md"
+        "user_guide/gl-rm10rc/control_panel_guide.md": "user_guide/gl-rm10rc/console_guide.md"
+        "faq/local_access_to_controlled_device_via_browser.md": "faq/local_access_via_browser.md"
+        "faq/remote_access_to_controlled_device_via_cloud.md": "faq/remote_access_via_cloud.md"
+        "faq/remote_access_to_controlled_device_via_glkvm_app.md": "faq/remote_access_via_glkvm_app.md"
+        "faq/remote_access_to_controlled_device_via_tailscale.md": "faq/remote_access_via_tailscale.md"
+        "faq/remote_access_to_controlled_device_via_zerotier.md": "faq/remote_access_via_zerotier.md"
+        "faq/connect_usb_ttl.md": "tutorials/how_to_access_serial_console_via_usb_ttl.md"
+        "faq/how_to_record_screen.md": "tutorials/how_to_record_remote_screen.md"
+        "faq/disable_ping_icmp.md": "tutorials/how_to_disable_ping_icmp_packets.md"
+        "faq/configure_reduce_stun_detection.md": "tutorials/how_to_reduce_stun_public_ip_detection_frequency.md"
+        "faq/how_to_set_edid_for_glkvm.md": "tutorials/how_to_set_edid_for_glkvm.md"
+        "faq/display_blank_screen_when_using_glkvm.md": "faq/remote_screen_goes_blank_no_hdmi_signal.md"
+        "faq/bios_does_not_display_in_glkvm.md": "faq/remote_screen_does_not_show_bios_interface.md"
+        "faq/cannot_control_the_mouse.md": "faq/cannot_control_mouse_and_keyboard.md"
+        "faq/how_to_fix_mouse_latency_when_rpi4_controls_rpi3_via_glkvm.md": "faq/fix_mouse_latency_when_rpi4_controls_rpi3_via_kvm.md"
+        "faq/debrick.md": "faq/how_to_unbrick_kvm_via_u-boot.md"
+        "tutorials/how_to_debrick_kvm_via_rkdevtool.md": "tutorials/how_to_unbrick_kvm_via_rkdevtool.md"
+        "faq/use_camera_passthrough_for_remote_meetings.md": "faq/use_camera_forwarding_for_remote_meetings.md"
+
+hooks:
+  - ../../scripts/alternate_links.py
+
+extra:
+  analytics:
+    feedback:
+      title: 이 페이지가 도움이 되었나요?
+      ratings:
+        - icon: material/emoticon-happy-outline
+          name: 이 페이지가 도움이 되었습니다
+          data: 1
+          note: 의견을 보내 주셔서 감사합니다!
+        - icon: material/emoticon-sad-outline
+          name: 이 페이지를 개선할 수 있습니다
+          data: 0
+          note: >-
+            의견을 보내 주셔서 감사합니다! 이 페이지를 개선할 수 있도록
+            <a href="https://glinet.feishu.cn/share/base/form/shrcnbojSI6bg5XpcptdEzhQjpc"
+            data-prefill="Which page needs improvement?" target="_blank" rel="noopener">필요한 내용을 알려 주세요</a>.
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.gl-inet.com
+    - icon: fontawesome/brands/github
+      link: https://github.com/gl-inet/
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/gl.inet.wifi/
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/GLiNetWiFi
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/gl-inet.com/
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/channel/UCBfNEzurltlIeFFCbUgHQyg
+    - icon: fontawesome/brands/pinterest
+      link: https://www.pinterest.com/glinetWiFi/
+  alternate:
+    - name: English
+      link: /kvm/en/
+      lang: en
+    - name: Deutsch
+      link: /kvm/de/
+      lang: de
+    - name: 日本語
+      link: /kvm/ja/
+      lang: ja
+    - name: Español
+      link: /kvm/es/
+      lang: es
+    - name: Français
+      link: /kvm/fr/
+      lang: fr
+    - name: Italiano
+      link: /kvm/it/
+      lang: it
+    - name: Polski
+      link: /kvm/pl/
+      lang: pl
+    - name: Nederlands
+      link: /kvm/nl/
+      lang: nl
+    - name: Svenska
+      link: /kvm/sv/
+      lang: sv
+    - name: 한국어
+      link: /kvm/ko/
+      lang: ko
+
+extra_css:
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe.min.css
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/default-skin/default-skin.min.css
+  - https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css
+  - stylesheets/extra.css
+  - stylesheets/docs-footer.css
+
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe.min.js
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe-ui-default.min.js
+  - https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.umd.js
+  - javascripts/analytics.js
+  - javascripts/extra.js
+  - javascripts/cookieconsent.js
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - toc:
+      permalink: true
+  - admonition
+
+nav:
+  - 홈: index.md
+  - 사용자 가이드:
+      - 개요: user_guide/index.md
+      - GL-RM1/GL-RM1V2 (Comet):
+          - Comet 사용자 가이드: user_guide/gl-rm1/index.md
+          - 제품 개요: user_guide/gl-rm1/product_overview.md
+          - 빠른 설정: user_guide/gl-rm1/quick_setup_guide.md
+          - 콘솔 가이드: user_guide/gl-rm1/console_guide.md
+      - GL-RM1PE (Comet PoE):
+          - Comet PoE 사용자 가이드: user_guide/gl-rm1pe/index.md
+          - 제품 개요: user_guide/gl-rm1pe/product_overview.md
+          - 빠른 설정: user_guide/gl-rm1pe/quick_setup_guide.md
+          - 콘솔 가이드: user_guide/gl-rm1pe/console_guide.md
+      - GL-RM10 (Comet Pro):
+          - Comet Pro 사용자 가이드: user_guide/gl-rm10/index.md
+          - 제품 개요: user_guide/gl-rm10/product_overview.md
+          - 빠른 설정: user_guide/gl-rm10/quick_setup_guide.md
+          - 콘솔 가이드: user_guide/gl-rm10/console_guide.md
+      - GL-RM10RC (Comet 5G):
+          - Comet 5G 사용자 가이드: user_guide/gl-rm10rc/index.md
+          - 제품 개요: user_guide/gl-rm10rc/product_overview.md
+          - 빠른 설정: user_guide/gl-rm10rc/quick_setup_guide.md
+          - 콘솔 가이드: user_guide/gl-rm10rc/console_guide.md
+      - GL-RMQ1 (Comet Q):
+          - Comet Q 사용자 가이드: user_guide/gl-rmq1/index.md
+          - 제품 개요: user_guide/gl-rmq1/product_overview.md
+          - 빠른 설정: user_guide/gl-rmq1/quick_setup_guide.md
+          - 콘솔 가이드: user_guide/gl-rmq1/console_guide.md
+          - Comet Q FAQ: user_guide/gl-rmq1/faqs.md
+      - GL-RM4PE (Comet X):
+          - Comet X 사용자 가이드: user_guide/gl-rm4pe/index.md
+          - 제품 개요: user_guide/gl-rm4pe/product_overview.md
+          - 빠른 설정: user_guide/gl-rm4pe/quick_setup_guide.md
+          - 콘솔 가이드: user_guide/gl-rm4pe/console_guide.md
+      - GL-ATXPC (ATX Board): user_guide/gl-atx-board/index.md
+      - GL-FGB-01 (Fingerbot): user_guide/gl-fgb-01/index.md
+  - FAQ:
+      - 개요: faq/index.md
+      - 빠른 시작:
+          - GL.iNet KVM 빠른 FAQ: faq/quick_faqs_about_glinet_kvm.md
+          - 펌웨어 업그레이드: faq/firmware_upgrade.md
+          - GLKVM 앱 다운로드: faq/glkvm_app.md
+          - 공장 초기화: faq/factory_reset.md
+          - Comet 5G의 WAN 네트워크 감지 및 장애 조치 방식: faq/wan_network_detection_and_failover_logic_of_comet5g.md
+      - 로컬 및 원격 액세스:
+          - 브라우저를 통한 로컬 액세스: faq/local_access_via_browser.md
+          - 클라우드를 통한 원격 액세스: faq/remote_access_via_cloud.md
+          - GLKVM 앱을 통한 원격 액세스: faq/remote_access_via_glkvm_app.md
+          - Tailscale을 통한 원격 액세스: faq/remote_access_via_tailscale.md
+          - ZeroTier를 통한 원격 액세스: faq/remote_access_via_zerotier.md
+          - NetBird를 통한 원격 액세스: faq/remote_access_via_netbird.md
+          - 브라우저 액세스 시 개인정보 보호 오류: faq/privacy_error_from_your_browser.md
+      - 클라우드 서비스:
+          - 코드로 연결: tutorials/how_to_bind_kvm_to_the_cloud_via_dynamic_code.md
+          - KVM 클라우드 서비스 요금제: faq/which_kvm_cloud_service_plan_is_right_for_you.md
+          - KVM 장치 공유: tutorials/how_to_share_kvm_devices_with_others.md
+          - KVM 연결 해제: faq/unbind.md
+          - 클라우드 서비스 비활성화: faq/disable_cloud.md
+          - 클라우드 계정 삭제: faq/delete_cloud_account.md
+      - 장치 전원 문제:
+          - 장치가 켜지지 않음: faq/power_cable_connected_but_device_unpowered.md
+          - 장치가 작동 불능 상태임: faq/how_to_unbrick_kvm_via_u-boot.md
+      - GLKVM 앱 문제:
+          - 장치를 찾을 수 없음: faq/no_device_is_found_in_the_glkvm_app.md
+          - 계정에 장치 연결 실패: faq/failed_to_bind_device_to_glkvm_app.md
+          - 원격 접속 실패: faq/connection_failed_when_remote_access_via_glkvm_app.md
+          - Windows에서 GLKVM 설치 실패: faq/failed_to_install_glkvm_app_the_code_execution_cannot_proceed.md
+      - 화면 문제:
+          - 원격 화면에 바탕 화면 배경만 표시됨: faq/remote_screen_only_displays_desktop_wallpaper.md
+          - 원격 화면이 검게 표시되거나 HDMI 신호가 없음: faq/remote_screen_goes_blank_no_hdmi_signal.md
+          - 원격 화면에 BIOS 화면이 표시되지 않음: faq/remote_screen_does_not_show_bios_interface.md
+      - 키보드 및 마우스 문제:
+          - 마우스와 키보드를 제어할 수 없음: faq/cannot_control_mouse_and_keyboard.md
+          - 커서 불일치: faq/cursor_misalignment.md
+          - 키보드 입력 또는 출력이 예상과 다름: faq/keyboard_does_not_input_output_as_expected.md
+          - Reolink NVR에서 상대 마우스 모드가 작동하지 않음: faq/relative_mouse_not_working_on_reolink_nvr.md
+          - 절대 및 상대 마우스 모드의 차이: faq/difference_between_absolute_and_relative_mouse.md
+          - KVM을 통해 RPi4로 RPi3를 제어할 때 마우스 지연: faq/fix_mouse_latency_when_rpi4_controls_rpi3_via_kvm.md
+      - 오디오 및 카메라 문제:
+          - 제어 대상 장치에서 오디오가 들리지 않음: faq/no_audio_from_the_controlled_device.md
+          - 스피커와 마이크 설정이 유지되지 않음: faq/speaker_microphone_settings_cannot_be_retained.md
+          - 원격 회의에서 카메라 전달 사용: faq/use_camera_forwarding_for_remote_meetings.md
+          - 원격 회의에서 양방향 오디오 사용: faq/use_two_way_audio_for_remote_meetings.md
+      - 기타 문제:
+          - Fingerbot이 버튼을 누르지 못함: faq/fingerbot_fails_to_press.md
+  - 튜토리얼:
+      - 개요: tutorials/index.md
+      - 네트워크 및 시스템:
+          - KVM에 고정 IP 설정: tutorials/how_to_set_static_ip_for_comet.md
+          - KVM 호스트 이름 변경: tutorials/how_to_change_kvm_hostname.md
+          - KVM 장치 식별 정보 변경: tutorials/how_to_change_device_identity.md
+          - KVM의 EDID 설정: tutorials/how_to_set_edid_for_glkvm.md
+          - 원격 화면에서 텍스트 추출: tutorials/how_to_capture_text_from_remote_screen.md
+          - USB-C 포트의 DP Alt Mode 지원 여부 확인: tutorials/how_to_check_usb-c_port_dp_alt_mode.md
+          - KVM에서 보내는 PING/ICMP 패킷 비활성화: tutorials/how_to_disable_ping_icmp_packets.md
+          - STUN 공인 IP 감지 빈도 줄이기: tutorials/how_to_reduce_stun_public_ip_detection_frequency.md
+      - 클라우드 서비스:
+          - 동적 코드로 KVM을 클라우드 계정에 연결: tutorials/how_to_bind_kvm_to_the_cloud_via_dynamic_code.md
+          - 클라우드 기반 Screen Wall 기능 사용: tutorials/how_to_use_screen_wall.md
+          - 다른 사용자와 KVM 장치 공유: tutorials/how_to_share_kvm_devices_with_others.md
+      - 가상 미디어:
+          - KVM을 통한 파일 공유: tutorials/how_to_share_files_between_controlling_device_and_controlled_device.md
+          - 운영 체제 원격 설치: tutorials/how_to_install_os_remotely.md
+          - 원격 화면 녹화: tutorials/how_to_record_remote_screen.md
+      - 앱 센터:
+          - Tailscale을 통한 KVM 원격 액세스: faq/remote_access_via_tailscale.md
+          - ZeroTier를 통한 KVM 원격 액세스: faq/remote_access_via_zerotier.md
+          - NetBird를 통한 KVM 원격 액세스: faq/remote_access_via_netbird.md
+      - 문제 해결:
+          - U-Boot를 통한 KVM 작동 불능 상태 복구: faq/how_to_unbrick_kvm_via_u-boot.md
+          - RKDevTool을 통한 KVM 작동 불능 상태 복구: tutorials/how_to_unbrick_kvm_via_rkdevtool.md
+          - USB OTG를 통한 KVM 작동 불능 상태 복구: tutorials/how_to_unbrick_kvm_via_usb_otg.md
+          - 장치 및 앱 로그 내보내기: tutorials/how_to_export_device_and_app_logs.md
+          - 셀룰러 로그 내보내기: tutorials/how_to_export_cellular_logs.md
+          - RPi4로 RPi3를 제어할 때 마우스 지연 해결: tutorials/how_to_fix_mouse_latency_when_rpi4_controls_rpi3_via_glkvm.md
+      - 하드웨어 및 USB:
+          - USB TTL을 통한 시리얼 콘솔 액세스: tutorials/how_to_access_serial_console_via_usb_ttl.md
+  - 동영상 라이브러리:
+      - 개요: video_library/index.md
+      - 제품 소개: video_library/products.md
+      - 개봉 및 최초 설정: video_library/unboxing_first_set_up.md
+      - 기능: video_library/features.md
+  - 기능 업데이트:
+      - 개요: features_update/index.md
+      - 펌웨어 v1.10: features_update/firmware_v1.10.md
+      - 펌웨어 v1.9: features_update/firmware_v1.9.md
+  - 다운로드:
+      - 개요: downloads/index.md

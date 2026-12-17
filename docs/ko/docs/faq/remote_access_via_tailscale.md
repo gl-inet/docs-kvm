@@ -93,6 +93,112 @@ Tailscale 콘솔에서 glkvm의 **Address**(이 예에서는 `100.104.185.26`)�
 
     ![remote access success](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/remote_access_via_tailscale.png){class="glboxshadow"}
 
+## KVM을 출구 노드로 설정 {#set-up-kvm-as-an-exit-node}
+
+Tailscale을 통해 KVM에 원격으로 액세스할 때 KVM을 **Exit Node**로 설정하여 제어 장치의 인터넷 트래픽이 KVM의 네트워크를 통과하도록 할 수도 있습니다. Tailscale을 통해 KVM 콘솔에 원격으로 액세스하기만 하는 경우에는 이 설정이 필요하지 않습니다.
+
+아래 단계에 따라 **glkvm**을 Tailscale 출구 노드로 설정하세요. 이 예에서는 노트북을 제어 장치로 사용합니다.
+
+시작하기 전에 KVM과 노트북이 동일한 Tailscale 네트워크에 연결되어 있고 KVM이 인터넷에 연결되어 있는지 확인하세요.
+
+1. KVM 콘솔에 로그인하고 **Apps Center** -> **Tailscale**로 이동하세요. **Exit Node** 옆의 **Run** 확인란을 선택하세요.
+
+    ![exit node 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-1.png){class="glboxshadow"}
+
+2. [Tailscale 관리 콘솔](https://login.tailscale.com/admin/machines)을 열고 장치 목록에서 KVM 장치를 찾으세요. 장치 이름 아래에 **Exit Node** 레이블이 표시됩니다.
+
+    ![exit node 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-2.png){class="glboxshadow"}
+
+    오른쪽의 점 3개 아이콘을 클릭하고 **Edit exit node**를 선택하세요.
+
+    ![exit node 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-3.png){class="glboxshadow"}
+
+    **Allow exit node routing for glkvm**을 선택한 다음 **Save**를 클릭하세요.
+
+    ![exit node 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-4.png){class="glboxshadow"}
+
+    변경 사항이 적용되면 **glkvm** 장치 이름 아래의 **Exit Node** 레이블이 파란색으로 바뀝니다.
+
+    ![exit node 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-5.png){class="glboxshadow"}
+
+3. 노트북의 출구 노드로 glkvm을 선택하세요.
+
+    노트북에서 Tailscale을 실행하세요. 화면 오른쪽 하단의 시스템 트레이에 Tailscale 아이콘이 표시됩니다.
+
+    아이콘을 마우스 오른쪽 버튼으로 클릭하고 **Exit nodes**를 클릭한 다음 glkvm을 선택하세요.
+
+    ![exit node 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+
+    이제 노트북의 모든 인터넷 트래픽이 glkvm을 통과합니다.
+
+4. 연결을 테스트하세요.
+
+    1. 노트북에서 웹 브라우저를 열고 [ipcheck.ing](https://ipcheck.ing/) 또는 다른 IP 조회 웹사이트에 접속하세요. 페이지에 Tailscale 출구 노드의 공인 IP 주소가 표시되면 노트북이 출구 노드를 통해 인터넷에 액세스하고 있음을 확인할 수 있습니다(이 예에서는 홍콩에 있는 glkvm).
+
+        ![test connectivity 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+
+    2. `Win+R`을 누르고 `cmd`를 입력한 다음 Enter를 눌러 명령 프롬프트를 여세요. 그런 다음 `tracert google.com`을 실행하여 Google까지의 경로를 추적하세요. 이 예에서는 첫 번째 홉이 glkvm이며, 테스트 트래픽이 KVM 출구 노드를 통과함을 나타냅니다.
+
+        ![test connectivity 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+
+    3. 비교 테스트를 위해 출구 노드 연결을 해제하세요.
+
+        화면 오른쪽 하단의 시스템 트레이에서 Tailscale 아이콘을 마우스 오른쪽 버튼으로 클릭하고 **Exit nodes**를 클릭한 다음 **None**을 선택하여 출구 노드 사용을 중지하세요.
+
+        ![test connectivity 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+
+        새 브라우저 탭을 열고 [ipcheck.ing](https://ipcheck.ing/) 또는 다른 IP 조회 서비스에 접속하세요. 이제 로컬 공인 IP 주소가 표시되며, 노트북이 로컬 연결을 통해 인터넷에 액세스하고 있음을 확인할 수 있습니다(이 예에서는 보고타).
+
+        ![test connectivity 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+
+자세한 내용은 [출구 노드(모든 트래픽 라우팅)](https://tailscale.com/docs/features/exit-nodes)를 참조하세요.
+
+??? note "KVM을 출구 노드로 선택한 후 인터넷에 액세스할 수 없으면 어떻게 해야 하나요?"
+
+    KVM을 출구 노드로 선택한 후 웹사이트가 로드되지 않으면 DNS 확인 문제일 수 있습니다.
+
+    노트북에서 Tailscale 앱을 열고 **Settings**로 이동한 다음 **Tailscale DNS**를 비활성화하세요.
+
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+
+    웹사이트를 다시 열어 보세요. **Tailscale DNS**를 비활성화해도 출구 노드는 비활성화되지 않습니다.
+
+## 서브넷 경로 설정 {#set-up-subnet-routes}
+
+Tailscale을 통해 KVM에 원격으로 액세스할 때 **Subnet Routes**를 활성화하면 Tailscale이 설치되지 않은 장치를 포함하여 KVM의 로컬 네트워크에 있는 다른 장치에도 액세스할 수 있습니다. Tailscale을 통해 KVM 콘솔에 원격으로 액세스하기만 하는 경우에는 이 설정이 필요하지 않습니다.
+
+이 예에서는 KVM이 `192.168.8.0/24` 서브넷의 Flint 3 (GL-BE9300) 라우터에 연결되어 있으며, 노트북을 제어 장치로 사용합니다.
+
+시작하기 전에 KVM과 노트북이 동일한 Tailscale 네트워크에 연결되어 있는지 확인하세요.
+
+1. KVM 콘솔에 로그인하고 **Apps Center** -> **Tailscale**로 이동하세요. **Subnet Routes** 옆의 **Run** 확인란을 선택하세요.
+
+    ![subnet 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-1.png){class="glboxshadow"}
+
+    표시된 서브넷이 액세스하려는 로컬 네트워크와 일치하는지 확인하세요(이 예에서는 `192.168.8.0/24`).
+
+2. [Tailscale 관리 콘솔](https://login.tailscale.com/admin/machines)을 열고 장치 목록에서 KVM을 찾으세요.
+
+    ![subnet 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-2.png){class="glboxshadow"}
+
+    오른쪽의 점 3개 아이콘을 클릭하고 **Edit subnet routes**를 선택하세요.
+
+    ![subnet 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-3.png){class="glboxshadow"}
+
+    액세스하려는 서브넷을 선택한 다음 **Save**를 클릭하여 승인하세요.
+
+    ![subnet 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-4.png){class="glboxshadow"}
+
+    변경 사항이 적용되면 **glkvm** 장치 이름 아래의 **Subnets** 레이블이 파란색으로 바뀝니다.
+
+    ![subnet 5](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-5.png){class="glboxshadow"}
+
+3. 노트북에서 웹 브라우저를 열고 `http://192.168.8.1`에 접속하세요. Flint 3 웹 관리 패널이 로드되면 KVM의 서브넷 경로를 통해 라우터에 성공적으로 액세스한 것입니다.
+
+    경로가 광고된 서브넷의 다른 장치에 액세스하려면 해당 장치의 로컬 IP 주소와 적절한 서비스 포트를 사용하세요. 대상 장치에서 해당 서비스에 대한 액세스를 허용해야 합니다.
+
+    ![subnet 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/subnet-6.png){class="glboxshadow"}
+
 ---
 
 추가 질문이 있으신가요? [커뮤니티 포럼](https://forum.gl-inet.com){target="_blank"}을 방문하거나 [문의하기](https://www.gl-inet.com/contacts/){target="_blank"}를 방문하세요.
