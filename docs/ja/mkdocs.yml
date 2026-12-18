@@ -119,6 +119,9 @@ extra:
     - name: Svenska
       link: /kvm/sv/
       lang: sv
+    - name: 한국어
+      link: /kvm/ko/
+      lang: ko
 
 extra_css:
   - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe.min.css
