@@ -336,7 +336,7 @@ Simply bind Comet Pro and your controlling device to the same Tailscale account,
 
 After binding, the console displays the linked Tailscale account and unlocks advanced features including Exit Node and Subnet Routes.
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -348,7 +348,7 @@ Simply join Comet Pro and your controlling device to the same ZeroTier network, 
 
 After binding, the console displays the ZeroTier Network ID and Virtual IP.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -358,7 +358,7 @@ Comet Pro integrates with NetBird, allowing you to remotely access it through Ne
 
 After binding, the console displays the NetBird Virtual IP.
 
-![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/netbird-enabled.png){class="glboxshadow"}
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Help {#help}
 
