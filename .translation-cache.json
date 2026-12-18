@@ -69,32 +69,32 @@
   "docs/en/mkdocs.yml": {
     "targets": {
       "de": {
-        "model": "codex",
-        "updated_at": 1797465014,
-        "source_hash": "5cd5624ab84580877b1ab358b7ff313ad3989a2d435cf2f1dc5ae369930d5ffd",
-        "target_hash": "4efa12e8951d7762566b0a67dfbf776936ae58a2b2cc5b7ca2f867bf8812e17d",
-        "source_blob": "6b6cfaa1f95934a0ddfbc2a76581b0b1f2489fa1"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797551802,
+        "source_hash": "444205d65c3f9f95203cca98a0e94b4ef4675424ec967ac7f1be39e3f5f78c2a",
+        "target_hash": "b21c741d3e8e193d1f43ff42aa19efe43f46e4f7c63dbfd39a48358cd4997c87",
+        "source_blob": "696e4944a195d6e14785ab015e96914bb6482259"
       },
       "ja": {
-        "model": "codex",
-        "updated_at": 1797465018,
-        "source_hash": "5cd5624ab84580877b1ab358b7ff313ad3989a2d435cf2f1dc5ae369930d5ffd",
-        "target_hash": "8308db42286111539b58b2472943d9fac36a0ef99bbbba2da6c4202d7c4fa10e",
-        "source_blob": "6b6cfaa1f95934a0ddfbc2a76581b0b1f2489fa1"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797551805,
+        "source_hash": "444205d65c3f9f95203cca98a0e94b4ef4675424ec967ac7f1be39e3f5f78c2a",
+        "target_hash": "342d35afd45cba11c6702063c50672c69f75294f7285bcd4465d227436cd2f96",
+        "source_blob": "696e4944a195d6e14785ab015e96914bb6482259"
       },
       "es": {
-        "model": "codex",
-        "updated_at": 1797465015,
-        "source_hash": "5cd5624ab84580877b1ab358b7ff313ad3989a2d435cf2f1dc5ae369930d5ffd",
-        "target_hash": "280942908223ec177302b5ca397c54cd40aa2d9dccc68016942cc41337d2f419",
-        "source_blob": "6b6cfaa1f95934a0ddfbc2a76581b0b1f2489fa1"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797551809,
+        "source_hash": "444205d65c3f9f95203cca98a0e94b4ef4675424ec967ac7f1be39e3f5f78c2a",
+        "target_hash": "1d616cba17b6c8a1548dd4ce1b4f1e7b9dabdc1ffd06474c88ee606b004fd47b",
+        "source_blob": "696e4944a195d6e14785ab015e96914bb6482259"
       },
       "fr": {
-        "model": "codex",
-        "updated_at": 1797465016,
-        "source_hash": "5cd5624ab84580877b1ab358b7ff313ad3989a2d435cf2f1dc5ae369930d5ffd",
-        "target_hash": "a162fcd954ace33d7df38199559f6bde92e003424e4f24e39d1d2e16802a0e60",
-        "source_blob": "6b6cfaa1f95934a0ddfbc2a76581b0b1f2489fa1"
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797551813,
+        "source_hash": "444205d65c3f9f95203cca98a0e94b4ef4675424ec967ac7f1be39e3f5f78c2a",
+        "target_hash": "948f7a64ebcd187dab8dca2919251f454af07d2e3d8f49d3e74606543aa8ce8b",
+        "source_blob": "696e4944a195d6e14785ab015e96914bb6482259"
       },
       "it": {
         "model": "codex",
@@ -125,11 +125,11 @@
         "source_blob": "6b6cfaa1f95934a0ddfbc2a76581b0b1f2489fa1"
       },
       "ko": {
-        "source_hash": "5cd5624ab84580877b1ab358b7ff313ad3989a2d435cf2f1dc5ae369930d5ffd",
+        "source_hash": "444205d65c3f9f95203cca98a0e94b4ef4675424ec967ac7f1be39e3f5f78c2a",
         "target_hash": "5155f83c93ba651a89a549710c1ac3202dcb9556720b929bf5ab5462d280b84b",
-        "model": "gpt-6.1-sol",
-        "updated_at": 1797515452,
-        "source_blob": "6b6cfaa1f95934a0ddfbc2a76581b0b1f2489fa1"
+        "model": "reviewed-no-target-change",
+        "updated_at": 1797551835,
+        "source_blob": "696e4944a195d6e14785ab015e96914bb6482259"
       }
     }
   },
