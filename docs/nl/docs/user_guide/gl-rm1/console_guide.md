@@ -334,7 +334,7 @@ Koppel de Comet en uw besturende apparaat aan hetzelfde Tailscale-account. Daarn
 
 Na het koppelen toont de console het gekoppelde Tailscale-account en worden geavanceerde functies zoals Exit Node en Subnet Routes beschikbaar.
 
-![Tailscale ingeschakeld](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale ingeschakeld](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -346,7 +346,7 @@ Voeg de Comet en uw besturende apparaat toe aan hetzelfde ZeroTier-netwerk. Daar
 
 Na het koppelen toont de console de ZeroTier-netwerk-ID en het virtuele IP-adres.
 
-![ZeroTier ingeschakeld](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![ZeroTier ingeschakeld](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -356,7 +356,7 @@ De Comet is geïntegreerd met NetBird, zodat u het apparaat op afstand kunt open
 
 Na het koppelen toont de console het virtuele IP-adres van NetBird.
 
-![NetBird ingeschakeld](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow"}
+![NetBird ingeschakeld](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Help {#help}
 

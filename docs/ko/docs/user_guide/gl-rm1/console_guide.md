@@ -334,7 +334,7 @@ Comet과 제어 장치를 같은 Tailscale 계정에 연결하세요. 그런 다
 
 계정에 연결하면 콘솔에 연결된 Tailscale 계정이 표시되며 **Exit Node**, **Subnet Routes** 등의 고급 기능을 사용할 수 있습니다.
 
-![Tailscale 연결이 완료된 화면](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale 연결이 완료된 화면](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -346,7 +346,7 @@ Comet과 제어 장치를 같은 ZeroTier 네트워크에 연결하세요. 그�
 
 연결이 완료되면 콘솔에 ZeroTier 네트워크 ID와 가상 IP 주소가 표시됩니다.
 
-![ZeroTier 연결이 완료된 화면](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![ZeroTier 연결이 완료된 화면](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -356,7 +356,7 @@ Comet은 NetBird와 연동되므로 NetBird 가상 네트워크를 통해 원격
 
 연결이 완료되면 콘솔에 NetBird 가상 IP 주소가 표시됩니다.
 
-![NetBird 연결이 완료된 화면](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow"}
+![NetBird 연결이 완료된 화면](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## 도움말 {#help}
 

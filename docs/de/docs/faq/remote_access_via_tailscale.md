@@ -127,7 +127,7 @@ Stellen Sie vor Beginn sicher, dass Ihr KVM und Ihr Laptop mit demselben Tailsca
 
     Klicken Sie mit der rechten Maustaste auf das Symbol, klicken Sie auf **Exit nodes** und wählen Sie glkvm aus.
 
-    ![exit node 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+    ![exit node 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-6.png){class="glboxshadow" width=500}
 
     Der gesamte Internetverkehr Ihres Laptops wird nun über glkvm geleitet.
 
@@ -135,21 +135,21 @@ Stellen Sie vor Beginn sicher, dass Ihr KVM und Ihr Laptop mit demselben Tailsca
 
     1. Öffnen Sie auf Ihrem Laptop einen Webbrowser und rufen Sie [ipcheck.ing](https://ipcheck.ing/) oder eine andere Website zur IP-Abfrage auf. Die Seite zeigt die öffentliche IP-Adresse Ihres Tailscale-Exit-Nodes an. Damit wird bestätigt, dass der Laptop über den Exit Node auf das Internet zugreift (in diesem Beispiel glkvm in Hongkong).
 
-        ![test connectivity 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+        ![test connectivity 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-1.png){class="glboxshadow" width=600}
 
     2. Drücken Sie `Win+R`, geben Sie `cmd` ein und drücken Sie die Eingabetaste, um die Eingabeaufforderung zu öffnen. Führen Sie anschließend `tracert google.com` aus, um die Route zu Google nachzuverfolgen. In diesem Beispiel ist glkvm der erste Hop. Dies zeigt, dass der Testverkehr über das KVM als Exit Node geleitet wird.
 
-        ![test connectivity 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+        ![test connectivity 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-2.png){class="glboxshadow"}
 
     3. Deaktivieren Sie die Verwendung des Exit Nodes für einen Vergleichstest.
 
         Klicken Sie mit der rechten Maustaste auf das Tailscale-Symbol unten rechts im Infobereich der Taskleiste, klicken Sie auf **Exit nodes** und wählen Sie **None**, um den Exit Node nicht mehr zu verwenden.
 
-        ![test connectivity 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+        ![test connectivity 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-3.png){class="glboxshadow" width=500}
 
         Öffnen Sie einen neuen Browser-Tab und rufen Sie [ipcheck.ing](https://ipcheck.ing/) oder einen anderen Dienst zur IP-Abfrage auf. Die Seite zeigt nun Ihre lokale öffentliche IP-Adresse an. Damit wird bestätigt, dass Ihr Laptop stattdessen über Ihre lokale Verbindung auf das Internet zugreift (in diesem Beispiel in Bogotá).
 
-        ![test connectivity 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+        ![test connectivity 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-4.png){class="glboxshadow" width=600}
 
 Weitere Informationen finden Sie unter [Exit Nodes (gesamten Datenverkehr weiterleiten)](https://tailscale.com/docs/features/exit-nodes).
 
@@ -159,7 +159,7 @@ Weitere Informationen finden Sie unter [Exit Nodes (gesamten Datenverkehr weiter
 
     Öffnen Sie auf dem Laptop die Tailscale-App, gehen Sie zu **Settings** und deaktivieren Sie **Tailscale DNS**.
 
-    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+    ![tailscale settings](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Versuchen Sie erneut, eine Website zu öffnen. Durch das Deaktivieren von **Tailscale DNS** wird der Exit Node nicht deaktiviert.
 

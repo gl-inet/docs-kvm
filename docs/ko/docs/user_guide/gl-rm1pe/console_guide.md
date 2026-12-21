@@ -338,7 +338,7 @@ Comet PoE와 제어 장치를 같은 Tailscale 계정에 연결하세요. GLKVM 
 
 연결하면 콘솔에 연결된 Tailscale 계정이 표시되고 Exit Node, Subnet Routes 등의 고급 기능을 사용할 수 있습니다.
 
-![Tailscale 활성화 상태](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale 활성화 상태](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -350,7 +350,7 @@ Comet PoE와 제어 장치를 같은 ZeroTier 네트워크에 연결하세요. G
 
 연결하면 콘솔에 ZeroTier 네트워크 ID와 가상 IP 주소가 표시됩니다.
 
-![ZeroTier 활성화 상태](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-zerotier-enabled.png){class="glboxshadow"}
+![ZeroTier 활성화 상태](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -360,7 +360,7 @@ Comet PoE는 NetBird 연동을 지원하므로 NetBird 가상 네트워크를 �
 
 연결하면 콘솔에 NetBird 가상 IP 주소가 표시됩니다.
 
-![NetBird 활성화 상태](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow"}
+![NetBird 활성화 상태](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## 도움말 {#help}
 

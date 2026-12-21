@@ -333,7 +333,7 @@ Comet X와 제어 장치를 동일한 Tailscale 계정에 연결하기만 하면
 
 연결 후 콘솔은 연결된 Tailscale 계정을 표시하고 Exit Node 및 Subnet Routes를 포함한 고급 기능의 잠금을 해제합니다.
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -345,7 +345,7 @@ Comet X와 제어 장치를 동일한 ZeroTier 네트워크에 연결하기만 �
 
 연결 후 콘솔에 ZeroTier 네트워크 ID와 가상 IP가 표시됩니다.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -355,7 +355,7 @@ Comet X는 NetBird와 통합되어 NetBird 가상 네트워크를 통해 원격�
 
 연결 후 콘솔에 NetBird 가상 IP가 표시됩니다.
 
-![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-netbird-enabled.png){class="glboxshadow"}
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## 도움말 {#help}
 

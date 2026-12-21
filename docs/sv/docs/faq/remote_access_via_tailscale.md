@@ -127,7 +127,7 @@ Innan du börjar ska du kontrollera att KVM-enheten och den bärbara datorn är 
 
     Högerklicka på ikonen, klicka på **Exit nodes** och välj glkvm.
 
-    ![Utgångsnod 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+    ![Utgångsnod 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-6.png){class="glboxshadow" width=500}
 
     Nu går all internettrafik från den bärbara datorn genom glkvm.
 
@@ -135,21 +135,21 @@ Innan du börjar ska du kontrollera att KVM-enheten och den bärbara datorn är 
 
     1. Öppna en webbläsare på den bärbara datorn och besök [ipcheck.ing](https://ipcheck.ing/) eller någon annan webbplats för IP-adressökning. Sidan visar den offentliga IP-adress som tillhör din Tailscale-utgångsnod. Det bekräftar att den bärbara datorn ansluter till internet via utgångsnoden (glkvm i Hongkong i det här exemplet).
 
-        ![Testa anslutningen 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+        ![Testa anslutningen 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-1.png){class="glboxshadow" width=600}
 
     2. Tryck på `Win+R`, skriv `cmd` och tryck på Enter för att öppna kommandotolken. Kör sedan `tracert google.com` för att spåra vägen till Google. I det här exemplet är glkvm det första hoppet, vilket visar att testtrafiken passerar genom KVM-utgångsnoden.
 
-        ![Testa anslutningen 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+        ![Testa anslutningen 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-2.png){class="glboxshadow"}
 
     3. Koppla från utgångsnoden för att göra ett jämförande test.
 
         Högerklicka på Tailscale-ikonen i meddelandefältet längst ned till höger, klicka på **Exit nodes** och välj **None** för att sluta använda utgångsnoden.
 
-        ![Testa anslutningen 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+        ![Testa anslutningen 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-3.png){class="glboxshadow" width=500}
 
         Öppna en ny flik i webbläsaren och besök [ipcheck.ing](https://ipcheck.ing/) eller någon annan tjänst för IP-adressökning. Sidan visar nu din lokala offentliga IP-adress. Det bekräftar att den bärbara datorn i stället ansluter till internet via din lokala anslutning (Bogotá i det här exemplet).
 
-        ![Testa anslutningen 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+        ![Testa anslutningen 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-4.png){class="glboxshadow" width=600}
 
 Mer information finns i [Utgångsnoder (dirigera all trafik)](https://tailscale.com/docs/features/exit-nodes).
 
@@ -159,7 +159,7 @@ Mer information finns i [Utgångsnoder (dirigera all trafik)](https://tailscale.
 
     Öppna Tailscale-appen på den bärbara datorn, gå till **Settings** och inaktivera **Tailscale DNS**.
 
-    ![Tailscale-inställningar 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+    ![Tailscale-inställningar](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Försök öppna en webbplats igen. Att inaktivera **Tailscale DNS** inaktiverar inte utgångsnoden.
 

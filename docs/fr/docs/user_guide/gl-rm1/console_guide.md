@@ -334,7 +334,7 @@ Associez Comet et votre appareil de contrôle au même compte Tailscale. Vous po
 
 Après l’association, la console affiche le compte Tailscale lié et donne accès à des fonctions avancées, notamment Exit Node et Subnet Routes.
 
-![Tailscale activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -346,7 +346,7 @@ Connectez Comet et votre appareil de contrôle au même réseau ZeroTier. Vous p
 
 Après l’association, la console affiche l’identifiant réseau et l’adresse IP virtuelle ZeroTier.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -356,7 +356,7 @@ Comet intègre NetBird, ce qui vous permet d’y accéder à distance via le ré
 
 Après l’association, la console affiche l’adresse IP virtuelle NetBird.
 
-![NetBird activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow"}
+![NetBird activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Aide {#help}
 
