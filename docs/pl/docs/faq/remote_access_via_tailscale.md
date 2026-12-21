@@ -127,7 +127,7 @@ Przed rozpoczęciem upewnij się, że urządzenie KVM i laptop są połączone z
 
     Kliknij tę ikonę prawym przyciskiem myszy, kliknij **Exit nodes** i wybierz glkvm.
 
-    ![Wybór węzła wyjściowego](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+    ![Wybór węzła wyjściowego](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-6.png){class="glboxshadow" width=500}
 
     Od tej chwili cały ruch internetowy z laptopa będzie przechodzić przez glkvm.
 
@@ -135,21 +135,21 @@ Przed rozpoczęciem upewnij się, że urządzenie KVM i laptop są połączone z
 
     1. Na laptopie otwórz przeglądarkę i przejdź do strony [ipcheck.ing](https://ipcheck.ing/) lub innej witryny do sprawdzania adresu IP. Strona wyświetli publiczny adres IP węzła wyjściowego Tailscale, co potwierdzi, że laptop uzyskuje dostęp do Internetu przez ten węzeł (w tym przykładzie glkvm znajduje się w Hongkongu).
 
-        ![Sprawdzanie adresu IP węzła wyjściowego](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+        ![Sprawdzanie adresu IP węzła wyjściowego](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-1.png){class="glboxshadow" width=600}
 
     2. Naciśnij `Win+R`, wpisz `cmd` i naciśnij Enter, aby otworzyć wiersz polecenia. Następnie uruchom polecenie `tracert google.com`, aby prześledzić trasę do Google. W tym przykładzie pierwszym przeskokiem jest glkvm, co wskazuje, że ruch testowy przechodzi przez węzeł wyjściowy KVM.
 
-        ![Sprawdzanie trasy połączenia](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+        ![Sprawdzanie trasy połączenia](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-2.png){class="glboxshadow"}
 
     3. Odłącz węzeł wyjściowy, aby przeprowadzić test porównawczy.
 
         Kliknij prawym przyciskiem myszy ikonę Tailscale w zasobniku systemowym w prawym dolnym rogu ekranu, kliknij **Exit nodes** i wybierz **None**, aby przestać korzystać z węzła wyjściowego.
 
-        ![Odłączanie węzła wyjściowego](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+        ![Odłączanie węzła wyjściowego](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-3.png){class="glboxshadow" width=500}
 
         Otwórz nową kartę przeglądarki i przejdź do strony [ipcheck.ing](https://ipcheck.ing/) lub innej usługi do sprawdzania adresu IP. Strona wyświetli teraz publiczny adres IP Twojego lokalnego połączenia, co potwierdzi, że laptop uzyskuje dostęp do Internetu przez to połączenie zamiast przez węzeł wyjściowy (w tym przykładzie w Bogocie).
 
-        ![Sprawdzanie lokalnego publicznego adresu IP](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+        ![Sprawdzanie lokalnego publicznego adresu IP](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-4.png){class="glboxshadow" width=600}
 
 Więcej informacji znajdziesz w dokumentacji [Węzły wyjściowe (kierowanie całego ruchu)](https://tailscale.com/docs/features/exit-nodes).
 
@@ -159,7 +159,7 @@ Więcej informacji znajdziesz w dokumentacji [Węzły wyjściowe (kierowanie ca�
 
     Otwórz aplikację Tailscale na laptopie, przejdź do **Settings** i wyłącz **Tailscale DNS**.
 
-    ![Ustawienia Tailscale DNS](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+    ![Ustawienia Tailscale DNS](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Spróbuj ponownie otworzyć stronę internetową. Wyłączenie **Tailscale DNS** nie wyłącza węzła wyjściowego.
 

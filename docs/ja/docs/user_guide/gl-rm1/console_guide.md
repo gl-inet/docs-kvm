@@ -336,7 +336,7 @@ Comet と制御側デバイスを同じ Tailscale アカウントにバインド
 
 バインド後、コンソールにはリンクされた Tailscale アカウントが表示され、出口ノードやサブネット ルートなどの高度な機能のロックが解除されます。
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -348,7 +348,7 @@ Comet と制御側デバイスを同じ ZeroTier ネットワークに参加さ�
 
 バインド後、コンソールには ZeroTier ネットワーク ID と仮想 IP が表示されます。
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -358,7 +358,7 @@ Comet は NetBird と統合され、NetBird 仮想ネットワーク経由でリ
 
 バインド後、コンソールには NetBird 仮想 IP が表示されます。
 
-![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow"}
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## ヘルプ {#help}
 

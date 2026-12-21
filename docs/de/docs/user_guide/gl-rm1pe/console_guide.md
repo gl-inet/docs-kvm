@@ -338,7 +338,7 @@ Binden Sie einfach Comet PoE und Ihr steuerndes Gerät an dasselbe Tailscale-Kon
 
 Nach dem Binden zeigt die Konsole das verknüpfte Tailscale-Konto an und schaltet erweiterte Funktionen wie Exit Node und Subnet Routes frei.
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -350,7 +350,7 @@ Treten Sie einfach mit Comet PoE und Ihrem steuernden Gerät demselben ZeroTier-
 
 Nach dem Binden zeigt die Konsole die ZeroTier Network ID und Virtual IP an.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -360,7 +360,7 @@ Comet PoE ist in NetBird integriert und ermöglicht Ihnen den Fernzugriff über 
 
 Nach dem Binden zeigt die Konsole die NetBird Virtual IP an.
 
-![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow"}
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Help {#help}
 

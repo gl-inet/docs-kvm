@@ -346,7 +346,7 @@ Connectez Comet et votre appareil de contrôle au même réseau ZeroTier. Vous p
 
 Après l’association, la console affiche l’identifiant réseau et l’adresse IP virtuelle ZeroTier.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 

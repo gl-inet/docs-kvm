@@ -340,7 +340,7 @@ Comet PoE と制御側デバイスを同じ Tailscale アカウントにバイ�
 
 バインド後、コンソールにはリンクされた Tailscale アカウントが表示され、出口ノードやサブネット ルートなどの高度な機能のロックが解除されます。
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -352,7 +352,7 @@ Comet PoE と制御側デバイスを同じ ZeroTier ネットワークに参加
 
 バインド後、コンソールには ZeroTier ネットワーク ID と仮想 IP が表示されます。
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -362,7 +362,7 @@ Comet PoE は NetBird と統合されており、NetBird 仮想ネットワー�
 
 バインド後、コンソールには NetBird 仮想 IP が表示されます。
 
-![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow"}
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## ヘルプ {#help}
 

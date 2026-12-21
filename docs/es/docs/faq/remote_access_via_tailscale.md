@@ -127,7 +127,7 @@ Antes de empezar, asegúrese de que el KVM y el portátil estén conectados a la
 
     Haga clic con el botón derecho en el icono, haga clic en **Exit nodes** y seleccione glkvm.
 
-    ![Nodo de salida 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+    ![Nodo de salida 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-6.png){class="glboxshadow" width=500}
 
     Ahora, todo el tráfico de Internet del portátil pasará por glkvm.
 
@@ -135,21 +135,21 @@ Antes de empezar, asegúrese de que el KVM y el portátil estén conectados a la
 
     1. En el portátil, abra un navegador y visite [ipcheck.ing](https://ipcheck.ing/) u otro sitio web de consulta de direcciones IP. La página mostrará la dirección IP pública del nodo de salida de Tailscale, lo que confirma que el portátil accede a Internet a través del nodo de salida (glkvm, ubicado en Hong Kong en este ejemplo).
 
-        ![Comprobar la conectividad 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+        ![Comprobar la conectividad 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-1.png){class="glboxshadow" width=600}
 
     2. Pulse `Win+R`, escriba `cmd` y pulse Intro para abrir el símbolo del sistema. A continuación, ejecute `tracert google.com` para trazar la ruta hasta Google. En este ejemplo, el primer salto es glkvm, lo que indica que el tráfico de prueba pasa por el KVM que actúa como nodo de salida.
 
-        ![Comprobar la conectividad 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+        ![Comprobar la conectividad 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-2.png){class="glboxshadow"}
 
     3. Deje de utilizar el nodo de salida para realizar una prueba comparativa.
 
         Haga clic con el botón derecho en el icono de Tailscale de la bandeja del sistema, en la esquina inferior derecha, haga clic en **Exit nodes** y seleccione **None** para dejar de utilizar el nodo de salida.
 
-        ![Comprobar la conectividad 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+        ![Comprobar la conectividad 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-3.png){class="glboxshadow" width=500}
 
         Abra una nueva pestaña del navegador y visite [ipcheck.ing](https://ipcheck.ing/) u otro servicio de consulta de direcciones IP. La página mostrará ahora la dirección IP pública de su conexión local, lo que confirma que el portátil accede a Internet a través de dicha conexión en lugar de utilizar el nodo de salida (Bogotá, en este ejemplo).
 
-        ![Comprobar la conectividad 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+        ![Comprobar la conectividad 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-4.png){class="glboxshadow" width=600}
 
 Para obtener más información, consulte [Nodos de salida (dirigir todo el tráfico)](https://tailscale.com/docs/features/exit-nodes).
 
@@ -159,7 +159,7 @@ Para obtener más información, consulte [Nodos de salida (dirigir todo el tráf
 
     Abra la aplicación Tailscale en el portátil, vaya a **Settings** y desactive **Tailscale DNS**.
 
-    ![Ajustes de Tailscale 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+    ![Ajustes de Tailscale 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Intente abrir un sitio web de nuevo. Desactivar **Tailscale DNS** no desactiva el nodo de salida.
 
