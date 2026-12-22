@@ -338,7 +338,7 @@ Associez Comet PoE et votre appareil de contrôle au même compte Tailscale. Vou
 
 Après l’association, la console affiche le compte Tailscale lié et donne accès à des fonctions avancées, notamment Exit Node et Subnet Routes.
 
-![Tailscale activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -360,7 +360,7 @@ Comet PoE intègre NetBird, ce qui vous permet d’y accéder à distance via le
 
 Après l’association, la console affiche l’adresse IP virtuelle NetBird.
 
-![NetBird activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow"}
+![NetBird activé](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm1pe/console/app-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Aide {#help}
 

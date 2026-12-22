@@ -336,7 +336,7 @@ Koppla bara Comet Pro och den styrande enheten till samma Tailscale-konto. Däre
 
 Efter kopplingen visar konsolen det länkade Tailscale-kontot och låser upp avancerade funktioner som Exit Node och Subnet Routes.
 
-![Tailscale aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/tailscale-enabled.png){class="glboxshadow"}
+![Tailscale aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -348,7 +348,7 @@ Anslut bara Comet Pro och den styrande enheten till samma ZeroTier-nätverk. Dä
 
 Efter anslutningen visar konsolen ZeroTier-nätverkets ID och den virtuella IP-adressen.
 
-![ZeroTier aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/zerotier-enabled.png){class="glboxshadow"}
+![ZeroTier aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -358,7 +358,7 @@ Comet Pro är integrerad med NetBird, så att du kan komma åt den på distans v
 
 Efter kopplingen visar konsolen den virtuella NetBird-IP-adressen.
 
-![NetBird aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/netbird-enabled.png){class="glboxshadow"}
+![NetBird aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Hjälp {#help}
 

@@ -338,7 +338,7 @@ Koppla bara Comet 5G och den styrande enheten till samma Tailscale-konto. Däref
 
 Efter kopplingen visar konsolen det länkade Tailscale-kontot och låser upp avancerade funktioner som Exit Node och Subnet Routes.
 
-![Tailscale aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10rc/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10rc/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -350,7 +350,7 @@ Anslut bara Comet 5G och den styrande enheten till samma ZeroTier-nätverk. Där
 
 Efter anslutningen visar konsolen ZeroTier-nätverkets ID och den virtuella IP-adressen.
 
-![ZeroTier aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10rc/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![ZeroTier aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10rc/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -360,7 +360,7 @@ Comet 5G är integrerad med NetBird, så att du kan komma åt den på distans vi
 
 Efter kopplingen visar konsolen den virtuella NetBird-IP-adressen.
 
-![NetBird aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10rc/console/apps-netbird-enabled.png){class="glboxshadow"}
+![NetBird aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10rc/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Hjälp {#help}
 
