@@ -159,7 +159,7 @@ Raadpleeg voor meer informatie [Exitnodes (al het verkeer routeren)](https://tai
 
     Open de Tailscale-app op de laptop, ga naar **Settings** en schakel **Tailscale DNS** uit.
 
-    ![Tailscale-instellingen](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
+    ![Tailscale-instellingen 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Probeer opnieuw een website te openen. Als u **Tailscale DNS** uitschakelt, wordt de exitnode niet uitgeschakeld.
 

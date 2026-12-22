@@ -159,7 +159,7 @@ Weitere Informationen finden Sie unter [Exit Nodes (gesamten Datenverkehr weiter
 
     Öffnen Sie auf dem Laptop die Tailscale-App, gehen Sie zu **Settings** und deaktivieren Sie **Tailscale DNS**.
 
-    ![tailscale settings](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Versuchen Sie erneut, eine Website zu öffnen. Durch das Deaktivieren von **Tailscale DNS** wird der Exit Node nicht deaktiviert.
 

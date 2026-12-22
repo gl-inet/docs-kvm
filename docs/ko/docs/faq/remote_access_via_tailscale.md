@@ -159,7 +159,7 @@ Tailscale을 통해 KVM에 원격으로 액세스할 때 KVM을 **Exit Node**로
 
     노트북에서 Tailscale 앱을 열고 **Settings**로 이동한 다음 **Tailscale DNS**를 비활성화하세요.
 
-    ![tailscale settings](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     웹사이트를 다시 열어 보세요. **Tailscale DNS**를 비활성화해도 출구 노드는 비활성화되지 않습니다.
 

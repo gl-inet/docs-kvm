@@ -159,7 +159,7 @@ Para obtener más información, consulte [Nodos de salida (dirigir todo el tráf
 
     Abra la aplicación Tailscale en el portátil, vaya a **Settings** y desactive **Tailscale DNS**.
 
-    ![Ajustes de Tailscale](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
+    ![Ajustes de Tailscale 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Intente abrir un sitio web de nuevo. Desactivar **Tailscale DNS** no desactiva el nodo de salida.
 

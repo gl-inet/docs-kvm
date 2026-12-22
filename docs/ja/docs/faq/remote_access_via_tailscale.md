@@ -159,7 +159,7 @@ Tailscale 経由で KVM にリモートアクセスする際に、KVM を**出�
 
     ラップトップで Tailscale アプリを開き、**Settings** に進んで **Tailscale DNS** を無効にします。
 
-    ![tailscale settings](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
+    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Web サイトをもう一度開いてみてください。**Tailscale DNS** を無効にしても、出口ノードは無効になりません。
 

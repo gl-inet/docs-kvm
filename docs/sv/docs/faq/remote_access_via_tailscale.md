@@ -159,7 +159,7 @@ Mer information finns i [Utgångsnoder (dirigera all trafik)](https://tailscale.
 
     Öppna Tailscale-appen på den bärbara datorn, gå till **Settings** och inaktivera **Tailscale DNS**.
 
-    ![Tailscale-inställningar](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
+    ![Tailscale-inställningar 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Försök öppna en webbplats igen. Att inaktivera **Tailscale DNS** inaktiverar inte utgångsnoden.
 
