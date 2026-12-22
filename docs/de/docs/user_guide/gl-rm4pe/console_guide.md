@@ -333,7 +333,7 @@ Binden Sie einfach Comet X und Ihr steuerndes Gerät an dasselbe Tailscale-Konto
 
 Nach dem Binden zeigt die Konsole das verknüpfte Tailscale-Konto an und schaltet erweiterte Funktionen wie Exit Node und Subnet Routes frei.
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -345,7 +345,7 @@ Treten Sie einfach mit Comet X und Ihrem steuernden Gerät demselben ZeroTier-Ne
 
 Nach dem Binden zeigt die Konsole die ZeroTier Network ID und Virtual IP an.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -355,7 +355,7 @@ Comet X ist in NetBird integriert und ermöglicht Ihnen den Fernzugriff über da
 
 Nach dem Binden zeigt die Konsole die NetBird Virtual IP an.
 
-![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-netbird-enabled.png){class="glboxshadow"}
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Help {#help}
 

@@ -333,7 +333,7 @@ Koppla bara Comet X och den styrande enheten till samma Tailscale-konto. Däreft
 
 Efter kopplingen visar konsolen det länkade Tailscale-kontot och låser upp avancerade funktioner som Exit Node och Subnet Routes.
 
-![Tailscale aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![Tailscale aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -345,7 +345,7 @@ Anslut bara Comet X och den styrande enheten till samma ZeroTier-nätverk. Däre
 
 Efter anslutningen visar konsolen ZeroTier-nätverkets ID och den virtuella IP-adressen.
 
-![ZeroTier aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![ZeroTier aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
 
 ### NetBird {#netbird}
 
@@ -355,7 +355,7 @@ Comet X är integrerad med NetBird, så att du kan komma åt den på distans via
 
 Efter kopplingen visar konsolen den virtuella NetBird-IP-adressen.
 
-![NetBird aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-netbird-enabled.png){class="glboxshadow"}
+![NetBird aktiverat](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm4pe/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Hjälp {#help}
 

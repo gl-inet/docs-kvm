@@ -127,7 +127,7 @@ Zorg er voordat u begint voor dat uw KVM en laptop met hetzelfde Tailscale-netwe
 
     Klik met de rechtermuisknop op het pictogram, klik op **Exit nodes** en selecteer glkvm.
 
-    ![Exitnode 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+    ![Exitnode 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-6.png){class="glboxshadow" width=500}
 
     Al het internetverkeer van uw laptop loopt nu via glkvm.
 
@@ -135,21 +135,21 @@ Zorg er voordat u begint voor dat uw KVM en laptop met hetzelfde Tailscale-netwe
 
     1. Open een webbrowser op uw laptop en bezoek [ipcheck.ing](https://ipcheck.ing/) of een andere website om uw IP-adres op te zoeken. De pagina toont het openbare IP-adres van uw Tailscale-exitnode. Dit bevestigt dat de laptop via de exitnode toegang tot internet heeft (in dit voorbeeld glkvm in Hongkong).
 
-        ![Verbinding testen 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+        ![Verbinding testen 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-1.png){class="glboxshadow" width=600}
 
     2. Druk op `Win+R`, typ `cmd` en druk op Enter om de opdrachtprompt te openen. Voer vervolgens `tracert google.com` uit om de route naar Google te traceren. In dit voorbeeld is glkvm de eerste hop, wat aangeeft dat het testverkeer via de KVM-exitnode loopt.
 
-        ![Verbinding testen 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+        ![Verbinding testen 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-2.png){class="glboxshadow"}
 
     3. Verbreek de verbinding met de exitnode voor een vergelijkingstest.
 
         Klik met de rechtermuisknop op het Tailscale-pictogram in het systeemvak rechtsonder, klik op **Exit nodes** en selecteer **None** om de exitnode niet meer te gebruiken.
 
-        ![Verbinding testen 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+        ![Verbinding testen 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-3.png){class="glboxshadow" width=500}
 
         Open een nieuw browsertabblad en bezoek [ipcheck.ing](https://ipcheck.ing/) of een andere dienst om uw IP-adres op te zoeken. De pagina toont nu uw lokale openbare IP-adres. Dit bevestigt dat uw laptop nu via uw lokale verbinding toegang tot internet heeft (in dit voorbeeld Bogotá).
 
-        ![Verbinding testen 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+        ![Verbinding testen 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-4.png){class="glboxshadow" width=600}
 
 Raadpleeg voor meer informatie [Exitnodes (al het verkeer routeren)](https://tailscale.com/docs/features/exit-nodes).
 
@@ -159,7 +159,7 @@ Raadpleeg voor meer informatie [Exitnodes (al het verkeer routeren)](https://tai
 
     Open de Tailscale-app op de laptop, ga naar **Settings** en schakel **Tailscale DNS** uit.
 
-    ![Tailscale-instellingen 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+    ![Tailscale-instellingen](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Probeer opnieuw een website te openen. Als u **Tailscale DNS** uitschakelt, wordt de exitnode niet uitgeschakeld.
 

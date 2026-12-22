@@ -127,7 +127,7 @@ Tailscale 経由で KVM にリモートアクセスする際に、KVM を**出�
 
     アイコンを右クリックし、**Exit nodes** をクリックして glkvm を選択します。
 
-    ![exit node 6](https://static.gl-inet.cn/docs/router/4/features/debrick/exit-node-6.png){class="glboxshadow" width=500}
+    ![exit node 6](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/exit-node-6.png){class="glboxshadow" width=500}
 
     これで、ラップトップからのすべてのインターネットトラフィックが glkvm を経由します。
 
@@ -135,21 +135,21 @@ Tailscale 経由で KVM にリモートアクセスする際に、KVM を**出�
 
     1. ラップトップで Web ブラウザを開き、[ipcheck.ing](https://ipcheck.ing/) または他の IP アドレス確認サイトにアクセスします。Tailscale の出口ノードのパブリック IP アドレスが表示され、ラップトップが出口ノード経由でインターネットにアクセスしていることを確認できます。この例では、香港にある glkvm を使用しています。
 
-        ![test connectivity 1](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-1.png){class="glboxshadow" width=600}
+        ![test connectivity 1](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-1.png){class="glboxshadow" width=600}
 
     2. `Win+R` を押し、`cmd` と入力して Enter キーを押し、コマンドプロンプトを開きます。次に、`tracert google.com` を実行して Google への経路を確認します。この例では、最初のホップが glkvm であり、テスト用のトラフィックが KVM の出口ノードを経由していることがわかります。
 
-        ![test connectivity 2](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-2.png){class="glboxshadow"}
+        ![test connectivity 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-2.png){class="glboxshadow"}
 
     3. 比較テストのために出口ノードの接続を解除します。
 
         画面右下のシステムトレイにある Tailscale アイコンを右クリックし、**Exit nodes** をクリックして **None** を選択すると、出口ノードの使用を停止できます。
 
-        ![test connectivity 3](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-3.png){class="glboxshadow" width=500}
+        ![test connectivity 3](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-3.png){class="glboxshadow" width=500}
 
         ブラウザで新しいタブを開き、[ipcheck.ing](https://ipcheck.ing/) または他の IP アドレス確認サービスにアクセスします。今度はローカル接続のパブリック IP アドレスが表示され、ラップトップが出口ノードではなくローカル接続経由でインターネットにアクセスしていることを確認できます。この例では、ボゴタの IP アドレスが表示されます。
 
-        ![test connectivity 4](https://static.gl-inet.cn/docs/router/4/features/debrick/test-connectivity-4.png){class="glboxshadow" width=600}
+        ![test connectivity 4](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/test-connectivity-4.png){class="glboxshadow" width=600}
 
 詳細については、[出口ノード（すべてのトラフィックをルーティング）](https://tailscale.com/docs/features/exit-nodes)を参照してください。
 
@@ -159,7 +159,7 @@ Tailscale 経由で KVM にリモートアクセスする際に、KVM を**出�
 
     ラップトップで Tailscale アプリを開き、**Settings** に進んで **Tailscale DNS** を無効にします。
 
-    ![tailscale settings 2](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings-2.png){class="glboxshadow"}
+    ![tailscale settings](https://static.gl-inet.com/docs/kvm/faq/remote_access_controlled_device_via_tailscale/tailscale-settings.png){class="glboxshadow"}
 
     Web サイトをもう一度開いてみてください。**Tailscale DNS** を無効にしても、出口ノードは無効になりません。
 
