@@ -21,6 +21,12 @@ class TranslationWorkflowTests(unittest.TestCase):
         self.assertEqual(workflow['on']['schedule'][0]['cron'], '43 23 * * 0-4')
         self.assertIn('workflow_dispatch', workflow['on'])
         self.assertEqual(workflow['permissions'], {'contents': 'read'})
+        action = next(
+            step for step in workflow['jobs']['translate']['steps']
+            if step.get('uses', '').startswith('openai/codex-action@')
+        )
+        self.assertEqual(action['with']['model'], 'gpt-6.1-sol')
+        self.assertEqual(action['with']['effort'], 'high')
         for job in ('translate', 'validate', 'publish'):
             checkout = workflow['jobs'][job]['steps'][0]
             self.assertEqual(checkout['with']['ref'], '${{ needs.prepare.outputs.source_sha }}')
