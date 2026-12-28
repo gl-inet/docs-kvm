@@ -434,9 +434,11 @@ Once your Comet Pro is bound to the Cloud, the console will display the cloud st
 ### Logout {#logout}
 
 To log out, click the Logout icon.
+
 ![layout](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Settings {#settings}
+
 On the console, click the Settings icon in the navigation bar to open the following Settings page. This feature was introduced in firmware v1.10.0. 
 
 - [USB Devices](#usb-devices)
