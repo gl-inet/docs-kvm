@@ -434,9 +434,11 @@ Dopo aver associato Comet Pro al cloud, la console mostrerà lo stato del cloud 
 ### Disconnessione { #logout }
 
 Per disconnettersi, fare clic sull'icona Logout.
+
 ![layout](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Impostazioni { #settings }
+
 Nella console web, fare clic sull'icona Settings nella barra di navigazione per aprire la pagina delle impostazioni mostrata di seguito. Questa funzione è stata introdotta nel firmware v1.10.0.
 
 - [Dispositivi USB](#usb-devices)

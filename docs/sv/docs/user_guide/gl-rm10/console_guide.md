@@ -434,9 +434,11 @@ När din Comet Pro har kopplats till molnet visar konsolen molnstatusen enligt n
 ### Logga ut {#logout}
 
 Klicka på utloggningsikonen för att logga ut.
+
 ![Logga ut](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Inställningar {#settings}
+
 Klicka på inställningsikonen i navigeringsfältet i konsolen för att öppna inställningssidan nedan. Funktionen introducerades i firmware v1.10.0.
 
 - [USB-enheter](#usb-devices)

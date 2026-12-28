@@ -8,7 +8,7 @@ Se il puntatore locale (sul dispositivo di controllo) non coincide con quello re
 
     Puoi anche nascondere il puntatore locale, in modo che nella schermata di controllo compaia solo quello remoto, evitando il problema del disallineamento.
 
-    Nella console del KVM, vai su **Session** -> **Mouse** (su Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) e disattiva **Show Local Cursor**.
+    Nella console del KVM, vai su **Session** -> **Mouse** e disattiva **Show Local Cursor**.
 
     ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 

@@ -199,3 +199,13 @@ Nella console web, aprire **Apps Center** -> **ZeroTier** e abilitarlo.
 Collegare quindi Comet Q e il dispositivo di controllo alla stessa rete ZeroTier, usando un Network ID alfanumerico di 16 caratteri. Sarà possibile accedere a Comet Q da remoto inserendo il suo **IP ZeroTier** nel browser del dispositivo di controllo, senza installare l'app GLKVM.
 
 Per i dettagli, consultare [questa guida](../../faq/remote_access_via_zerotier.md){target="_blank"}.
+
+### NetBird {#netbird}
+
+Comet Q integra NetBird e consente di accedere al dispositivo da remoto tramite la rete virtuale NetBird. Questa funzione è stata introdotta per Comet Q nel firmware v1.10.1.
+
+Nella console, vai su **Apps Center** -> **NetBird**, abilita il servizio e associa Comet Q al tuo account NetBird.
+
+Quindi associa il dispositivo di controllo allo stesso account. Potrai accedere a Comet Q da remoto inserendo il suo **IP virtuale NetBird** nel browser del dispositivo di controllo, senza installare l'app GLKVM.
+
+Per i dettagli, consulta [questa guida](../../faq/remote_access_via_netbird.md){target="_blank"}.

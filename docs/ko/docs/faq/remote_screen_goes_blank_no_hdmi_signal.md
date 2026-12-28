@@ -8,7 +8,7 @@ KVM을 통해 제어 대상 장치에 액세스할 때 원격 화면이 비어 �
 ![black screen](https://static.gl-inet.com/docs/kvm/faq/blank_screen/black_screen.png){class="glboxshadow"}
 <small>(검은 화면)</small>
 
-먼저 영상 전송과 관련이 있는지 확인해 보세요. KVM에 로그인하고 **Session** -> **Video**(Comet Q에서는 **Settings** -> **Video**)로 이동하여 **Transfer**를 **Direct**로 설정하세요.
+먼저 영상 전송과 관련이 있는지 확인해 보세요. KVM에 로그인하고 **Session** -> **Video**로 이동하여 **Transfer**를 **Direct**로 설정하세요.
 
 ![change transfer](https://static.gl-inet.com/docs/kvm/faq/blank_screen/change_transfer.png){class="glboxshadow" width="360"}
 

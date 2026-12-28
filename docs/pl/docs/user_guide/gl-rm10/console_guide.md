@@ -434,9 +434,11 @@ Po powiązaniu Comet Pro z chmurą konsola wyświetla stan chmury w następując
 ### Wylogowanie {#logout}
 
 Aby się wylogować, kliknij ikonę Logout.
+
 ![Wylogowanie z konsoli](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Ustawienia {#settings}
+
 W konsoli kliknij ikonę Settings na pasku nawigacji, aby otworzyć poniższą stronę ustawień. Tę funkcję wprowadzono w oprogramowaniu układowym v1.10.0.
 
 - [Urządzenia USB](#usb-devices)

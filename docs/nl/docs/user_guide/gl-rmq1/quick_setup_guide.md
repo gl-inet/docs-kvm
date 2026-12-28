@@ -199,3 +199,13 @@ Ga in de console naar **Apps Center** -> **ZeroTier** en schakel de functie in.
 Voeg vervolgens zowel de Comet Q als uw besturende apparaat toe aan hetzelfde ZeroTier-netwerk (met een alfanumerieke netwerk-ID van 16 tekens). Daarna kunt u uw Comet Q op afstand openen door het **ZeroTier IP** ervan in te voeren in een webbrowser op het besturende apparaat, zonder de GLKVM-app te installeren.
 
 Zie [hier](../../faq/remote_access_via_zerotier.md){target="_blank"} voor meer informatie.
+
+### NetBird {#netbird}
+
+Comet Q is geïntegreerd met NetBird, zodat u het apparaat op afstand kunt openen via het virtuele NetBird-netwerk. Deze functie is voor Comet Q geïntroduceerd in firmware v1.10.1.
+
+Ga in de console naar **Apps Center** -> **NetBird**, schakel de functie in en koppel uw Comet Q aan uw NetBird-account.
+
+Koppel vervolgens uw besturende apparaat aan hetzelfde account. Daarna kunt u uw Comet Q op afstand openen door het **NetBird virtual IP** ervan in te voeren in een webbrowser op het besturende apparaat, zonder de GLKVM-app te installeren.
+
+Zie [hier](../../faq/remote_access_via_netbird.md){target="_blank"} voor meer informatie.

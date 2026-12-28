@@ -199,3 +199,13 @@ Gå till **Apps Center** -> **ZeroTier** i konsolen och aktivera funktionen.
 Anslut sedan både Comet Q och den styrande enheten till samma ZeroTier-nätverk (med ett alfanumeriskt nätverks-ID på 16 tecken). Därefter kan du komma åt din Comet Q på distans genom att ange dess **ZeroTier IP** i en webbläsare på den styrande enheten, utan att installera GLKVM-appen.
 
 Mer information finns [här](../../faq/remote_access_via_zerotier.md){target="_blank"}.
+
+### NetBird {#netbird}
+
+Comet Q har integrerat stöd för NetBird, så att du kan komma åt enheten på distans via det virtuella NetBird-nätverket. Den här funktionen infördes för Comet Q i firmware v1.10.1.
+
+Gå till **Apps Center** -> **NetBird** i konsolen, aktivera funktionen och koppla din Comet Q till ditt NetBird-konto.
+
+Koppla sedan den styrande enheten till samma konto. Därefter kan du komma åt din Comet Q på distans genom att ange dess **NetBird virtual IP** i en webbläsare på den styrande enheten, utan att installera GLKVM-appen.
+
+Mer information finns [här](../../faq/remote_access_via_netbird.md){target="_blank"}.

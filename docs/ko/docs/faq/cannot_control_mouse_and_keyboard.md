@@ -25,7 +25,7 @@
 
 3. 마우스 모드를 상대 모드로 전환합니다.
 
-    KVM에 로그인하고 **Session** -> **Mouse**(Comet Q에서는 **Settings** -> **Audio&Keyboard&Mouse**)로 이동합니다. **Mouse Mode**를 **Relative**로 설정하고 문제가 해결되었는지 확인하세요.
+    KVM에 로그인하고 **Session** -> **Mouse**로 이동합니다. **Mouse Mode**를 **Relative**로 설정하고 문제가 해결되었는지 확인하세요.
 
     ![mouse mode](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
@@ -39,7 +39,7 @@
 
 5. 장치 ID를 변경합니다.
 
-    KVM에 로그인하고 **Settings** -> **USB Devices** -> **Device Identity**(Comet Q의 경우 **Settings** -> **System** -> **Device Identity**)로 이동합니다. 제어 대상 장치가 인식하는 ID를 변경합니다.
+    KVM에 로그인하고 **Settings** -> **USB Devices** -> **Device Identity**로 이동합니다. 제어 대상 장치가 인식하는 ID를 변경합니다.
 
     ![change device identity](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 

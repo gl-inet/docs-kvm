@@ -1,6 +1,6 @@
 # Cómo acceder al KVM de forma remota mediante NetBird {#how-to-access-kvm-remotely-via-netbird}
 
-> Nota: actualice el firmware del KVM a v1.9.0 antes de utilizar esta función.
+> Nota: antes de utilizar esta función, actualice el KVM al firmware v1.10.1 o posterior para GL-RMQ1, o v1.9.0 o posterior para los demás modelos.
 
 [NetBird](https://netbird.io/){target="_blank"} es una plataforma de redes de confianza cero y código abierto que permite crear redes privadas seguras para uso doméstico y empresarial. Su red superpuesta basada en WireGuard® permite acceder a los dispositivos de forma segura desde cualquier lugar y en cualquier momento.
 

@@ -10,7 +10,7 @@ GL.iNet KVM の EDID 設定は、ディスプレイの最適なパラメータ�
 
 ## プリセット EDID {#preset-edid}
 
-GL.iNet KVM コンソールで、**Session** -> **Video** -> **EDID**（Comet Q では **Settings** -> **Video** -> **EDID**）に移動します。いくつかのプリセット EDID 設定があります。
+GL.iNet KVM コンソールで、**Session** -> **Video** -> **EDID**に移動します。いくつかのプリセット EDID 設定があります。
 
 ![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
@@ -28,7 +28,7 @@ UEFI/BIOS の構成や解像度/リフレッシュ レートのカスタマイ�
 
 1. 適切な EDID [こちら ](https://github.com/linuxhw/EDID){target="_blank"} を見つけてコピーします。
 
-2. GL.iNet KVM コンソールにログインし、**Session** -> **Video** -> **EDID**（Comet Q では **Settings** -> **Video** -> **EDID**）に移動します。 **Customize** モードに切り替え、パラメータを入力ボックスに貼り付け、**Set Custom** をクリックして設定を適用します。
+2. GL.iNet KVM コンソールにログインし、**Session** -> **Video** -> **EDID**に移動します。 **Customize** モードに切り替え、パラメータを入力ボックスに貼り付け、**Set Custom** をクリックして設定を適用します。
 
     ![edid customize](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 

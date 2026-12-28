@@ -8,7 +8,7 @@ Om den lokala muspekaren (på den styrande enheten) inte sammanfaller med fjärr
 
     Du kan också dölja den lokala pekaren så att bara fjärrpekaren visas på styrskärmen, vilket förhindrar problem med felaktigt justerade pekare.
 
-    Gå till **Session** -> **Mouse** (på Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) i KVM-konsolen och inaktivera **Show Local Cursor**.
+    Gå till **Session** -> **Mouse** i KVM-konsolen och inaktivera **Show Local Cursor**.
 
     ![Dölj lokal pekare](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 

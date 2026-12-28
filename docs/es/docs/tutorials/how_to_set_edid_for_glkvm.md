@@ -10,7 +10,7 @@ Los ajustes EDID del KVM GL.iNet permiten seleccionar automáticamente los pará
 
 ## EDID predefinidos {#preset-edid}
 
-En la consola KVM GL.iNet, vaya a **Session** -> **Video** -> **EDID** (en Comet Q, **Settings** -> **Video** -> **EDID**). Encontrará varios EDID predefinidos.
+En la consola KVM GL.iNet, vaya a **Session** -> **Video** -> **EDID**. Encontrará varios EDID predefinidos.
 
 ![EDID predefinidos](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
@@ -28,7 +28,7 @@ Si no encuentra un código EDID adecuado, consulte [este enlace](https://github.
 
 1. Busque un EDID adecuado [aquí](https://github.com/linuxhw/EDID){target="_blank"} y cópielo.
 
-2. Inicie sesión en la consola KVM GL.iNet y vaya a **Session** -> **Video** -> **EDID** (en Comet Q, **Settings** -> **Video** -> **EDID**). Cambie al modo **Customize**, pegue los parámetros en el cuadro de entrada y haga clic en **Set Custom** para aplicar los ajustes.
+2. Inicie sesión en la consola KVM GL.iNet y vaya a **Session** -> **Video** -> **EDID**. Cambie al modo **Customize**, pegue los parámetros en el cuadro de entrada y haga clic en **Set Custom** para aplicar los ajustes.
 
     ![Personalizar el EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 

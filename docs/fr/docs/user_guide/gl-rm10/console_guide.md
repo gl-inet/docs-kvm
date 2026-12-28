@@ -434,9 +434,11 @@ Une fois votre Comet Pro associé au cloud, la console affiche l’état du serv
 ### Déconnexion {#logout}
 
 Pour vous déconnecter, cliquez sur l’icône **Logout**.
+
 ![Déconnexion](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Paramètres {#settings}
+
 Dans la console, cliquez sur l’icône **Settings** dans la barre de navigation pour ouvrir la page de paramètres ci-dessous. Cette fonction a été introduite dans le micrologiciel v1.10.0.
 
 - [Périphériques USB](#usb-devices)

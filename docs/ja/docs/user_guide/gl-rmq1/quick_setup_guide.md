@@ -199,3 +199,13 @@ Comet Q は ZeroTier と統合され、ZeroTier 仮想ネットワーク経由�
 次に、Comet Q と制御側デバイスの両方を同じ ZeroTier ネットワーク（16 文字の英数字のネットワーク ID を使用）に参加させます。その後、GLKVM をインストールせずに、制御側デバイスの Web ブラウザーに **ZeroTier IP** を入力することで、Comet Q にリモート アクセスできます。アプリ。
 
 詳細は[こちら](../../faq/remote_access_via_zerotier.md){target="_blank"}をご参照ください。
+
+### NetBird {#netbird}
+
+Comet Q は NetBird と統合されており、NetBird 仮想ネットワークを介してリモートアクセスできます。この機能は Comet Q のファームウェア v1.10.1 で導入されました。
+
+コンソールで、**Apps Center** -> **NetBird** に移動し、有効にして、Comet Q を NetBird アカウントにバインドします。
+
+次に、制御側デバイスを同じアカウントにバインドします。その後、GLKVM アプリをインストールしなくても、制御側デバイスの Web ブラウザーに **NetBird 仮想 IP** を入力することで、Comet Q にリモート アクセスできるようになります。
+
+詳しくは[こちら](../../faq/remote_access_via_netbird.md){target="_blank"}をご覧ください。
