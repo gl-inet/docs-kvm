@@ -25,7 +25,7 @@ If you fail to control the mouse and keyboard on the controlled device through K
 
 3. Switch the mouse mode to Relative mode. 
 
-    Log in to your KVM and navigate to **Session** -> **Mouse** (on Comet Q, **Settings** -> **Audio&Keyboard&Mouse**). Set **Mouse Mode** to **Relative** and check whether the problem is resolved.
+    Log in to your KVM and navigate to **Session** -> **Mouse**. Set **Mouse Mode** to **Relative** and check whether the problem is resolved.
 
     ![mouse mode](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/mouse_mode.jpg){class="glboxshadow"}
 
