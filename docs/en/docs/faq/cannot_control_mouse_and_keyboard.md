@@ -39,7 +39,7 @@ If you fail to control the mouse and keyboard on the controlled device through K
 
 5. Change the device identity.
 
-    Log in to your KVM and navigate to **Settings** -> **USB Devices** -> **Device Identity** (on Comet Q, **Settings** -> **System** -> **Device Identity**). Change the identity that the controlled device recognizes.
+    Log in to your KVM and navigate to **Settings** -> **USB Devices** -> **Device Identity**. Change the identity that the controlled device recognizes.
 
     ![change device identity](https://static.gl-inet.com/docs/kvm/faq/cannot_control_mouse/change_device_identity.png){class="glboxshadow"}
 
