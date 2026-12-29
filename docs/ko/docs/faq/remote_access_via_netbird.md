@@ -1,6 +1,6 @@
 # NetBird를 통해 원격으로 KVM에 액세스하는 방법 {#how-to-access-kvm-remotely-via-netbird}
 
-> 참고: 이 기능을 사용하기 전에 KVM 펌웨어를 v1.9.0으로 업그레이드하세요.
+> 참고: 이 기능을 사용하기 전에 GL-RMQ1은 펌웨어 v1.10.1 이상으로, 다른 모델은 v1.9.0 이상으로 업그레이드하세요.
 
 [NetBird](https://netbird.io/){target="_blank"}는 가정 및 기업용 보안 사설 네트워크를 구축할 수 있는 오픈 소스 제로 트러스트 네트워킹 플랫폼입니다. WireGuard® 기반 오버레이 네트워크인 NetBird를 사용하면 언제 어디서나 장치에 안전하게 액세스할 수 있습니다.
 

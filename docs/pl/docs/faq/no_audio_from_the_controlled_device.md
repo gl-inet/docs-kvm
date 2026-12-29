@@ -4,7 +4,7 @@ Jeśli po połączeniu KVM z urządzeniem docelowym nie słychać z niego dźwi�
 
 1. Upewnij się, że w konsoli KVM włączono Speaker.
 
-    W konsoli KVM przejdź do **Session** -> **Audio & Camera** (na Comet, **Session** -> **Audio**, na Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) i włącz **Speaker**. Sprawdź, czy ikona głośnika w prawym dolnym rogu się zaświeci.
+    W konsoli KVM przejdź do **Session** -> **Audio & Camera** (na Comet i Comet Q, **Session** -> **Audio**) i włącz **Speaker**. Sprawdź, czy ikona głośnika w prawym dolnym rogu się zaświeci.
 
     ![Głośnik](https://static.gl-inet.com/docs/kvm/faq/cannot_hear_audio/speaker.png){class="glboxshadow"}
 

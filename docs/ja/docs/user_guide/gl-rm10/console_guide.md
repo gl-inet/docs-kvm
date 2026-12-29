@@ -435,9 +435,11 @@ Comet Pro がクラウドにバインドされると、コンソールには次�
 ### ログアウト {#logout}
 
 ログアウトするには、「ログアウト」アイコンをクリックします。
+
 ![layout](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## 設定 {#settings}
+
 コンソールで、ナビゲーション バーの [設定] アイコンをクリックして、次の [設定] ページを開きます。この機能はファームウェア v1.10.0 で導入されました。
 
 - [USB デバイス](#usb-devices)

@@ -8,7 +8,7 @@ Wenn der lokale Mauszeiger (auf dem steuernden Gerät) nicht mit dem entfernten 
 
     Zusätzlich können Sie den lokalen Zeiger ausblenden, sodass auf dem Steuerungsbildschirm nur der Remote-Zeiger angezeigt wird. Dadurch lassen sich Probleme mit versetzten Mauszeigern vermeiden.
 
-    Navigieren Sie in der KVM-Konsole zu **Session** -> **Mouse** (bei Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) und deaktivieren Sie **Show Local Cursor**.
+    Navigieren Sie in der KVM-Konsole zu **Session** -> **Mouse** und deaktivieren Sie **Show Local Cursor**.
 
     ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 

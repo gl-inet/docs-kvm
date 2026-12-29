@@ -10,7 +10,7 @@ GL.iNet KVM의 EDID 설정은 디스플레이에 최적화된 설정을 자동�
 
 ## 사전 설정 EDID {#preset-edid}
 
-GL.iNet KVM 콘솔에서 **Session** -> **Video** -> **EDID**로 이동하세요(Comet Q에서는 **Settings** -> **Video** -> **EDID**). 사전 설정된 EDID가 제공됩니다.
+GL.iNet KVM 콘솔에서 **Session** -> **Video** -> **EDID**로 이동하세요. 사전 설정된 EDID가 제공됩니다.
 
 ![edid preset](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
@@ -28,7 +28,7 @@ UEFI/BIOS 설정이나 해상도/재생률 사용자 지정과 같은 특별한 
 
 1. [여기](https://github.com/linuxhw/EDID){target="_blank"}에서 적합한 EDID를 찾아 복사하세요.
 
-2. GL.iNet KVM 콘솔에 로그인하고 **Session** -> **Video** -> **EDID**로 이동하세요(Comet Q에서는 **Settings** -> **Video** -> **EDID**). **Customize** 모드로 전환하고 입력란에 매개변수를 붙여 넣은 다음 **Set Custom**을 클릭하여 설정을 적용하세요.
+2. GL.iNet KVM 콘솔에 로그인하고 **Session** -> **Video** -> **EDID**로 이동하세요. **Customize** 모드로 전환하고 입력란에 매개변수를 붙여 넣은 다음 **Set Custom**을 클릭하여 설정을 적용하세요.
 
     ![edid customize](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 

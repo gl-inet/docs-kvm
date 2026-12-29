@@ -411,6 +411,7 @@ Comet Pro를 클라우드 계정에 연결하면 콘솔에 다음과 같이 클�
 ### 로그아웃 {#logout}
 
 로그아웃하려면 Logout 아이콘을 클릭하세요.
+
 ![layout](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## 설정 {#settings}

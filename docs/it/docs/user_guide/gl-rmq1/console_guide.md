@@ -4,26 +4,20 @@
 
 ---
 
-## Impostazioni { #settings }
+## Sessione {#session}
 
-Nella console web, aprire **Settings**. La pagina delle impostazioni comprende quattro sezioni:
+Nella console, apri **Session**. La pagina delle impostazioni comprende quattro sezioni:
 
 - [Video](#video)
-- [Audio, tastiera e mouse](#audiokeyboardmouse)
-- [Sistema](#system)
-- [Rete](#network)
-
-### Ricerca rapida { #quick-search }
-
-Per trovare rapidamente le impostazioni desiderate, inserire parole chiave nella parte superiore della pagina Settings.
-
-![quick search](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/quick-search.png){class="glboxshadow"}
+- [Audio](#audio)
+- [Tastiera](#keyboard)
+- [Mouse](#mouse)
 
 ### Video {#video}
 
 Nella console è possibile personalizzare le impostazioni video, come EDID, qualità e trasmissione video e orientamento dello schermo.
 
-![settings-video](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-video.png){class="glboxshadow"}
+![video](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/session-video.png){class="glboxshadow"}
 
 - **Type**: Selezionare il tipo di dispositivo controllato.
 
@@ -33,49 +27,45 @@ Nella console è possibile personalizzare le impostazioni video, come EDID, qual
 
     L'impostazione predefinita è adatta alla maggior parte dei casi e in genere non richiede modifiche. Per i dettagli, consultare [questa guida](../../tutorials/how_to_set_edid_for_glkvm.md){target="_blank"}. Se lo schermo non si aggiorna dopo aver modificato l'EDID, riavviare il dispositivo controllato.
 
-- **Mode**: Passare dalla modalità Smart a Normal secondo necessità. La modalità Smart aiuta a ridurre il consumo di banda, soprattutto sulle reti di scarsa qualità.
+- **Transfer**: Scegli il metodo di trasmissione video tra WebRTC e Direct. WebRTC offre video fluidi e audio stabile. Direct offre bassa latenza e video senza perdita, ma non supporta la trasmissione audio.
 
 - **Quality**: Impostare la qualità video su Low/Medium/High/Ultra-high/Lossless in base alla rete e alla risoluzione richiesta.
-
-- **Transfer**: Selezionare il metodo di trasmissione video tra WebRTC, WebRTC (FEC) e Direct. La trasmissione Direct non supporta l'audio.
-
-    !!! note "Qual è la differenza tra WebRTC, WebRTC (FEC) e Direct?"
-
-        - **WebRTC**: Offre un equilibrio tra fluidità video e stabilità audio per il controllo remoto in tempo reale.
-
-        - **WebRTC (FEC)**: Aggiunge la correzione degli errori in avanti per migliorare la stabilità della connessione su reti di scarsa qualità o instabili. Quando è selezionata, questa modalità recupera automaticamente i pacchetti persi trasmettendo una piccola quantità di dati ridondanti, riducendo sfarfallio e ritardi.
-
-        - **Direct**: Offre la latenza più bassa e una qualità video senza perdita, ma non supporta la trasmissione audio.
 
 - **Orientation**: Impostare l'angolo di rotazione della console su 0°/90°/180°/270°.
 
 - **View**: Determina il ridimensionamento dello schermo quando si modifica la dimensione della finestra del browser. Le opzioni disponibili sono Adaptive, Best Picture Quality e Original Pixel.
 
-### Audio, tastiera e mouse { #audiokeyboardmouse }
+### Audio {#audio}
 
-È possibile modificare le impostazioni di audio, tastiera e mouse.
+Puoi modificare le impostazioni audio del dispositivo controllato.
 
-![audio keyboard mouse](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/audio-keyboard-mouse.png){class="glboxshadow"}
+![audio](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/session-audio.png){class="glboxshadow"}
 
 - **Speaker**: Controlla l'uscita audio del dispositivo controllato, ad esempio i suoni di sistema e l'audio dei video.
 
 - **Microphone**: Trasmette l'audio locale, ad esempio la propria voce, dal dispositivo di controllo a quello remoto. Supporta la disattivazione dell'audio con un clic e una scorciatoia da tenere premuta per attivare il microfono (Press To Speak).
 
-    ![mic settings](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/mic-settings.png){class="glboxshadow"}
+    **Nota**: Prima dell'uso, configura manualmente la scorciatoia in [Settings](#usb-devices).
 
-    ![press to speak](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/press-to-speak.png){class="glboxshadow"}
+### Tastiera {#keyboard}
 
-- **Keyboard**: Abilita o disabilita la tastiera del dispositivo controllato.
+La sezione Keyboard consente di configurare l'uso della tastiera sul dispositivo controllato.
+
+![keyboard](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/session-keyboard.png){class="glboxshadow"}
 
 - **Bad Link Mode**: Rilascia immediatamente i tasti. Ogni pressione viene inviata come un'unica azione rapida di pressione e rilascio, evitando tasti bloccati o ripetizioni involontarie durante il controllo remoto.
 
 - **Show Virtual Keyboard**: Mostra la tastiera virtuale e ne consente l'uso nella console.
 
-    ![show virtual keyboard](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/virtual-keyboard.png){class="glboxshadow"}
+    ![show virtual keyboard](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/session-show-virtual-keyboard.png){class="glboxshadow"}
 
 - **Swap Command and Ctrl for MacOS**: Inverte i tasti Cmd e Ctrl per garantire la compatibilità della tastiera tra sistemi operativi diversi.
 
-- **Mouse**: Abilita o disabilita il mouse del dispositivo controllato.
+### Mouse {#mouse}
+
+È possibile modificare le impostazioni del mouse per migliorare l'uso del dispositivo controllato.
+
+![mouse](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/session-mouse.png){class="glboxshadow"}
 
 - **Show Local Cursor**: Mostra sullo schermo il cursore del dispositivo corrente.
 
@@ -99,46 +89,16 @@ Nella console è possibile personalizzare le impostazioni video, come EDID, qual
 
 - **Relative Sensitivity**: Disponibile quando Mouse Mode è impostato su Relative.
 
-### Sistema { #system }
-
-È possibile personalizzare le impostazioni di visualizzazione del sistema nella console oppure ripristinare il dispositivo con un clic.
-
-![settings-system](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-system.png){class="glboxshadow"}
-
-- **Device Identity**: Consente di personalizzare o modificare l'identità del KVM riconosciuta dal dispositivo controllato. EDID e identificazione del dispositivo restano sincronizzati: modificando uno dei due, l'altro si aggiorna automaticamente per garantire il corretto riconoscimento del dispositivo.
-
-    ![device identity](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/device-identity.png){class="glboxshadow"}
-
-- **Language**: Imposta la lingua della console su cinese o inglese.
-
-- **Color Mode**: Imposta il tema su Light o Dark.
-
-- **Time Zone**: Personalizza il fuso orario della console KVM.
-
-- **Reset KVM**: Ripristina le impostazioni di fabbrica del KVM con un clic.
-
-### Rete { #network }
-
-È possibile verificare e modificare i parametri di rete di Comet Q, come il nome host e l'indirizzo IP.
-
-![settings-network](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-network.png){class="glboxshadow"}
-
-- **Hostname**: Consente di modificare il nome host del dispositivo direttamente nella console.
-
-    ![modify hostname](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/hostname.png){class="glboxshadow"}
-
-- **Wi-Fi**: Quando Comet Q si connette a una rete Wi-Fi, il suo indirizzo IP Wi-Fi viene visualizzato qui. Fare clic sull'SSID Wi-Fi o sulla freccia a destra per visualizzare i dettagli della connessione, tra cui SSID, indirizzo IP assegnato, gateway e indirizzo MAC usato da Comet Q.
-
-    ![wifi config](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/wifi-config.png){class="glboxshadow"}
-
-    Per collegarlo a un'altra rete Wi-Fi, fare clic su **Switch Wi-Fi** e selezionare una rete dall'elenco di quelle disponibili.
+- **Primary Button**: Scegli il pulsante sinistro o destro come pulsante principale. Questa funzione è stata introdotta per Comet Q nel firmware v1.10.1.
 
 ## Strumenti { #toolbox }
 
-Nella console web, aprire **Toolbox**. La pagina comprende tre sezioni:
+Nella console, apri **Toolbox**. La pagina comprende cinque sezioni:
 
 - [Appunti](#clipboard)
+- [OCR](#ocr)
 - [Scorciatoie](#shortcut)
+- [Wake-on-LAN](#wake-on-lan)
 - [Terminale](#terminal)
 
 ### Appunti { #clipboard }
@@ -147,15 +107,43 @@ Gli appunti consentono di incollare facilmente testo dal dispositivo di controll
 
 ![toolbox-clipboard](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/toolbox-clipboard.png){class="glboxshadow"}
 
+### OCR {#ocr}
+
+OCR (riconoscimento ottico dei caratteri) consente di selezionare un'area dello schermo remoto ed estrarne facilmente il testo. Questa funzione è stata introdotta per Comet Q nel firmware v1.10.1.
+
+Per usarla, fai clic sulla freccia rivolta verso il basso e seleziona la lingua di riconoscimento desiderata, ad esempio cinese, inglese o bilingue (Zh/En).
+
+![recognition language](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/toolbox-ocr.png){class="glboxshadow"}
+
+Fai quindi clic su **Capture**: lo schermo remoto si oscurerà. Disegna un riquadro attorno al testo da estrarre; il sistema lo riconoscerà automaticamente. Potrai quindi copiare il testo riconosciuto.
+
+![copy text](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/ocr-copy-text.png){class="glboxshadow"}
+
+Questa funzione consente di acquisire facilmente il testo dallo schermo remoto, cioè dal dispositivo controllato, e copiarlo sul dispositivo di controllo locale.
+
 ### Scorciatoie { #shortcut }
 
 Le scorciatoie permettono di eseguire le azioni più rapidamente senza usare la tastiera virtuale, risparmiando tempo nelle attività quotidiane. Qui sono disponibili alcune scorciatoie comuni.
 
 ![toolbox-shortcut1](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/toolbox-shortcut1.png){class="glboxshadow"}
 
-Fare clic su **Modify** per modificare le opzioni delle scorciatoie secondo necessità.
+Fai clic su **Modify** per modificare le opzioni delle scorciatoie secondo necessità.
 
 ![toolbox-shortcut2](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/toolbox-shortcut2.png){class="glboxshadow"}
+
+### Wake-on-LAN { #wake-on-lan }
+
+Wake-on-LAN (WOL) è una tecnologia che consente di accendere il dispositivo controllato da remoto o riattivarlo da uno stato a basso consumo.
+
+Fai clic su **Add Device** e scegli un dispositivo sulla stessa LAN.
+
+![toolbox-wol](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/toolbox-wake-on-lan.png){class="glboxshadow"}
+
+![wol-add-device](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/wol-add-device.png){class="glboxshadow" width=500}
+
+Se il dispositivo da aggiungere non è presente nell'elenco, fai clic su **Add Manually** e inserisci il nome del dispositivo e il suo indirizzo MAC.
+
+![wol-add-manually](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/wol-add-manually.png){class="glboxshadow" width=500}
 
 ### Terminale { #terminal }
 
@@ -247,7 +235,7 @@ Comet Q integra Tailscale e consente l'accesso remoto tramite la sua rete virtua
 
 Dopo l'associazione, la console mostra l'account Tailscale collegato e rende disponibili funzioni avanzate, tra cui Exit Node e Subnet Routes.
 
-![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/apps-tailscale-enabled.png){class="glboxshadow"}
+![tailscale enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/apps-tailscale-enabled.png){class="glboxshadow" width=430}
 
 ### ZeroTier {#zerotier}
 
@@ -259,7 +247,19 @@ Comet Q integra ZeroTier e consente l'accesso remoto tramite la sua rete virtual
 
 Dopo l'associazione, la console mostra il Network ID e l'IP virtuale ZeroTier.
 
-![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/apps-zerotier-enabled.png){class="glboxshadow"}
+![zerotier enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/apps-zerotier-enabled.png){class="glboxshadow" width=430}
+
+### NetBird {#netbird}
+
+[NetBird](https://netbird.io/){target="_blank"} è una piattaforma di rete open source zero trust che permette di creare reti private sicure per uso domestico e aziendale. Grazie a una rete overlay basata su WireGuard®, NetBird consente di accedere in sicurezza ai propri dispositivi in qualsiasi momento e da qualsiasi luogo.
+
+Comet Q integra NetBird e consente di accedere al dispositivo da remoto tramite la rete virtuale NetBird. Questa funzione è stata introdotta per Comet Q nel firmware v1.10.1.
+
+Associa Comet Q e il dispositivo di controllo allo stesso account NetBird. Potrai quindi accedere a Comet Q da remoto inserendo il suo **IP virtuale NetBird** nel browser del dispositivo di controllo, senza installare l'app GLKVM. Per i dettagli, consulta [questa guida](../../faq/remote_access_via_netbird.md){target="_blank"}.
+
+Dopo l'associazione, la console mostra l'IP virtuale NetBird.
+
+![netbird enabled](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/apps-netbird-enabled.png){class="glboxshadow" width=430}
 
 ## Assistenza { #help }
 
@@ -274,10 +274,9 @@ Nella console web, accedere all'angolo superiore destro per usare i seguenti str
 - [Comprimere la barra degli strumenti](#collapse)
 - [Schermo intero](#fullscreen)
 - [Aggiornamento](#upgrade)
+- [Statistiche della connessione](#connection-stats)
 - [Servizio cloud](#cloud-service)
-- [Sicurezza](#security)
-- Reboot
-- Logout
+- [Disconnessione](#logout)
 
 ### Compressione della barra { #collapse }
 
@@ -307,7 +306,19 @@ Fare clic sulla versione del firmware nell'angolo superiore destro per verificar
 
 Nella finestra che si apre è possibile eseguire un aggiornamento online se è disponibile un firmware più recente. In alternativa, scaricare il firmware più recente dal [centro download del firmware](https://dl.gl-inet.com/kvm){target="_blank"} ed eseguire un aggiornamento locale secondo necessità.
 
-![firmware upgrade](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/upgrade2.png){class="glboxshadow"}
+![firmware upgrade 2](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/upgrade2.png){class="glboxshadow" width=434}
+
+### Statistiche della connessione { #connection-stats }
+
+Connection Stats include un pannello dati che monitora latenza, jitter e altre metriche in tempo reale.
+
+Fai clic sull'icona dell'elenco per visualizzare lo stato del dispositivo e i dati in tempo reale.
+
+![data dashboard 1](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/data_dashboard_1.png){class="glboxshadow"}
+
+Fai clic sull'icona del grafico per visualizzare le statistiche, tra cui latenza e jitter di rete, tasso di perdita dei pacchetti, frequenza dei fotogrammi in tempo reale e ritardo di riproduzione.
+
+![data dashboard 2](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/data_dashboard_2.png){class="glboxshadow"}
 
 ### Servizio cloud { #cloud-service }
 
@@ -317,22 +328,121 @@ Dopo aver associato Comet Q al cloud, la console mostrerà lo stato del cloud co
 
 ![cloud service](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/cloud.png){class="glboxshadow"}
 
+### Disconnessione { #logout }
+
+Per disconnetterti, fai clic sull'icona Logout.
+
+![layout](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/logout.png){class="glboxshadow"}
+
+## Impostazioni { #settings }
+
+Nella console, fai clic sull'icona Settings nella barra di navigazione per aprire la pagina delle impostazioni mostrata di seguito. Questa funzione è stata introdotta nel firmware v1.10.1.
+
+- [Dispositivi USB](#usb-devices)
+- [Preferenze](#preferences)
+- [Rete](#network)
+- [Sicurezza](#security)
+- [Cloud](#cloud)
+- [Sistema](#system)
+
+![Settings](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings.png){class="glboxshadow"}
+
+### Dispositivi USB { #usb-devices }
+
+La sezione USB Devices centralizza la gestione di tutti i dispositivi USB emulati. Da questa pagina è possibile attivare o disattivare le periferiche virtuali per migliorare la compatibilità con il dispositivo controllato.
+
+![USB Emulated Devices](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-usb-devices.png){class="glboxshadow"}
+
+- **Microphone**
+
+    Quando il microfono è disattivato, fai clic su Settings per personalizzare le scorciatoie in base alle tue abitudini. Tieni premuto il tasto assegnato per parlare; rilasciandolo, il microfono verrà nuovamente disattivato.
+
+    ![mic settings 1](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-microphone-1.png){class="glboxshadow" width=600}
+
+    ![mic settings 2](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-microphone-2.png){class="glboxshadow" width=434}
+
+- **Device Identity**
+
+    Consente di personalizzare o modificare l'identità del KVM riconosciuta dal dispositivo controllato. EDID e identificazione del dispositivo restano sincronizzati: modificando uno dei due, l'altro si aggiorna automaticamente per garantire il corretto riconoscimento del dispositivo.
+
+    ![device Identity](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/device-identity.png){class="glboxshadow" width=350}
+
+### Preferenze { #preferences }
+
+La sezione Preferences consente di gestire Layout Preferences, System Settings e le impostazioni dello schermo del dispositivo.
+
+![Preferences](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings_preferences.png){class="glboxshadow"}
+
+- **Layout Preferences**: Consente di scegliere se mostrare la barra degli strumenti a schermo intero e la barra di stato in modalità finestra.
+
+- **System Settings**: Per personalizzare le impostazioni di sistema, scegli Tab Title del browser, Language (cinese, inglese o giapponese), Color Mode (Light o Dark) e Timezone in base alla tua area geografica.
+
+- **Device Screen**: Puoi gestire e visualizzare in anteprima lo schermo del dispositivo. Le impostazioni disponibili includono Time Format e Wallpaper.
+
+### Rete { #network }
+
+È possibile verificare e modificare i parametri di rete di Comet Q, come il nome host e l'indirizzo IP.
+
+![network](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-network.png){class="glboxshadow"}
+
+- **Hostname**: Consente di modificare il nome host del dispositivo direttamente nella console.
+
+- **Wireless**: Quando Comet Q si connette a una rete Wi-Fi, qui vengono visualizzati il suo indirizzo IP, il gateway e l'indirizzo MAC.
+
+    Per connetterti a una rete Wi-Fi diversa, fai clic su **Switch Network** e scegli una rete dall'elenco delle reti disponibili, oppure fai clic su **Join other network** per inserire manualmente i dettagli della rete.
+
+    ![join wifi](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/switch-network-1.png){class="glboxshadow" width=500}
+
+    Puoi anche usare **Preset Wi-Fi** per salvare una rete in anticipo. Inserisci il suo SSID, scegli il tipo di sicurezza, inserisci la password se richiesta e fai clic su **Save**.
+
+    **Nota**: Puoi preimpostare una sola rete. Quando il dispositivo rileva la rete Wi-Fi preimpostata, si connette prima a quella.
+
+    ![preset wifi](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/switch-network-2.png){class="glboxshadow" width=500}
+
 ### Sicurezza { #security }
 
 La sezione Security consente di modificare la password di amministrazione, abilitare l'autenticazione a due fattori e personalizzare il certificato TLS.
 
-![security](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/security.png){class="glboxshadow"}
+![security](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/setting-security.png){class="glboxshadow"}
 
 - Change Admin Password
 
-    ![change admin password](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/admin-password.png){class="glboxshadow" width="434"}
+    ![change admin password](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/change-password.png){class="glboxshadow" width="434"}
 
 - 2FA: Abilitare l'autenticazione a due fattori per proteggere l'account.
 
-    ![2FA](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/2fa.png){class="glboxshadow"}
+    ![2FA](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/2fa.png){class="glboxshadow" width="434"}
 
 - TLS Certificate
 
-    Per l'accesso tramite browser, il sistema utilizza il certificato predefinito preinstallato. Per personalizzare il certificato TLS, fare clic su **TLS Certificate** nell'angolo superiore destro della console, selezionare **Custom Certificate** e caricare il **file del certificato e il file della chiave privata**.
+    Per l'accesso tramite browser, il sistema utilizza il certificato predefinito preinstallato. Per personalizzare il certificato TLS, fai clic su **Custom** in TLS Certificate, quindi carica il **file del certificato e il file della chiave privata**.
 
-    ![TLS certificate custom](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/tls-certificate.png){class="glboxshadow"}
+    ![TLS certificate custom](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/tls-certificate.png){class="glboxshadow" width=650}
+
+### Cloud {#cloud}
+
+La sezione Cloud consente di accedere al dispositivo e gestirlo da remoto tramite i servizi cloud.
+
+Puoi associare il dispositivo al cloud direttamente tramite un URL. **More Settings** offre le opzioni Bind With Code e Download App, oltre a Disable se necessario.
+
+![Cloud 1](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-cloud-1.png){class="glboxshadow"}
+
+Dopo l'associazione, puoi visualizzare le informazioni dell'account cloud collegato. Fai clic su **Access Cloud** per gestire i dispositivi oppure su **More Settings** per disabilitare il servizio o annullare l'associazione secondo necessità.
+
+![Cloud 2](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/settings-cloud-2.png){class="glboxshadow"}
+
+Le stesse operazioni sono disponibili anche tramite Cloud Service nella barra degli strumenti superiore.
+
+### Sistema { #system }
+
+Nelle impostazioni System è possibile configurare quanto segue:
+
+![system](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/setting-system.png){class="glboxshadow"}
+
+- **System**: Fai clic su **Reboot** per riavviare il dispositivo oppure su **Reset** per cancellare la configurazione corrente e configurarlo nuovamente.
+
+- **Upgrade**: Abilita Beta Center per ricevere aggiornamenti firmware beta oppure usa Local Upgrade per installare manualmente il firmware da un file locale.
+
+    ![local Upgrade](https://static.gl-inet.com/docs/kvm/user_guide/gl-rmq1/console/setthing_system_local_upgrade.png){class="glboxshadow" width=434}
+
+- **Help & Support**: Export Log Files consente di salvare i log di funzionamento del dispositivo per la risoluzione dei problemi e l'assistenza postvendita. Help Document permette di accedere a guide utente, domande frequenti e documentazione per la risoluzione dei problemi.

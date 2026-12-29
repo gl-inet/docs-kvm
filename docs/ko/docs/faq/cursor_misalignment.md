@@ -8,7 +8,7 @@
 
     또한 제어 화면에 원격 커서만 표시되도록 로컬 커서를 숨겨 커서 정렬 문제를 방지할 수 있습니다.
 
-    KVM 콘솔에서 **Session** -> **Mouse**(Comet Q에서는 **Settings** -> **Audio&Keyboard&Mouse**)로 이동하여 **Show Local Cursor**를 비활성화하세요.
+    KVM 콘솔에서 **Session** -> **Mouse**로 이동하여 **Show Local Cursor**를 비활성화하세요.
 
     ![hide local cursor](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 

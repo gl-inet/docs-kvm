@@ -4,7 +4,7 @@ KVM과 제어 대상 장치를 연결한 후 제어 대상 장치의 오디오�
 
 1. KVM 콘솔에서 **Speaker**가 활성화되어 있는지 확인하세요.
 
-    KVM 콘솔에서 **Session** -> **Audio & Camera**(Comet에서는 **Session** -> **Audio**, Comet Q에서는 **Settings** -> **Audio&Keyboard&Mouse**)로 이동하여 **Speaker**를 활성화하세요. 오른쪽 하단에 있는 스피커 아이콘이 켜졌는지 확인하세요.
+    KVM 콘솔에서 **Session** -> **Audio & Camera**(Comet 및 Comet Q에서는 **Session** -> **Audio**)로 이동하여 **Speaker**를 활성화하세요. 오른쪽 하단에 있는 스피커 아이콘이 켜졌는지 확인하세요.
 
     ![speaker](https://static.gl-inet.com/docs/kvm/faq/cannot_hear_audio/speaker.png){class="glboxshadow"}
 

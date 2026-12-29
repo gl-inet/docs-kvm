@@ -10,7 +10,7 @@ EDID-inställningarna i GL.iNet KVM är utformade för att automatiskt matcha sk
 
 ## Förinställt EDID {#preset-edid}
 
-Gå till **Session** -> **Video** -> **EDID** (på Comet Q, **Settings** -> **Video** -> **EDID**) i GL.iNet KVM-konsolen. Där finns några förinställda EDID-inställningar.
+Gå till **Session** -> **Video** -> **EDID** i GL.iNet KVM-konsolen. Där finns några förinställda EDID-inställningar.
 
 ![Förinställt EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_preset.png){class="glboxshadow"}
 
@@ -28,7 +28,7 @@ Om du inte hittar någon lämplig EDID-kod kan du använda [den här länken](ht
 
 1. Leta upp ett lämpligt EDID [här](https://github.com/linuxhw/EDID){target="_blank"} och kopiera det.
 
-2. Logga in på GL.iNet KVM-konsolen och gå till **Session** -> **Video** -> **EDID** (på Comet Q, **Settings** -> **Video** -> **EDID**). Växla till läget **Customize**, klistra in parametrarna i inmatningsrutan och klicka på **Set Custom** för att tillämpa inställningarna.
+2. Logga in på GL.iNet KVM-konsolen och gå till **Session** -> **Video** -> **EDID**. Växla till läget **Customize**, klistra in parametrarna i inmatningsrutan och klicka på **Set Custom** för att tillämpa inställningarna.
 
     ![Anpassat EDID](https://static.gl-inet.com/docs/kvm/tutorials/edid/edid_customize.png){class="glboxshadow"}
 

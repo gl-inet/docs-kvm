@@ -434,9 +434,11 @@ Zodra uw Comet Pro aan de cloud is gekoppeld, toont de console de cloudstatus al
 ### Afmelden {#logout}
 
 Klik op het pictogram Logout om u af te melden.
+
 ![Afmelden](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Instellingen {#settings}
+
 Klik in de console op het pictogram Settings in de navigatiebalk om de volgende instellingenpagina te openen. Deze functie is geïntroduceerd in firmware v1.10.0.
 
 - [USB-apparaten](#usb-devices)

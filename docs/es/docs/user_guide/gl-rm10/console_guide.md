@@ -434,9 +434,11 @@ Una vez que Comet Pro esté vinculado a la nube, la consola mostrará el estado 
 ### Cerrar sesión {#logout}
 
 Para cerrar sesión, haga clic en el icono Logout.
+
 ![Cerrar sesión](https://static.gl-inet.com/docs/kvm/user_guide/gl-rm10/console/logout.png){class="glboxshadow"}
 
 ## Ajustes {#settings}
+
 En la consola, haga clic en el icono Settings de la barra de navegación para abrir la siguiente página de ajustes. Esta función se incorporó en el firmware v1.10.0.
 
 - [Dispositivos USB](#usb-devices)

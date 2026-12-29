@@ -8,7 +8,7 @@ Si le pointeur local (sur l’appareil de contrôle) et le pointeur distant (sur
 
     Vous pouvez également masquer le pointeur local pour afficher uniquement le pointeur distant sur l’écran de contrôle et éviter les problèmes d’alignement.
 
-    Dans la console du KVM, accédez à **Session** -> **Mouse** (sur Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) et désactivez **Show Local Cursor**.
+    Dans la console du KVM, accédez à **Session** -> **Mouse** et désactivez **Show Local Cursor**.
 
     ![Masquage du curseur local](https://static.gl-inet.com/docs/kvm/faq/cursor_misalignment/hide_local_cursor.png){class="glboxshadow"}
 

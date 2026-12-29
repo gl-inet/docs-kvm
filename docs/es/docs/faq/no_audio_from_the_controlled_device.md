@@ -4,7 +4,7 @@ Si, después de conectar el KVM y el dispositivo controlado, no escucha su audio
 
 1. Asegúrese de que Speaker esté activado en la consola KVM.
 
-    En la consola KVM, vaya a **Session** -> **Audio & Camera** (en Comet, **Session** -> **Audio**, en Comet Q, **Settings** -> **Audio&Keyboard&Mouse**) y active **Speaker**. Compruebe que se ilumine el icono del altavoz en la esquina inferior derecha.
+    En la consola KVM, vaya a **Session** -> **Audio & Camera** (en Comet y Comet Q, **Session** -> **Audio**) y active **Speaker**. Compruebe que se ilumine el icono del altavoz en la esquina inferior derecha.
 
     ![Altavoz](https://static.gl-inet.com/docs/kvm/faq/cannot_hear_audio/speaker.png){class="glboxshadow"}
 

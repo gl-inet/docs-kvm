@@ -1,6 +1,6 @@
 # De KVM op afstand openen via NetBird {#how-to-access-kvm-remotely-via-netbird}
 
-> Opmerking: voer een upgrade uit van de firmware van uw KVM naar v1.9.0 voordat u deze functie gebruikt.
+> Opmerking: werk uw KVM bij naar firmware v1.10.1 of hoger voor GL-RMQ1, of v1.9.0 of hoger voor andere modellen, voordat u deze functie gebruikt.
 
 [NetBird](https://netbird.io/){target="_blank"} is een opensource zero-trust-netwerkplatform waarmee u veilige privénetwerken kunt opzetten voor thuis- en zakelijk gebruik. Als overlaynetwerk op basis van WireGuard® biedt NetBird altijd en overal veilige toegang tot uw apparaten.
 
